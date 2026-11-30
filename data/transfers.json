@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "Bilt has no partner bonus running. Its Rent Day promotions usually add one-day transfer bonuses on the 1st of the month, so check on December 1. Transfers cannot be undone, so find award space before you move points.",
   "transfers": [
     {
@@ -64,7 +64,7 @@
       "bonus_pct": 30,
       "base_ratio": 0.75,
       "ends": "2026-12-01",
-      "note": "Transfer ratio is 2:1.5; trackers disagree on the math, so confirm before moving points.",
+      "note": "Transfers at 2:1.5, so 1,000 miles become 975 ConnectMiles with the bonus.",
       "sweet_spot": "",
       "partner_points": 0
     },

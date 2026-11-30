@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "cards": [
     {
       "id": "amex_platinum",
@@ -27,7 +27,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [
         {
           "month": "2021-07",
@@ -155,7 +155,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [
         {
           "month": "2020-10",
@@ -265,7 +265,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [
         {
           "month": "2025-01",
@@ -358,7 +358,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Nov 23, 2026",
+      "verified": "Checked on chase.com, Nov 30, 2026",
       "history": [
         {
           "month": "2022-01",
@@ -494,7 +494,7 @@
       "bonus_extra": "Limited-time offer",
       "spend": 6000,
       "months": 3,
-      "ends": "",
+      "ends": "2026-11-30",
       "best_ever": 75000,
       "best_note": "Highest offer on record",
       "annual_fee": 699,
@@ -505,7 +505,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": true,
-      "verified": "Checked on luxurycard.com, Nov 23, 2026",
+      "verified": "Checked on luxurycard.com, Nov 30, 2026 (page says limited-time only; Nov 30 end date from Doctor of Credit)",
       "history": [],
       "history_source": "",
       "earn": [
@@ -584,7 +584,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [
         {
           "month": "2023-07",
@@ -736,7 +736,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Nov 23, 2026",
+      "verified": "Checked on bankofamerica.com, Nov 30, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -807,7 +807,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Nov 23, 2026",
+      "verified": "Checked on chase.com, Nov 30, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -878,7 +878,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Nov 23, 2026",
+      "verified": "Checked on bankofamerica.com, Nov 30, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -940,7 +940,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -1046,7 +1046,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [
         {
           "month": "2019-11",
@@ -1139,7 +1139,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Nov 23, 2026",
+      "verified": "Checked on chase.com, Nov 30, 2026",
       "history": [
         {
           "month": "2025-06",
@@ -1260,7 +1260,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on citi.com, Nov 23, 2026 (figures read from the rendered offer banner)",
+      "verified": "Checked on citi.com, Nov 30, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -1323,7 +1323,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 23, 2026",
+      "verified": "Checked on americanexpress.com, Nov 30, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -1378,7 +1378,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on usbank.com, Nov 23, 2026",
+      "verified": "Checked on usbank.com, Nov 30, 2026",
       "history": [
         {
           "month": "2026-03",
@@ -1452,7 +1452,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on alaskaair.com, Nov 23, 2026 (earn rates and perks from the Nov 18 refresh, per Doctor of Credit)",
+      "verified": "Checked on alaskaair.com, Nov 30, 2026 (bonus read from the rendered banner; earn rates and perks from the Nov 18 refresh, per Doctor of Credit)",
       "history": [
         {
           "month": "2026-11",

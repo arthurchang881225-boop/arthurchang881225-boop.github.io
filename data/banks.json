@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "accounts": [
     {
       "id": "chase_total_checking",
@@ -42,7 +42,7 @@
       "eligibility": "Not for current Chase checking customers or accounts closed in the last 90 days. One checking bonus every 2 years.",
       "payout": "Within 15 days after you qualify",
       "notes": [],
-      "verified": "Checked on chase.com, Nov 23, 2026"
+      "verified": "Checked on chase.com, Nov 30, 2026"
     },
     {
       "id": "bofa_advantage_checking",
@@ -85,7 +85,7 @@
       "eligibility": "Not for anyone who had a Bank of America personal checking account in the last 12 months. One checking bonus per customer.",
       "payout": "Within 60 days after the 90 days end",
       "notes": [],
-      "verified": "Checked on bankofamerica.com, Nov 23, 2026"
+      "verified": "Checked on bankofamerica.com, Nov 30, 2026"
     },
     {
       "id": "us_bank_smartly_checking",
@@ -131,7 +131,7 @@
       "notes": [
         "Overdrafts of $50 or less have no fee"
       ],
-      "verified": "Checked on usbank.com, Nov 23, 2026"
+      "verified": "Checked on usbank.com, Nov 30, 2026"
     },
     {
       "id": "citi_regular_checking",
@@ -168,7 +168,7 @@
       "notes": [
         "No overdraft fees"
       ],
-      "verified": "Checked on citi.com, Nov 23, 2026"
+      "verified": "Checked on citi.com, Nov 30, 2026"
     },
     {
       "id": "sofi_checking_savings",
@@ -209,7 +209,7 @@
       "notes": [
         "Savings earns a boosted APY for up to six months with direct deposit"
       ],
-      "verified": "Checked on sofi.com, Nov 23, 2026"
+      "verified": "Checked on sofi.com, Nov 30, 2026"
     },
     {
       "id": "capital_one_360_checking",
@@ -247,7 +247,7 @@
         "No minimum balance",
         "Paychecks can arrive up to 2 days early"
       ],
-      "verified": "Checked on the referral page at capitalone.com, Nov 23, 2026"
+      "verified": "Checked on the referral page at capitalone.com, Nov 30, 2026"
     },
     {
       "id": "capital_one_360_performance_savings",
@@ -293,7 +293,7 @@
       "notes": [
         "You also earn the account's regular savings rate"
       ],
-      "verified": "Checked on capitalone.com, Nov 23, 2026"
+      "verified": "Checked on capitalone.com, Nov 30, 2026"
     },
     {
       "id": "citi_welcome_checking",
@@ -339,7 +339,7 @@
       "notes": [
         "Savings in a new Citi Savings account count toward the balance"
       ],
-      "verified": "Checked on citi.com, Nov 23, 2026"
+      "verified": "Checked on citi.com, Nov 30, 2026"
     },
     {
       "id": "wells_fargo_everyday_checking",
@@ -374,54 +374,46 @@
       "eligibility": "For new Wells Fargo checking customers. Not if you got a Wells Fargo checking bonus in the last 12 months.",
       "payout": "Within 30 days after you qualify",
       "notes": [],
-      "verified": "Checked on wellsfargo.com, Nov 23, 2026"
+      "verified": "Checked on wellsfargo.com, Nov 30, 2026"
     },
     {
-      "id": "connexus_xtraordinary_checking",
+      "id": "fourleaf_free_checking",
       "segment": "personal",
       "type": "checking",
-      "bank": "Connexus Credit Union",
-      "logo": "images/banks/connexus.png",
-      "account": "Connexus Xtraordinary Checking",
-      "short": "Connexus",
-      "url": "https://www.connexuscu.org/earnmore",
+      "bank": "FourLeaf Federal Credit Union",
+      "logo": "images/banks/fourleaf.png",
+      "account": "FourLeaf Free Checking",
+      "short": "FourLeaf FCU",
+      "url": "https://www.fourleaffcu.com/free-checking-account/",
       "referral_only": false,
-      "requirement": "deposit",
+      "requirement": "direct_deposit",
       "tiers": [
         {
-          "need": 5000,
-          "bonus": 100
-        },
-        {
-          "need": 10000,
-          "bonus": 200
-        },
-        {
-          "need": 15000,
-          "bonus": 300
+          "need": 500,
+          "bonus": 350
         }
       ],
       "points": 0,
       "program": "",
       "cpp": 0,
-      "days": 120,
-      "hold_days": 60,
+      "days": 90,
+      "hold_days": 0,
       "steps": [
-        "Join Connexus and open Xtraordinary Checking by Dec 20, 2026 with promo code XTRABONUS",
-        "Keep money in the account. Your average balance over two months sets your bonus",
-        "In each of those two months: 15 debit card purchases or $500 spent, a $500 deposit, and eStatements on"
+        "Join FourLeaf with a $5 savings deposit and open Free Checking online by Dec 31, 2026",
+        "Receive a direct deposit of $500 or more within 90 days for $350",
+        "Keep a direct deposit every month for $100 more after 12 months and another $100 after 24 months"
       ],
       "monthly_fee": 0,
       "fee_waiver": "",
-      "ends": "2026-12-20",
-      "rule_short": "No Connexus checking since Sep 1, 2025",
-      "eligibility": "Not for current Connexus checking customers or anyone who closed one on or after Sep 1, 2025. One bonus per primary owner.",
-      "payout": "Within 10 business days after you qualify",
+      "ends": "2026-12-31",
+      "rule_short": "One FourLeaf checking bonus per person",
+      "eligibility": "Not for anyone who already has a FourLeaf checking account as primary owner or has had a FourLeaf (formerly Bethpage) checking bonus before.",
+      "payout": "Within 60 days after your first direct deposit",
       "notes": [
-        "Anyone in the U.S. can join with a one-time $5 donation to the Connexus Association",
-        "Earns 4.50% APY on up to $25,000 in months you meet the requirements"
+        "Up to $550 in all with 24 months of monthly direct deposits",
+        "Free Checking is for ages 21 and over"
       ],
-      "verified": "Checked on connexuscu.org, Nov 23, 2026"
+      "verified": "Checked on fourleaffcu.com, Nov 30, 2026"
     },
     {
       "id": "chase_business_complete",
@@ -450,7 +442,7 @@
       "days": 90,
       "hold_days": 60,
       "steps": [
-        "Get the offer code by email from the offer page, then open the account",
+        "Open the account online from the offer page. The offer code applies automatically",
         "Deposit new money within 30 days and keep it there until day 60",
         "Make 5 transactions within 90 days, such as debit card purchases or ACH payments"
       ],
@@ -461,7 +453,7 @@
       "eligibility": "Not for current Chase business checking customers, or accounts closed in the last 90 days.",
       "payout": "Within 15 days after you qualify",
       "notes": [],
-      "verified": "Checked on chase.com, Nov 23, 2026"
+      "verified": "Checked on chase.com, Nov 30, 2026"
     },
     {
       "id": "bofa_business_advantage",
@@ -498,10 +490,10 @@
       "fee_waiver": "Free for the first 12 months, then $0 with a $5,000 combined average balance or other options",
       "ends": "2026-12-31",
       "rule_short": "One Bank of America business bonus per owner",
-      "eligibility": "One Business Advantage bonus per business owner, however many businesses you own.",
-      "payout": "After the 90 days, once all steps are met",
+      "eligibility": "Not for anyone who was an owner or signer on a Business Advantage account in the last 12 months. One bonus per business owner, however many businesses you own.",
+      "payout": "Within 60 days after the 90 days end, once all steps are met",
       "notes": [],
-      "verified": "Checked on bankofamerica.com, Nov 23, 2026"
+      "verified": "Checked on bankofamerica.com, Nov 30, 2026"
     },
     {
       "id": "capital_one_business_checking",
@@ -540,7 +532,7 @@
       "notes": [
         "Debit card purchases don't count toward the 10 transactions"
       ],
-      "verified": "Checked on capitalone.com, Nov 23, 2026"
+      "verified": "Checked on capitalone.com, Nov 30, 2026"
     },
     {
       "id": "us_bank_business_essentials",
@@ -578,7 +570,7 @@
       "notes": [
         "Unlimited digital transactions"
       ],
-      "verified": "Checked on usbank.com, Nov 23, 2026"
+      "verified": "Checked on usbank.com, Nov 30, 2026"
     },
     {
       "id": "us_bank_platinum_business",
@@ -616,7 +608,7 @@
       "notes": [
         "550 free transactions each statement"
       ],
-      "verified": "Checked on usbank.com, Nov 23, 2026"
+      "verified": "Checked on usbank.com, Nov 30, 2026"
     },
     {
       "id": "amex_business_checking",
@@ -655,7 +647,7 @@
       "notes": [
         "Debit card purchases earn 1 point per $2"
       ],
-      "verified": "Checked on americanexpress.com, Nov 23, 2026"
+      "verified": "Checked on americanexpress.com, Nov 30, 2026"
     },
     {
       "id": "bluevine_business_checking",
@@ -694,7 +686,7 @@
         "FDIC insurance up to $3 million through partner banks",
         "The bonus can be taken back if you close the account within 150 days of funding"
       ],
-      "verified": "Checked on bluevine.com, Nov 23, 2026"
+      "verified": "Checked on bluevine.com, Nov 30, 2026"
     },
     {
       "id": "wells_fargo_business_checking",
@@ -740,7 +732,7 @@
       "notes": [
         "Zelle payments don't count as transactions"
       ],
-      "verified": "Checked on wellsfargo.com, Nov 23, 2026"
+      "verified": "Checked on wellsfargo.com, Nov 30, 2026"
     }
   ]
 }

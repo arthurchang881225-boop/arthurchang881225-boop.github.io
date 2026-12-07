@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "cards": [
     {
       "id": "amex_platinum",
@@ -27,7 +27,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [
         {
           "month": "2021-07",
@@ -43,6 +43,10 @@
         },
         {
           "month": "2026-11",
+          "points": 175000
+        },
+        {
+          "month": "2026-12",
           "points": 175000
         }
       ],
@@ -155,7 +159,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [
         {
           "month": "2020-10",
@@ -175,6 +179,10 @@
         },
         {
           "month": "2026-11",
+          "points": 100000
+        },
+        {
+          "month": "2026-12",
           "points": 100000
         }
       ],
@@ -265,7 +273,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [
         {
           "month": "2025-01",
@@ -277,6 +285,10 @@
         },
         {
           "month": "2026-11",
+          "points": 125000
+        },
+        {
+          "month": "2026-12",
           "points": 125000
         }
       ],
@@ -358,7 +370,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Nov 30, 2026",
+      "verified": "Checked on chase.com, Dec 7, 2026",
       "history": [
         {
           "month": "2022-01",
@@ -423,6 +435,10 @@
         {
           "month": "2026-11",
           "points": 80000
+        },
+        {
+          "month": "2026-12",
+          "points": 80000
         }
       ],
       "history_source": "Upgraded Points",
@@ -449,6 +465,31 @@
         }
       ],
       "credits": [
+        {
+          "label": "Instacart credit",
+          "value": "$10 a month",
+          "annual": 120
+        },
+        {
+          "label": "United Hotels credit on prepaid stays",
+          "value": "Up to $100 a year",
+          "annual": 100
+        },
+        {
+          "label": "JSX flight credit",
+          "value": "Up to $100 a year",
+          "annual": 100
+        },
+        {
+          "label": "Rideshare credit",
+          "value": "$5 a month",
+          "annual": 60
+        },
+        {
+          "label": "Avis or Budget rental credit",
+          "value": "Up to $50 a year",
+          "annual": 50
+        },
         {
           "label": "Global Entry, TSA PreCheck or NEXUS fee credit",
           "value": "$120 every 4 years",
@@ -480,85 +521,6 @@
       ]
     },
     {
-      "id": "luxury_black",
-      "segment": "personal",
-      "card": "Mastercard Black Card",
-      "short": "Mastercard Black",
-      "issuer": "Luxury Card (Barclays)",
-      "program": "Luxury Card points",
-      "kind": "Travel points",
-      "url": "https://www.luxurycard.com/blackcard",
-      "image": "images/cards/luxury_black.jpg",
-      "bonus_points": 75000,
-      "as_high_as": false,
-      "bonus_extra": "Limited-time offer",
-      "spend": 6000,
-      "months": 3,
-      "ends": "2026-11-30",
-      "best_ever": 75000,
-      "best_note": "Highest offer on record",
-      "annual_fee": 699,
-      "first_year_fee": 699,
-      "fee_note": "$249 per authorized user",
-      "cpp": 1.5,
-      "rule_family": "luxury_black",
-      "amex_credit": false,
-      "chase_524": false,
-      "barclays": true,
-      "verified": "Checked on luxurycard.com, Nov 30, 2026 (page says limited-time only; Nov 30 end date from Doctor of Credit)",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "2x",
-          "what": "Airfare and hotels booked through LuxuryCardTravel.com"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        },
-        {
-          "rate": "2%",
-          "what": "Point value toward airfare (1.5% as cash back)"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Airline credit",
-          "value": "$200 a year",
-          "annual": 200
-        },
-        {
-          "label": "Dining credit",
-          "value": "$100 a year",
-          "annual": 100
-        },
-        {
-          "label": "Global Entry or TSA PreCheck application credit",
-          "value": "Up to $120",
-          "annual": 0
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Luxury Card Travel hotel perks at 3,000+ properties",
-          "value": "Luxury Card values them at $750 per stay"
-        },
-        {
-          "label": "Priority Pass Select lounge membership",
-          "value": "Lounge access"
-        },
-        {
-          "label": "24/7 Luxury Card Concierge",
-          "value": ""
-        },
-        {
-          "label": "No transfer partners, so points top out near 2 cents",
-          "value": "Note"
-        }
-      ]
-    },
-    {
       "id": "hilton_aspire",
       "segment": "personal",
       "card": "Hilton Honors American Express Aspire Card",
@@ -584,7 +546,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [
         {
           "month": "2023-07",
@@ -661,6 +623,10 @@
         {
           "month": "2026-11",
           "points": 200000
+        },
+        {
+          "month": "2026-12",
+          "points": 200000
         }
       ],
       "history_source": "Upgraded Points",
@@ -736,7 +702,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Nov 30, 2026",
+      "verified": "Checked on bankofamerica.com, Dec 7, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -807,7 +773,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Nov 30, 2026",
+      "verified": "Checked on chase.com, Dec 7, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -853,6 +819,120 @@
       ]
     },
     {
+      "id": "wyndham_earner_premier",
+      "segment": "personal",
+      "card": "Wyndham Rewards Earner Premier Card",
+      "short": "Wyndham Premier",
+      "issuer": "Barclays",
+      "program": "Wyndham Rewards points",
+      "kind": "Hotel",
+      "url": "https://www.wyndhamrewardscreditcard.com/earner-premier-card/",
+      "image": "images/cards/wyndham_earner_premier.jpg",
+      "bonus_points": 120000,
+      "as_high_as": false,
+      "bonus_extra": "90,000 after the spend, plus 30,000 after $750 at Hotels by Wyndham in 6 months",
+      "spend": 6000,
+      "months": 3,
+      "ends": "",
+      "best_ever": 120000,
+      "best_note": "Matches its launch offer (Jun 2026)",
+      "annual_fee": 395,
+      "first_year_fee": 395,
+      "fee_note": "",
+      "cpp": 0.9,
+      "rule_family": "wyndham_premier",
+      "amex_credit": false,
+      "chase_524": false,
+      "barclays": true,
+      "verified": "Checked on wyndhamrewardscreditcard.com, Dec 7, 2026",
+      "history": [
+        {
+          "month": "2026-06",
+          "points": 120000
+        },
+        {
+          "month": "2026-12",
+          "points": 120000
+        }
+      ],
+      "history_source": "Doctor of Credit and Wyndham launch coverage (card launched Jun 2026 with this offer)",
+      "earn": [
+        {
+          "rate": "8x",
+          "what": "Hotels by Wyndham"
+        },
+        {
+          "rate": "4x",
+          "what": "Travel"
+        },
+        {
+          "rate": "4x",
+          "what": "Dining"
+        },
+        {
+          "rate": "4x",
+          "what": "Grocery stores (not Target or Walmart)"
+        },
+        {
+          "rate": "4x",
+          "what": "Wyndham Vacation Club"
+        },
+        {
+          "rate": "1x",
+          "what": "Everything else"
+        }
+      ],
+      "credits": [
+        {
+          "label": "Meal delivery credit",
+          "value": "$10 a month",
+          "annual": 120
+        },
+        {
+          "label": "Wyndham hotel credit after $100 at select Wyndham brands",
+          "value": "$100 a year",
+          "annual": 100
+        },
+        {
+          "label": "Streaming credit",
+          "value": "Up to $100 a year",
+          "annual": 100
+        },
+        {
+          "label": "Wholesale club membership credit",
+          "value": "$65 a year",
+          "annual": 65
+        },
+        {
+          "label": "Global Entry or TSA PreCheck fee credit",
+          "value": "$120 every 4 years",
+          "annual": 30
+        }
+      ],
+      "highlights": [
+        {
+          "label": "Wyndham Rewards Diamond status",
+          "value": "Status"
+        },
+        {
+          "label": "30,000 bonus points each card anniversary",
+          "value": "Anniversary bonus"
+        },
+        {
+          "label": "30,000 more points after 5 nights in a year",
+          "value": ""
+        },
+        {
+          "label": "Wyndham Rewards Insider membership",
+          "value": "A $95 value"
+        },
+        {
+          "label": "National Emerald Club Executive status",
+          "value": "Status"
+        }
+      ]
+    },
+    {
       "id": "bofa_premium_rewards",
       "segment": "personal",
       "card": "Bank of America Premium Rewards Credit Card",
@@ -878,7 +958,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Nov 30, 2026",
+      "verified": "Checked on bankofamerica.com, Dec 7, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -940,7 +1020,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -1046,7 +1126,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [
         {
           "month": "2019-11",
@@ -1066,6 +1146,10 @@
         },
         {
           "month": "2026-11",
+          "points": 200000
+        },
+        {
+          "month": "2026-12",
           "points": 200000
         }
       ],
@@ -1139,7 +1223,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Nov 30, 2026",
+      "verified": "Checked on chase.com, Dec 7, 2026",
       "history": [
         {
           "month": "2025-06",
@@ -1155,6 +1239,10 @@
         },
         {
           "month": "2026-11",
+          "points": 200000
+        },
+        {
+          "month": "2026-12",
           "points": 200000
         }
       ],
@@ -1260,7 +1348,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on citi.com, Nov 30, 2026",
+      "verified": "Checked on citi.com, Dec 7, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -1323,7 +1411,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Nov 30, 2026",
+      "verified": "Checked on americanexpress.com, Dec 7, 2026",
       "history": [],
       "history_source": "",
       "earn": [
@@ -1378,7 +1466,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on usbank.com, Nov 30, 2026",
+      "verified": "Checked on usbank.com, Dec 7, 2026",
       "history": [
         {
           "month": "2026-03",
@@ -1386,6 +1474,10 @@
         },
         {
           "month": "2026-11",
+          "points": 75000
+        },
+        {
+          "month": "2026-12",
           "points": 75000
         }
       ],
@@ -1452,10 +1544,14 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on alaskaair.com, Nov 30, 2026 (bonus read from the rendered banner; earn rates and perks from the Nov 18 refresh, per Doctor of Credit)",
+      "verified": "Checked on alaskaair.com, Dec 7, 2026 (bonus read from the rendered banner; spend $6,000 in 90 days)",
       "history": [
         {
           "month": "2026-11",
+          "points": 90000
+        },
+        {
+          "month": "2026-12",
           "points": 90000
         }
       ],

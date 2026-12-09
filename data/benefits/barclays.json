@@ -1,0 +1,923 @@
+{
+  "issuer": "Barclays",
+  "cards": [
+    {
+      "id": "wyndham_earner_premier",
+      "name": "Wyndham Rewards Earner Premier",
+      "segment": "personal",
+      "offered": true,
+      "fee": 395,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/wyndham_earner_premier.jpg",
+      "source": "https://www.wyndhamrewardscreditcard.com/earner-premier-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 8,
+          "u": "x",
+          "what": "Hotels by Wyndham",
+          "brand": "Wyndham"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Travel, dining, grocery stores (not Target or Walmart)",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "delivery",
+          "name": "Meal delivery credit",
+          "amt": 10,
+          "cad": "m"
+        },
+        {
+          "id": "hotel",
+          "name": "Wyndham hotel credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "After $100 at select Wyndham brands"
+        },
+        {
+          "id": "streaming",
+          "name": "Streaming credit",
+          "amt": 100,
+          "cad": "y"
+        },
+        {
+          "id": "club",
+          "name": "Wholesale club membership credit",
+          "amt": 65,
+          "cad": "y"
+        }
+      ],
+      "perks": [
+        "Wyndham Rewards Diamond status",
+        "30,000 bonus points each card anniversary",
+        "National Emerald Club Executive status"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "wyndham_earner_plus",
+      "name": "Wyndham Rewards Earner Plus",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Hotels by Wyndham",
+          "brand": "Wyndham"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Dining, grocery stores (not Target or Walmart) and travel",
+          "cats": [
+            "dining",
+            "groceries",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "delivery",
+          "name": "Meal delivery credit",
+          "amt": 25,
+          "cad": "h",
+          "note": "Eligible meal delivery"
+        }
+      ],
+      "perks": [
+        "Wyndham Rewards Diamond status the first year, then Platinum",
+        "15,000 bonus points each anniversary year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "wyndham_earner",
+      "name": "Wyndham Rewards Earner",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels by Wyndham",
+          "brand": "Wyndham"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining and grocery stores (not Target or Walmart)",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Wyndham Rewards Gold status",
+        "7,500 bonus points each anniversary year with $15,000 spend",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "wyndham_earner_business",
+      "name": "Wyndham Rewards Earner Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 149,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 8,
+          "u": "x",
+          "what": "Hotels by Wyndham",
+          "brand": "Wyndham"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Gas and EV charging, office supply stores, shipping, advertising and marketing",
+          "cats": [
+            "gas",
+            "business"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "club",
+          "name": "Wholesale club membership credit",
+          "amt": 65,
+          "cad": "y",
+          "note": "After $65 at wholesale clubs in a calendar year"
+        }
+      ],
+      "perks": [
+        "Wyndham Rewards Diamond status",
+        "15,000 bonus points each anniversary year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "jetblue",
+      "name": "JetBlue Card",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/jetblue-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "JetBlue purchases",
+          "brand": "JetBlue"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and grocery stores",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "50% off inflight purchases on JetBlue",
+        "Points never expire"
+      ],
+      "notes": []
+    },
+    {
+      "id": "jetblue_plus",
+      "name": "JetBlue Plus",
+      "segment": "personal",
+      "offered": true,
+      "fee": 99,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "JetBlue purchases",
+          "brand": "JetBlue"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and grocery stores",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "vacations",
+          "name": "JetBlue Vacations credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "JetBlue Vacations package of $100+"
+        }
+      ],
+      "perks": [
+        "Free first checked bag for you and up to 3 companions",
+        "5,000 bonus points each account anniversary",
+        "50% off inflight purchases on JetBlue"
+      ],
+      "notes": []
+    },
+    {
+      "id": "jetblue_premier",
+      "name": "JetBlue Premier",
+      "segment": "personal",
+      "offered": true,
+      "fee": 499,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "JetBlue purchases",
+          "brand": "JetBlue"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and grocery stores",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "trueblue_travel",
+          "name": "TrueBlue Travel credit",
+          "amt": 300,
+          "cad": "y",
+          "note": "TrueBlue Travel purchases"
+        }
+      ],
+      "perks": [
+        "Priority Pass lounge access",
+        "Free first checked bag for you and up to 3 companions",
+        "Companion Pass credits: $500 after $15,000 and $1,500 more after $75,000 spend in a calendar year",
+        "5,000 bonus points each account anniversary"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "jetblue_business",
+      "name": "JetBlue Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 99,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "JetBlue purchases",
+          "brand": "JetBlue"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and office supply stores",
+          "cats": [
+            "dining",
+            "business"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "vacations",
+          "name": "JetBlue Vacations credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "JetBlue Vacations package of $100+"
+        }
+      ],
+      "perks": [
+        "Free first checked bag for you and up to 3 companions",
+        "5,000 bonus points each account anniversary",
+        "50% off inflight purchases on JetBlue"
+      ],
+      "notes": []
+    },
+    {
+      "id": "frontier",
+      "name": "Frontier Airlines",
+      "segment": "personal",
+      "offered": true,
+      "fee": 99,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/frontier-airlines-world-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 17,
+          "u": "x",
+          "what": "Frontier purchases (less on Basic fares)",
+          "brand": "Frontier"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Restaurants",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Two free checked bags on Frontier",
+        "$100 flight voucher after $2,500 spend in a card year",
+        "Priority boarding",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "lufthansa_miles_more",
+      "name": "Miles & More",
+      "segment": "personal",
+      "offered": true,
+      "fee": 89,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Miles & More partner airline tickets",
+          "brand": "Lufthansa Group"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Companion ticket after each account anniversary (taxes and fees apply)",
+        "Two Lufthansa Business Lounge vouchers a year",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "cert": "Companion ticket"
+    },
+    {
+      "id": "emirates_skywards_premium",
+      "name": "Emirates Skywards Premium",
+      "segment": "personal",
+      "offered": true,
+      "fee": 499,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Emirates purchases",
+          "brand": "Emirates"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Travel",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Emirates Skywards Gold the first year, kept with $40,000 spend",
+        "10,000 anniversary miles after $30,000 spend a year",
+        "Priority Pass Select",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "emirates_skywards_rewards",
+      "name": "Emirates Skywards Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 99,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Emirates purchases",
+          "brand": "Emirates"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Travel",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Emirates Skywards Silver the first year, kept with $20,000 spend",
+        "25% off buying Skywards Miles",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "breeze_easy",
+      "name": "Breeze Easy",
+      "segment": "personal",
+      "offered": true,
+      "fee": 89,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/breeze-airways/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "Breeze Airways (up to 10x depending on fare bundle)",
+          "brand": "Breeze Airways"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores and restaurants",
+          "cats": [
+            "groceries",
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "7,500 anniversary bonus points with eligible purchases",
+        "Zone 1 priority boarding",
+        "Free inflight Wi-Fi"
+      ],
+      "notes": []
+    },
+    {
+      "id": "carnival_rewards",
+      "name": "Carnival Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Carnival purchases (3x from the card plus up to 3x from Carnival Rewards)",
+          "brand": "Carnival"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and grocery stores (not Target or Walmart)",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Redeem for cruises, onboard activities and excursions",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "upromise",
+      "name": "Upromise",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/upromise-world-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 1.25,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ],
+          "cap": "1.529% when linked to an eligible 529 plan"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Cash back on gift card purchases through Upromise",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "gm_rewards",
+      "name": "GM Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/general-motors/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 7,
+          "u": "x",
+          "what": "GM purchases (up to 10x with GM Rewards membership)",
+          "brand": "GM"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Redeem points toward GM vehicles, accessories and service"
+      ],
+      "notes": []
+    },
+    {
+      "id": "gm_business",
+      "name": "GM Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/general-motors-business/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 7,
+          "u": "x",
+          "what": "GM purchases",
+          "brand": "GM"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Points redeem at GM dealers",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "barnes_noble",
+      "name": "Barnes & Noble",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/barnes-noble-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Barnes & Noble and Paper Source",
+          "brand": "Barnes & Noble"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "$25 Barnes & Noble gift card for every 2,500 points",
+        "Barnes & Noble Premium Membership with $7,500 spend a year"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_vacations",
+      "name": "Capital Vacations",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/capital-vacations/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Capital Vacations purchases",
+          "brand": "Capital Vacations"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "RCI, travel, gas and EV charging",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "3-night resort stay after $10,000 spend in a calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "rci_elite_rewards",
+      "name": "RCI Elite Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://cards.barclaycardus.com/banking/cards/rci-elite-rewards-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "RCI purchases",
+          "brand": "RCI"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Travel, rideshare, gas and EV charging",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "$250 RCI vacation credit after $10,000 spend in a calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    }
+  ]
+}

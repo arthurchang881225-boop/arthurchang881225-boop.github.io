@@ -1,8 +1,8 @@
 # Site data
 
 The Credit Card Bonus page (`credit-card-bonus.html`), the Bank Account Bonus page
-(`bank-account-bonus.html`) and the Referrals page (`referrals.html`) contain no
-offer content of their own. Their scripts in `js/` read
+(`bank-account-bonus.html`), the Card Benefits page (`card-benefits.html`) and the
+Referrals page (`referrals.html`) contain no offer content of their own. Their scripts in `js/` read
 these files and draw everything. To update a page, change its data and leave the
 HTML, CSS and JS alone.
 
@@ -11,6 +11,7 @@ HTML, CSS and JS alone.
 | `cards.json` | Weekly offer check (replaced each run) | Credit Card Bonus, Referrals, Home (bonus gallery) |
 | `transfers.json` | Weekly offer check (replaced each run) | Credit Card Bonus |
 | `banks.json` | Weekly bank bonus check (replaced each run). Nationwide offers only | Bank Account Bonus |
+| `benefits/*.json` | Weekly card benefits audit (rechecks only the most overdue cards) | Card Benefits |
 | `referrals.json` | Arthur, by hand. The weekly check never edits it | Credit Card Bonus, Bank Account Bonus, Referrals |
 
 Preview locally with a small web server. Pages opened straight from the file system
@@ -140,3 +141,68 @@ Each item:
 | `url` | Your referral link, exactly as the bank gave it |
 | `card_ids` | Ids from `cards.json` this link covers. When one of them appears on the Credit Card Bonus page, its Apply button uses this link. Use `[]` for bank accounts. One link often covers several cards (every Amex link except Hilton lists all Amex personal and business cards), so list each card under the link whose landing page fits it best, and only once: if an id is under two links, the later one wins |
 | `account_ids` | Bank accounts only: ids from `banks.json` this link covers, used by the Bank Account Bonus page's Open button |
+
+## benefits/ (Card Benefits catalog)
+
+The card catalog for the Card Benefits page: every rewards card (points, miles or cash
+back, personal and business) from the issuers listed in `index.json`, including cards
+closed to new applicants that people still hold. Visitors tick the cards they have;
+their picks stay in their own browser (localStorage key `card-benefits`), never here.
+
+- `index.json`: `categories` (rows of "Which card to use", in order; `everything` is the
+  base rate) and `issuers` (`{ "id", "name" }`; the page loads `<id>.json` for each).
+  A category may also have `nets` (only cards on these networks are listed, even at their
+  base rate, as for Costco, which takes only Visa in its warehouses and at its pumps),
+  `also` (another category whose rates count too: Costco gas also earns the gas rate) and
+  `note` (shown in the row's Note column).
+- `<issuer>.json`: `{ "issuer": "Chase", "cards": [ … ] }`, one file per issuer so a
+  recheck reads and changes one small file.
+
+Check the data with `node scripts/check-benefits.js` (no packages needed). It fails on
+schema errors, warns about unconfirmed foreign transaction fees or missing rotating
+categories, and lists the cards whose network is `null`. `--due 6` also prints the 6 cards most overdue for a recheck.
+
+### Keeping it current
+
+Benefits change a few times a year, so cards are rechecked on a schedule, not weekly:
+
+| Tier | Which cards | Recheck after |
+|---|---|---|
+| A | Annual fee $250+ or 3+ statement credits | 3 months |
+| B | Other cards with a fee | 6 months |
+| C | No annual fee | 12 months |
+
+The weekly card benefits audit (Mondays) rechecks the most overdue cards, plus any card
+that week's card news says changed, plus any card whose fee no longer matches
+`cards.json`. A card with an empty `checked` is due now.
+
+### Each card
+
+| Field | Type | Meaning |
+|---|---|---|
+| `id` | string | Stable snake_case id. Never rename it: visitors' saved picks match on it. Reuse the `cards.json` / `referrals.json` id when the card is there too |
+| `name`, `segment` | string | Card name without the bank's name; `"personal"` or `"business"` |
+| `offered` | boolean | `false` when the issuer no longer takes applications (shown as "No longer offered"); keep the card while accounts are open |
+| `fee` | number | Regular annual fee in dollars (ignore first-year waivers), 0 for none |
+| `net` | string or null | `"visa"`, `"mastercard"`, `"amex"` or `"discover"`, from the issuer's own wording. `null` when it varies by account (most Capital One cards) or can't be confirmed; Costco rows then tell visitors to check the logo on their card |
+| `ftf` | boolean or null | Charges a foreign transaction fee. `null` = the issuer's pages don't say; the page then tells visitors to check |
+| `image` | string | Card art in `images/cards/`, or `""` for a plain tile |
+| `source` | string | The issuer's own page the facts were read from (linked on the tile) |
+| `checked` | string | Date the facts were last read from `source` (YYYY-MM-DD), or `""` if never |
+| `earn` | array | Earn rates, below |
+| `credits` | array | Statement credits, below |
+| `perks`, `notes` | array of string | Shown on the tile. `notes` are short heads-ups about coming changes |
+| `ge`, `cert`, `act` | | Optional: Global Entry/PreCheck credit amount, certificate name, rotating-category calendar (`{ "rule": "chase" \| "disc", "cats": { "2026-Q4": "…" } }`). Kept for a later credit tracker |
+
+Each `earn` entry: `r` (rate), `u` (`"x"` points or `"%"` cash), `what` (wording), optional
+`cap`, and exactly one of: `cats` (category ids from `index.json`; `[]` for a category
+with no id), `brand` (an airline, hotel or store; gets its own row in "Which card to use"),
+or `rot` (`{ "2026-Q4": { "dining": 7, "groceries": 5 } }`, rotating categories by quarter).
+Exactly one entry per card has `"cats": ["everything"]`. Travel booked through the card's
+own travel site is `portal`, not `flights` or `hotels`.
+
+Each `credits` entry: `id` (stable within the card), `name`, `amt` (dollars per period),
+`cad` (`m` monthly, `q` quarterly, `h` twice a year, `y` yearly, `a` each card year,
+`o` one time with `end`), and optionally `dec` (a different December amount), `enroll`
+(needs enrollment first) and `note`. Only real statement credits with a dollar amount:
+spend-triggered vouchers, fee refunds and free nights go in `perks`.

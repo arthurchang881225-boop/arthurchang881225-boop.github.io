@@ -1,0 +1,2629 @@
+{
+  "issuer": "Chase",
+  "cards": [
+    {
+      "id": "chase_sapphire_preferred",
+      "name": "Sapphire Preferred",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Chase Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Lyft",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through Sep 30, 2027"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining, gas and EV charging, online groceries, streaming",
+          "cats": [
+            "dining",
+            "gas",
+            "groceries",
+            "streaming"
+          ],
+          "cap": "groceries: online only"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Other travel",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hotel",
+          "name": "Chase Travel hotel credit",
+          "amt": 100,
+          "cad": "a",
+          "tip": "Book a prepaid hotel on Chase Travel with the card before your card year ends."
+        },
+        {
+          "id": "doordash",
+          "name": "DoorDash non-restaurant promo",
+          "amt": 10,
+          "cad": "m",
+          "note": "Needs DashPass activated with the card"
+        },
+        {
+          "id": "appletv",
+          "name": "Activate a free year of Apple TV",
+          "amt": 0,
+          "cad": "o",
+          "end": "2026-12-31",
+          "note": "Activate from the card's benefits page"
+        }
+      ],
+      "perks": [
+        "Primary rental car coverage",
+        "Trip cancellation and interruption coverage up to $10,000 per person",
+        "DashPass (activate by Dec 31, 2029)"
+      ],
+      "notes": [
+        "Hyatt transfers are now 4:3"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "chase_sapphire_reserve",
+      "name": "Sapphire Reserve",
+      "segment": "personal",
+      "offered": true,
+      "fee": 795,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/chase_sapphire_reserve.png",
+      "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 8,
+          "u": "x",
+          "what": "Chase Travel, including The Edit",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Lyft rides",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through Sep 30, 2027"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Flights and hotels booked direct",
+          "cats": [
+            "flights",
+            "hotels"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining, including takeout and delivery",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "travel",
+          "name": "Annual travel credit",
+          "amt": 300,
+          "cad": "a",
+          "note": "Any travel purchase"
+        },
+        {
+          "id": "edit",
+          "name": "The Edit hotel credit",
+          "amt": 500,
+          "cad": "y",
+          "note": "Up to $250 per prepaid The Edit booking on Chase Travel; 2-night minimum"
+        },
+        {
+          "id": "stubhub",
+          "name": "StubHub credit",
+          "amt": 150,
+          "cad": "h",
+          "enroll": true,
+          "note": "StubHub and viagogo; through 2027"
+        },
+        {
+          "id": "doordash",
+          "name": "DoorDash promos",
+          "amt": 35,
+          "cad": "m",
+          "note": "$15 restaurant order plus two $10 grocery or retail orders; needs DashPass"
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft credit",
+          "amt": 10,
+          "cad": "m",
+          "note": "In-app Lyft credit; through Sep 30, 2027"
+        },
+        {
+          "id": "peloton",
+          "name": "Peloton credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "Peloton membership; through 2027"
+        }
+      ],
+      "perks": [
+        "Chase Sapphire Lounges and Priority Pass",
+        "Air Canada Maple Leaf Lounges when flying Star Alliance",
+        "Apple TV and Apple Music (activate by June 22, 2027)",
+        "IHG Platinum Elite status through 2027 (activate)",
+        "DashPass membership (activate by Dec 31, 2029)"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "chase_sapphire_reserve_business",
+      "name": "Sapphire Reserve for Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 795,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/chase_sapphire_reserve_business.jpg",
+      "source": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 8,
+          "u": "x",
+          "what": "Chase Travel, including The Edit",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Lyft",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through Sep 30, 2027"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Flights and hotels booked direct",
+          "cats": [
+            "flights",
+            "hotels"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Social media and search engine advertising",
+          "cats": [
+            "business"
+          ],
+          "cap": "up to $1 million a year"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "travel",
+          "name": "Annual travel credit",
+          "amt": 300,
+          "cad": "a",
+          "note": "Any travel purchase"
+        },
+        {
+          "id": "edit",
+          "name": "The Edit hotel credit",
+          "amt": 500,
+          "cad": "y",
+          "note": "Up to $250 per booking ($1,000 a year from 2027)"
+        },
+        {
+          "id": "zip",
+          "name": "ZipRecruiter credit",
+          "amt": 200,
+          "cad": "h"
+        },
+        {
+          "id": "doordash",
+          "name": "DoorDash promos",
+          "amt": 25,
+          "cad": "m",
+          "note": "Needs DashPass activated with the card"
+        },
+        {
+          "id": "google",
+          "name": "Google Workspace credit",
+          "amt": 200,
+          "cad": "y"
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft credit",
+          "amt": 10,
+          "cad": "m"
+        },
+        {
+          "id": "gift",
+          "name": "Curated gift card credit",
+          "amt": 50,
+          "cad": "h"
+        }
+      ],
+      "perks": [
+        "Chase Sapphire Lounges and Priority Pass",
+        "IHG Platinum Elite status through 2027"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "chase_ritz_carlton",
+      "name": "Ritz-Carlton",
+      "segment": "personal",
+      "offered": false,
+      "fee": 450,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/ritz-carlton",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Marriott hotels",
+          "brand": "Marriott"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining, car rentals, airlines",
+          "cats": [
+            "dining",
+            "car_rental",
+            "flights"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline incidental credit",
+          "amt": 300,
+          "cad": "a",
+          "note": "Bags, seat upgrades, lounge passes",
+          "tip": "Pay the fee with the card, then call Chase to request the credit."
+        }
+      ],
+      "perks": [
+        "Free night (up to 85,000 points) after each anniversary",
+        "Priority Pass and Chase Sapphire Lounges",
+        "Gold status and 15 elite night credits",
+        "Primary rental car coverage"
+      ],
+      "ge": 120,
+      "cert": "Free night certificate"
+    },
+    {
+      "id": "chase_freedom_flex",
+      "name": "Freedom Flex",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Rotating categories (activate each quarter)",
+          "rot": {
+            "2026-Q4": {
+              "dining": 5,
+              "groceries": 5
+            },
+            "2027-Q1": {
+              "groceries": 5,
+              "streaming": 5
+            }
+          },
+          "cap": "activate; first $1,500 a quarter"
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Chase Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Dining and drugstores",
+          "cats": [
+            "dining",
+            "drugstores"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Phone protection up to $800 per claim when you pay your phone bill with it",
+        "Combine points into a Sapphire card to transfer them",
+        "3% foreign transaction fee"
+      ],
+      "act": {
+        "rule": "chase",
+        "cats": {
+          "2026-Q4": "Grocery stores (excluding Walmart and Target), dining, American Red Cross",
+          "2027-Q1": "Grocery stores (excluding Walmart and Target), top streaming services"
+        }
+      }
+    },
+    {
+      "id": "chase_freedom_unlimited",
+      "name": "Freedom Unlimited",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "images/cards/chase_freedom_unlimited.png",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Chase Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Dining and drugstores",
+          "cats": [
+            "dining",
+            "drugstores"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Combine points into a Sapphire card to transfer them",
+        "3% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "ink_business_cash",
+      "name": "Ink Business Cash",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Office supply stores, internet, cable and phone",
+          "cats": [
+            "phone",
+            "internet"
+          ],
+          "cap": "first $25,000 a year combined"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Dining and gas",
+          "cats": [
+            "dining",
+            "gas"
+          ],
+          "cap": "first $25,000 a year combined"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Primary rental car coverage on business rentals",
+        "Combine points into a Sapphire card to transfer them",
+        "3% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "united_explorer",
+      "name": "United Explorer",
+      "segment": "personal",
+      "offered": true,
+      "fee": 150,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/united_explorer.jpg",
+      "source": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "United purchases (plus 6x as a MileagePlus member on flights)",
+          "brand": "United"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining, hotels booked with the hotel",
+          "cats": [
+            "dining",
+            "hotels"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "instacart",
+          "name": "Instacart credit",
+          "amt": 10,
+          "cad": "m"
+        },
+        {
+          "id": "ride",
+          "name": "Rideshare credit",
+          "amt": 5,
+          "cad": "m"
+        },
+        {
+          "id": "hotels",
+          "name": "United Hotels credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "Prepaid stays on United Hotels"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX flight credit",
+          "amt": 100,
+          "cad": "y"
+        },
+        {
+          "id": "avis",
+          "name": "Avis or Budget rental credit",
+          "amt": 50,
+          "cad": "y"
+        }
+      ],
+      "perks": [
+        "Free first checked bag for you and a companion",
+        "2 United Club one-time passes a year",
+        "Group 2 priority boarding",
+        "$100 United travel credit after $10,000 spend in a year"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "united_gateway",
+      "name": "United Gateway",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/united_gateway.jpg",
+      "source": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "United purchases",
+          "brand": "United"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas, local transit and rideshare",
+          "cats": [
+            "gas",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "25% back on in-flight purchases",
+        "2 free checked bags after $10,000 spend in a year"
+      ]
+    },
+    {
+      "id": "southwest_plus",
+      "name": "Southwest Rapid Rewards Plus",
+      "segment": "personal",
+      "offered": true,
+      "fee": 99,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Southwest Airlines purchases",
+          "brand": "Southwest"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas stations and grocery stores",
+          "cats": [
+            "gas",
+            "groceries"
+          ],
+          "cap": "first $5,000 combined per anniversary year; 1X after"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free",
+        "3,000 anniversary points each year",
+        "25% back on inflight drinks and Wi-Fi",
+        "Group 5 boarding for cardmember and up to 8 companions",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "southwest_priority",
+      "name": "Southwest Rapid Rewards Priority",
+      "segment": "personal",
+      "offered": true,
+      "fee": 229,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Southwest Airlines purchases",
+          "brand": "Southwest"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas stations and restaurants",
+          "cats": [
+            "gas",
+            "dining"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Lyft rides and Lyft products bought in the Lyft app",
+          "cats": [
+            "transit"
+          ],
+          "cap": "through 12/31/2027"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free",
+        "7,500 anniversary points each year",
+        "Preferred seat at booking and Extra Legroom upgrades for cardmember",
+        "25% back on inflight drinks and Wi-Fi",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "southwest_premier",
+      "name": "Southwest Rapid Rewards Premier",
+      "segment": "personal",
+      "offered": true,
+      "fee": 149,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Southwest Airlines purchases",
+          "brand": "Southwest"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores and restaurants",
+          "cats": [
+            "groceries",
+            "dining"
+          ],
+          "cap": "first $8,000 combined per anniversary year; 1X after"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Lyft rides and Lyft products bought in the Lyft app",
+          "cats": [
+            "transit"
+          ],
+          "cap": "through 12/31/2027"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free",
+        "6,000 anniversary points each year",
+        "15% flight discount code each anniversary year",
+        "Preferred seat within 48 hours of departure",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "marriott_boundless",
+      "name": "Marriott Bonvoy Boundless",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/marriott_boundless.png",
+      "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Marriott Bonvoy hotels (participating)",
+          "brand": "Marriott"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Grocery stores, gas stations and dining",
+          "cats": [
+            "groceries",
+            "gas",
+            "dining"
+          ],
+          "cap": "first $6,000 combined per year; 2X after"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline purchase credit",
+          "amt": 50,
+          "cad": "h",
+          "enroll": true,
+          "note": "$50 for each $250 spent directly with airlines; through 6/30/2027"
+        }
+      ],
+      "perks": [
+        "Free Night Award each account anniversary (up to 35,000 points)",
+        "Automatic Silver Elite status",
+        "15 Elite Night Credits each calendar year",
+        "Baggage delay insurance up to $100 a day"
+      ],
+      "notes": [],
+      "cert": "Free Night Award"
+    },
+    {
+      "id": "marriott_bountiful",
+      "name": "Marriott Bonvoy Bountiful",
+      "segment": "personal",
+      "offered": true,
+      "fee": 250,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Marriott Bonvoy hotels (participating)",
+          "brand": "Marriott"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Grocery stores and dining",
+          "cats": [
+            "groceries",
+            "dining"
+          ],
+          "cap": "first $15,000 combined per year; 2X after"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free Night Award after $15,000 in purchases each calendar year (up to 50,000 points)",
+        "1,000 bonus Marriott points per eligible stay",
+        "Automatic Gold Elite status and 15 Elite Night Credits each year",
+        "Baggage delay insurance up to $100 a day"
+      ],
+      "notes": [],
+      "cert": "Free Night Award"
+    },
+    {
+      "id": "marriott_bold",
+      "name": "Marriott Bonvoy Bold",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Marriott Bonvoy hotels (participating)",
+          "brand": "Marriott"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores",
+          "cats": [
+            "groceries"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Internet, cable, phone and select streaming services",
+          "cats": [
+            "internet",
+            "phone",
+            "streaming"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Taxicabs, limousines and rideshare",
+          "cats": [
+            "transit"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Select food delivery ordered directly from DoorDash, Caviar, Uber Eats, Grubhub and others",
+          "cats": []
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Automatic Silver Elite status",
+        "5 Elite Night Credits each calendar year",
+        "Pay Yourself Back on airline and Marriott purchases, up to $750 a year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ihg_premier_select",
+      "name": "IHG One Rewards Premier Select",
+      "segment": "personal",
+      "offered": true,
+      "fee": 350,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "images/cards/ihg_premier_select.jpg",
+      "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 12,
+          "u": "x",
+          "what": "IHG hotels and resorts",
+          "brand": "IHG"
+        },
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Dining and other travel (flights, non-IHG hotels, car rentals, rideshare)",
+          "cats": [
+            "dining",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline statement credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "After $250+ on flights bought directly from the airline; through 12/31/2027"
+        }
+      ],
+      "perks": [
+        "Automatic Platinum Elite status",
+        "Anniversary Free Night (up to 60,000 points) each year",
+        "5 Elite Night Credits after $15,000 spend in a calendar year",
+        "Save at least 30% on IHG points purchases",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120,
+      "cert": "Anniversary Free Night"
+    },
+    {
+      "id": "ihg_premier",
+      "name": "IHG One Rewards Premier",
+      "segment": "personal",
+      "offered": true,
+      "fee": 150,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "images/cards/ihg_premier.jpg",
+      "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "IHG hotels and resorts",
+          "brand": "IHG"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Flights booked directly with airlines, car rentals, dining, grocery stores and gas stations",
+          "cats": [
+            "flights",
+            "car_rental",
+            "dining",
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Other travel (non-IHG hotels, rideshare and similar)",
+          "cats": [
+            "hotels",
+            "transit"
+          ],
+          "cap": "through 12/31/2026"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline statement credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "After $250+ on flights bought directly from the airline; through 12/31/2027"
+        }
+      ],
+      "perks": [
+        "Automatic Gold Elite status",
+        "Anniversary Free Night (up to 50,000 points) each year",
+        "15 Elite Night Credits each calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": [
+        "From 2027, other travel stops earning 5x; direct airline tickets and car rentals keep it"
+      ],
+      "ge": 120,
+      "cert": "Anniversary Free Night"
+    },
+    {
+      "id": "ihg_traveler",
+      "name": "IHG One Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "images/cards/ihg_traveler.jpg",
+      "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "IHG hotels and resorts",
+          "brand": "IHG"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining, grocery stores and gas stations",
+          "cats": [
+            "dining",
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Utilities, internet, cable, phone and select streaming services",
+          "cats": [
+            "internet",
+            "phone",
+            "streaming"
+          ],
+          "cap": "through 12/31/2026; 2X after"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Automatic Silver Elite status",
+        "5 Elite Night Credits each calendar year",
+        "Gold Elite status and 10,000 bonus points after $15,000 spend in a calendar year",
+        "Save at least 30% on points purchases"
+      ],
+      "notes": [
+        "From 2027, the fourth Reward Night free needs $5,000 spend in a calendar year"
+      ]
+    },
+    {
+      "id": "world_of_hyatt",
+      "name": "World of Hyatt",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Hyatt hotels and resorts",
+          "brand": "Hyatt"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants, airline tickets bought directly from airlines, local transit and commuting, and gym memberships",
+          "cats": [
+            "dining",
+            "flights",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free Night Award every cardmember anniversary (Category 1-4 Hyatt hotels)",
+        "Extra Free Night Award after $15,000 spend in a calendar year",
+        "5 Tier Qualifying Night credits each calendar year",
+        "Discoverist status while the card is open"
+      ],
+      "notes": [],
+      "cert": "Free Night Award"
+    },
+    {
+      "id": "british_airways",
+      "name": "British Airways Visa Signature",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "British Airways, Aer Lingus, Iberia and LEVEL flights bought directly with the airline",
+          "brand": "British Airways"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Hotel stays booked directly with the hotel",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "reward_flight",
+          "name": "Reward Flight credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "Per transatlantic Reward Flight from the US on BA ($100 economy, $200 business or first); up to 3 a year, $600 max"
+        }
+      ],
+      "perks": [
+        "2,500 anniversary Avios each account anniversary year",
+        "Travel Together Ticket after $30,000 in purchases in a calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "cert": "Travel Together Ticket"
+    },
+    {
+      "id": "aer_lingus",
+      "name": "Aer Lingus Visa Signature",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Aer Lingus, British Airways, Iberia and LEVEL flights bought directly with the airline",
+          "brand": "Aer Lingus"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Hotel stays booked directly with the hotel",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "2,500 anniversary Avios each account anniversary year",
+        "Economy Companion Ticket after $30,000 in purchases in a calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "cert": "Economy Companion Ticket"
+    },
+    {
+      "id": "iberia",
+      "name": "Iberia Visa Signature",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Iberia, British Airways, Aer Lingus and LEVEL flights bought directly with the airline",
+          "brand": "Iberia"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Hotel stays booked directly with the hotel",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "2,500 anniversary Avios each account anniversary year",
+        "Extended warranty protection (one extra year)",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "disney_inspire",
+      "name": "Disney Inspire Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 149,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "%",
+          "what": "Disney+, Hulu and ESPN subscriptions bought directly",
+          "cats": [
+            "streaming"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Disney locations in the U.S.",
+          "brand": "Disney"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Gas stations",
+          "cats": [
+            "gas"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Grocery stores and restaurants",
+          "cats": [
+            "groceries",
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "streaming",
+          "name": "Disney streaming credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "$10+ on Disney+, Hulu or ESPN each month; activate each calendar year"
+        },
+        {
+          "id": "theme_park",
+          "name": "Theme park credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "After $200 on U.S. Disney theme park tickets each anniversary year"
+        }
+      ],
+      "perks": [
+        "$200 Disney Rewards Dollars after $2,000 on U.S. Disney Resort stays each anniversary year",
+        "Disney cardmember photo opportunities and park perks",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "prime_visa",
+      "name": "Prime Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Amazon.com, Prime Video and Whole Foods Market",
+          "brand": "Amazon",
+          "cap": "with an eligible Prime membership"
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Chase Travel purchases",
+          "cats": [
+            "portal"
+          ],
+          "cap": "with an eligible Prime membership"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Gas stations, restaurants, and local transit and commuting (including rideshare)",
+          "cats": [
+            "gas",
+            "dining",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Extra rotating rewards on Amazon.com for Prime members",
+        "Shop with Points at Amazon.com checkout",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "amazon_visa",
+      "name": "Amazon Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Amazon.com, Prime Video and Whole Foods Market",
+          "brand": "Amazon"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Chase Travel purchases",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Gas stations, restaurants, and local transit and commuting (including rideshare)",
+          "cats": [
+            "gas",
+            "dining",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Shop with Points at Amazon.com checkout",
+        "Baggage delay insurance up to $100 a day",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "doordash",
+      "name": "DoorDash Rewards Mastercard",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 4,
+          "u": "%",
+          "what": "DoorDash and Caviar orders",
+          "brand": "DoorDash"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Dining bought directly from a restaurant",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Grocery stores, online or in-store",
+          "cats": [
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "DashPass membership each year with $10,000 in annual card spend",
+        "Cell phone protection when you pay your phone bill with the card"
+      ],
+      "notes": []
+    },
+    {
+      "id": "instacart",
+      "name": "Instacart Mastercard",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Instacart.com and Instacart app purchases",
+          "brand": "Instacart",
+          "cap": "first $6,000 a year; 1% after"
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Chase Travel purchases",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Restaurants, gas stations and select streaming services",
+          "cats": [
+            "dining",
+            "gas",
+            "streaming"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Pay with Points at Instacart checkout",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "united_club",
+      "name": "United Club",
+      "segment": "personal",
+      "offered": true,
+      "fee": 695,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 11,
+          "u": "x",
+          "what": "United flights (6x MileagePlus plus 5x from the card)",
+          "brand": "United"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Prepaid Renowned Hotels and Resorts stays booked through United",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Airfare, trains, transit, cruises, hotels, car rentals, taxis, rideshare and tolls",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining, including takeout and eligible delivery",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "renowned",
+          "name": "Renowned Hotels & Resorts credit",
+          "amt": 200,
+          "cad": "a",
+          "note": "Prepaid stays booked through Renowned Hotels & Resorts for United"
+        },
+        {
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "amt": 12,
+          "cad": "m",
+          "dec": 18,
+          "enroll": true,
+          "note": "Up to $150 a calendar year; opt in each year"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amt": 200,
+          "cad": "a",
+          "note": "Flights booked directly with JSX"
+        }
+      ],
+      "perks": [
+        "United Club membership for you and one adult guest",
+        "Free first and second checked bags for you and one companion",
+        "Premier Access travel services",
+        "1,500 Premier qualifying points each year",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "chase_freedom_rise",
+      "name": "Freedom Rise",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Lyft rides",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through 09/30/2027"
+        },
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Automatic review for an upgrade to Freedom Unlimited",
+        "Purchase protection for 120 days, up to $500 per item",
+        "Extended warranty protection (one extra year)",
+        "3% foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "aeroplan",
+      "name": "Air Canada Aeroplan",
+      "segment": "personal",
+      "offered": true,
+      "fee": 195,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Air Canada purchases made directly with Air Canada",
+          "brand": "Air Canada"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Travel (flights, hotels, car rentals, transit)",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Grocery stores and dining",
+          "cats": [
+            "groceries",
+            "dining"
+          ],
+          "cap": "through 12/31/2026; 2x after"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas stations",
+          "cats": [
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "air_canada",
+          "name": "Air Canada credit",
+          "amt": 50,
+          "cad": "h",
+          "note": "Qualifying purchases made directly with Air Canada"
+        }
+      ],
+      "perks": [
+        "Automatic Aeroplan 25K status",
+        "Free first checked bag for you and up to 8 companions",
+        "5,000 Status Qualifying Credits each year",
+        "No foreign transaction fees"
+      ],
+      "notes": [
+        "Groceries and dining drop from 3x to 2x after Dec 31, 2026"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "united_quest",
+      "name": "United Quest",
+      "segment": "personal",
+      "offered": true,
+      "fee": 350,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "United flights (6x MileagePlus plus 4x from the card)",
+          "brand": "United"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Prepaid Renowned Hotels and Resorts stays booked through United",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Airfare, trains, transit, cruises, hotels, car rentals, taxis, rideshare and tolls",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining, including takeout and eligible delivery",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Select streaming services",
+          "cats": [
+            "streaming"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "renowned",
+          "name": "Renowned Hotels & Resorts credit",
+          "amt": 150,
+          "cad": "a",
+          "note": "Prepaid stays booked through Renowned Hotels & Resorts"
+        },
+        {
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "amt": 8,
+          "cad": "m",
+          "dec": 12,
+          "enroll": true,
+          "note": "Up to $100 a calendar year; enrollment required"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amt": 150,
+          "cad": "a",
+          "note": "Flights bought directly from JSX"
+        }
+      ],
+      "perks": [
+        "Free first and second checked bags for you and one companion",
+        "Group 2 priority boarding",
+        "10,000-mile award flight discount each anniversary year",
+        "25% back on onboard food, drinks and Wi-Fi",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "disney_premier",
+      "name": "Disney Premier Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 49,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Disney+, Hulu and ESPN subscriptions bought directly",
+          "cats": [
+            "streaming"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Disney locations in the U.S.",
+          "brand": "Disney"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Gas stations, grocery stores and restaurants",
+          "cats": [
+            "gas",
+            "groceries",
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "10% off select purchases at DisneyStore.com",
+        "10% off select dining at Disney parks and resorts",
+        "3% foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "disney_visa",
+      "name": "Disney Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "10% off Disney Store purchases",
+        "Cardmember photo opportunities at Disney parks",
+        "3% foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ink_business_preferred",
+      "name": "Ink Business Preferred",
+      "segment": "business",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Shipping, social media and search ads, internet, cable, phone and travel",
+          "cats": [
+            "business",
+            "internet",
+            "phone",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ],
+          "cap": "first $150,000 a year combined, then 1x"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Lyft rides",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through 09/30/2027"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Complimentary DashPass for at least 12 months (activate by 12/31/2027)",
+        "No foreign transaction fees",
+        "Employee cards at no additional cost"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ink_business_unlimited",
+      "name": "Ink Business Unlimited",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Lyft rides",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through 09/30/2027"
+        },
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "instacart",
+          "name": "Instacart credit",
+          "amt": 20,
+          "cad": "m",
+          "enroll": true,
+          "note": "Needs Instacart+; through 12/31/2027"
+        }
+      ],
+      "perks": [
+        "Primary rental car coverage on business rentals",
+        "Purchase protection for 120 days, up to $10,000 per item",
+        "Employee cards at no additional cost",
+        "3% foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ink_business_premier",
+      "name": "Ink Business Premier",
+      "segment": "business",
+      "offered": true,
+      "fee": 195,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/ink/premier",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Chase Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Lyft rides",
+          "cats": [
+            "transit"
+          ],
+          "cap": "Lyft only, through 09/30/2027"
+        },
+        {
+          "r": 2.5,
+          "u": "%",
+          "what": "Single purchases of $5,000 or more",
+          "cats": []
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Primary rental car coverage on business rentals",
+        "Cell phone protection up to $1,000 per claim",
+        "Purchase protection for 120 days, up to $10,000 per item",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "united_business",
+      "name": "United Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 150,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "United tickets, upgrades, inflight and United fees",
+          "brand": "United"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining, gas stations, office supply stores, local transit, rideshare, taxis, trains and tolls",
+          "cats": [
+            "dining",
+            "gas",
+            "business",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "travelbank",
+          "name": "United TravelBank cash",
+          "amt": 125,
+          "cad": "y",
+          "note": "After 5 United flight purchases of $100+ in a calendar year"
+        },
+        {
+          "id": "hotels",
+          "name": "United Hotels credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "$50 on each of the first 2 prepaid United Hotels stays"
+        },
+        {
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "amt": 8,
+          "cad": "m",
+          "dec": 12,
+          "enroll": true,
+          "note": "Up to $100 a year; enroll each year"
+        },
+        {
+          "id": "avis",
+          "name": "Avis or Budget credit",
+          "amt": 50,
+          "cad": "a",
+          "note": "$25 on each of the first 2 rentals booked via MileagePlus Travel"
+        },
+        {
+          "id": "instacart",
+          "name": "Instacart credit",
+          "amt": 10,
+          "cad": "m",
+          "note": "Needs Instacart+"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "Flights booked directly with JSX"
+        },
+        {
+          "id": "farelock",
+          "name": "FareLock credit",
+          "amt": 25,
+          "cad": "a",
+          "note": "FareLock on United flights"
+        }
+      ],
+      "perks": [
+        "2 United Club one-time passes each year",
+        "First checked bag free for you and one companion",
+        "Group 2 priority boarding",
+        "Primary rental car coverage on business rentals",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "united_club_business",
+      "name": "United Club Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 695,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "United tickets, upgrades, Economy Plus, inflight and United fees",
+          "brand": "United"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Renowned Hotels & Resorts stays booked through Chase Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "renowned",
+          "name": "Renowned Hotels & Resorts credit",
+          "amt": 200,
+          "cad": "a",
+          "note": "Prepaid stays booked via Renowned Hotels & Resorts"
+        },
+        {
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "amt": 12,
+          "cad": "m",
+          "dec": 18,
+          "enroll": true,
+          "note": "Up to $150 a year; enroll each year"
+        },
+        {
+          "id": "avis",
+          "name": "Avis or Budget credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "$50 on each of the first 2 rentals booked via MileagePlus Travel"
+        },
+        {
+          "id": "instacart",
+          "name": "Instacart credit",
+          "amt": 20,
+          "cad": "m",
+          "note": "Needs Instacart+"
+        },
+        {
+          "id": "jsx",
+          "name": "JSX credit",
+          "amt": 200,
+          "cad": "a",
+          "note": "Flights booked directly with JSX"
+        },
+        {
+          "id": "farelock",
+          "name": "FareLock credit",
+          "amt": 50,
+          "cad": "a",
+          "note": "FareLock on United flights"
+        }
+      ],
+      "perks": [
+        "United Club membership for you and one guest",
+        "Free first and second checked bags for you and one companion",
+        "Premier Access travel services",
+        "Employee cards at no additional cost",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "ihg_premier_business",
+      "name": "IHG One Rewards Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 200,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/IHG/business",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "IHG hotels (card earn only)",
+          "brand": "IHG"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Gas stations, dining, social media and search advertising",
+          "cats": [
+            "gas",
+            "dining",
+            "business"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Travel (not IHG hotels)",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ],
+          "cap": "through 12/31/2026"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "food",
+          "name": "IHG food and beverage credit",
+          "amt": 25,
+          "cad": "q",
+          "note": "At participating IHG hotels"
+        },
+        {
+          "id": "airline",
+          "name": "Airline credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "After $250+ on flights bought from the airline; through 12/31/2027"
+        },
+        {
+          "id": "expensify",
+          "name": "Expensify credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "Purchases made directly with Expensify"
+        },
+        {
+          "id": "instacart",
+          "name": "Instacart credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "Activate Instacart+ by 12/31/2027"
+        }
+      ],
+      "perks": [
+        "Platinum Elite status",
+        "Free Night after $60,000 spend a year (up to 50,000 points)",
+        "Fourth night free on award stays of 4+ nights",
+        "No foreign transaction fees"
+      ],
+      "notes": [
+        "From 2027, travel earns 5x only on direct airline tickets and car rentals"
+      ],
+      "ge": 120,
+      "cert": "Free Night"
+    },
+    {
+      "id": "southwest_performance_business",
+      "name": "Southwest Rapid Rewards Performance Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 299,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Southwest Airlines purchases",
+          "brand": "Southwest"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas stations, restaurants, hotels booked directly, local transit and rideshare",
+          "cats": [
+            "gas",
+            "dining",
+            "hotels",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free for you and up to 8 passengers",
+        "Preferred seat at booking",
+        "9,000 anniversary points each year",
+        "25% back on Southwest inflight purchases",
+        "No foreign transaction fees"
+      ],
+      "notes": [
+        "From 2027, earns 1 Tier Qualifying Point per $1 spent"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "southwest_premier_business",
+      "name": "Southwest Rapid Rewards Premier Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 149,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Southwest Airlines purchases",
+          "brand": "Southwest"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas stations and restaurants",
+          "cats": [
+            "gas",
+            "dining"
+          ],
+          "cap": "first $8,000 a year combined, then 1x"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free for you and up to 8 passengers",
+        "6,000 anniversary points each year",
+        "15% promo code each anniversary year",
+        "No foreign transaction fees"
+      ],
+      "notes": [
+        "From 2027, earns 1 Tier Qualifying Point per $1 spent"
+      ]
+    },
+    {
+      "id": "world_of_hyatt_business",
+      "name": "World of Hyatt Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 199,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Hyatt hotels and resorts",
+          "brand": "Hyatt"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Your top three categories each quarter (dining, shipping, advertising, airline tickets, transit, car rental, gas, internet, cable and phone)",
+          "cats": [
+            "dining",
+            "business",
+            "flights",
+            "transit",
+            "car_rental",
+            "gas",
+            "internet",
+            "phone"
+          ],
+          "cap": "top three categories each quarter"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Fitness clubs and gym memberships",
+          "cats": []
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hyatt",
+          "name": "Hyatt credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "$50 back on up to 2 Hyatt purchases of $50+"
+        }
+      ],
+      "perks": [
+        "Discoverist status",
+        "5 Discoverist upgrades to gift to employees",
+        "5 Tier-Qualifying Night credits per $10,000 spent",
+        "10% points back on redemptions after $50,000 spend a year"
+      ],
+      "notes": []
+    }
+  ]
+}

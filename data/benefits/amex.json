@@ -1,0 +1,1503 @@
+{
+  "issuer": "American Express",
+  "cards": [
+    {
+      "id": "amex_platinum",
+      "name": "Platinum Card",
+      "segment": "personal",
+      "offered": true,
+      "fee": 895,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/amex_platinum.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Flights booked with the airline or on Amex Travel",
+          "cats": [
+            "flights",
+            "portal"
+          ],
+          "cap": "first $500,000 a year"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Prepaid hotels on Amex Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hotel",
+          "name": "Hotel credit (Fine Hotels + Resorts / The Hotel Collection)",
+          "amt": 300,
+          "cad": "h",
+          "note": "Prepaid on Amex Travel; The Hotel Collection needs 2+ nights",
+          "tip": "Book and prepay the stay on Amex Travel before the half-year ends. The stay itself can be later."
+        },
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "amt": 100,
+          "cad": "q",
+          "enroll": true,
+          "note": "US Resy restaurants",
+          "tip": "Any meal paid with the card at a US Resy restaurant counts; no reservation needed."
+        },
+        {
+          "id": "lulu",
+          "name": "lululemon credit",
+          "amt": 75,
+          "cad": "q",
+          "enroll": true,
+          "note": "US stores (not outlets) or lululemon.com"
+        },
+        {
+          "id": "digital",
+          "name": "Digital entertainment credit",
+          "amt": 25,
+          "cad": "m",
+          "enroll": true,
+          "note": "Disney+, Hulu, ESPN+, YouTube, Paramount+, NYT and more",
+          "tip": "Pay one or two eligible subscriptions with the card so the full $25 gets used each month."
+        },
+        {
+          "id": "uber",
+          "name": "Uber Cash",
+          "amt": 15,
+          "dec": 35,
+          "cad": "m",
+          "note": "$35 in December; add the card to your Uber app",
+          "tip": "Uber Cash doesn't roll over. Use it on a ride or Uber Eats order before the month ends."
+        },
+        {
+          "id": "walmart",
+          "name": "Walmart+ membership credit",
+          "amt": 12.95,
+          "cad": "m",
+          "note": "Monthly Walmart+ paid with the card"
+        },
+        {
+          "id": "airline",
+          "name": "Airline fee credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "Bags, seats and lounge passes on the one airline you pick; not tickets"
+        },
+        {
+          "id": "clear",
+          "name": "CLEAR+ credit",
+          "amt": 219,
+          "cad": "y"
+        },
+        {
+          "id": "uberone",
+          "name": "Uber One membership credit",
+          "amt": 120,
+          "cad": "y",
+          "note": "Auto-renewing Uber One paid with the card"
+        },
+        {
+          "id": "oura",
+          "name": "Oura Ring credit",
+          "amt": 200,
+          "cad": "y",
+          "enroll": true,
+          "note": "Oura Ring bought on ouraring.com"
+        },
+        {
+          "id": "equinox",
+          "name": "Equinox credit",
+          "amt": 300,
+          "cad": "y",
+          "enroll": true,
+          "note": "Equinox+ app or an Equinox membership"
+        }
+      ],
+      "perks": [
+        "Centurion Lounges, Priority Pass (enroll), Delta Sky Club visits when flying Delta",
+        "Marriott Gold; Hilton Gold (enroll)",
+        "Avis, Hertz and National status (enroll)",
+        "Phone protection when you pay your phone bill with the card"
+      ],
+      "notes": [
+        "From Jan 1, 2027 Fine Hotels + Resorts also needs 2+ nights for the hotel credit"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "amex_gold",
+      "name": "Gold Card",
+      "segment": "personal",
+      "offered": true,
+      "fee": 325,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/amex_gold.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Restaurants worldwide",
+          "cats": [
+            "dining"
+          ],
+          "cap": "first $50,000 a year"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "US supermarkets",
+          "cats": [
+            "groceries"
+          ],
+          "cap": "first $25,000 a year"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Prepaid hotels on Amex Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Flights booked with the airline or on Amex Travel",
+          "cats": [
+            "flights"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "dining",
+          "name": "Dining credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "Grubhub, Five Guys, Cheesecake Factory and others"
+        },
+        {
+          "id": "uber",
+          "name": "Uber Cash",
+          "amt": 10,
+          "cad": "m",
+          "note": "Add the card to your Uber app"
+        },
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "amt": 50,
+          "cad": "h",
+          "enroll": true,
+          "note": "US Resy restaurants"
+        },
+        {
+          "id": "dunkin",
+          "name": "Dunkin' credit",
+          "amt": 7,
+          "cad": "m",
+          "enroll": true
+        }
+      ],
+      "perks": [
+        "$100 property credit on The Hotel Collection stays of 2+ nights",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "hilton_honors",
+      "name": "Hilton Honors Card",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 7,
+          "u": "x",
+          "what": "Hilton hotels",
+          "brand": "Hilton"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "US restaurants, US supermarkets, US gas stations",
+          "cats": [
+            "dining",
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Hilton Silver status",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "hilton_aspire",
+      "name": "Hilton Honors Aspire",
+      "segment": "personal",
+      "offered": true,
+      "fee": 550,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/hilton_aspire.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 14,
+          "u": "x",
+          "what": "Hilton hotels and resorts",
+          "brand": "Hilton"
+        },
+        {
+          "r": 7,
+          "u": "x",
+          "what": "Flights booked with the airline or on Amex Travel, select car rentals, US restaurants",
+          "cats": [
+            "flights",
+            "car_rental",
+            "dining"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "resort",
+          "name": "Hilton resort credit",
+          "amt": 200,
+          "cad": "h",
+          "note": "Paid at participating Hilton resorts"
+        },
+        {
+          "id": "flight",
+          "name": "Flight credit",
+          "amt": 50,
+          "cad": "q",
+          "note": "Flights booked with the airline or on Amex Travel"
+        },
+        {
+          "id": "clear",
+          "name": "CLEAR+ credit",
+          "amt": 219,
+          "cad": "y"
+        }
+      ],
+      "perks": [
+        "Free Night Reward each year, plus more after $30,000 and $60,000 spend",
+        "Hilton Diamond status"
+      ],
+      "cert": "Free Night Reward"
+    },
+    {
+      "id": "delta_reserve",
+      "name": "Delta SkyMiles Reserve",
+      "segment": "personal",
+      "offered": true,
+      "fee": 650,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/delta_reserve.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Delta purchases",
+          "brand": "Delta"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "amt": 20,
+          "cad": "m",
+          "enroll": true,
+          "note": "US Resy restaurants"
+        },
+        {
+          "id": "stays",
+          "name": "Delta Stays credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "Prepaid hotel or rental on delta.com/stays"
+        },
+        {
+          "id": "ride",
+          "name": "Rideshare credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "US rideshare"
+        }
+      ],
+      "perks": [
+        "Delta Sky Club: 15 visits a year, unlimited after $75,000 spend",
+        "Centurion Lounge access when flying Delta",
+        "Companion Certificate each renewal",
+        "$2,500 MQD Headstart toward Medallion status"
+      ],
+      "ge": 120,
+      "cert": "Companion Certificate"
+    },
+    {
+      "id": "delta_gold_business",
+      "name": "Delta SkyMiles Gold Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 150,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/delta_gold_business.png",
+      "source": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Delta purchases",
+          "brand": "Delta"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "US shipping and US advertising",
+          "cats": [
+            "business"
+          ],
+          "cap": "first $50,000 each a year"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "stays",
+          "name": "Delta Stays credit",
+          "amt": 150,
+          "cad": "y",
+          "note": "Prepaid hotel or rental on delta.com/stays"
+        },
+        {
+          "id": "ride",
+          "name": "Rideshare credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "US rideshare"
+        }
+      ],
+      "perks": [
+        "First checked bag free for you and up to 8 on the reservation",
+        "15% off Delta award flights",
+        "20% back on in-flight purchases",
+        "$200 Delta flight credit after $10,000 spend in a calendar year"
+      ]
+    },
+    {
+      "id": "amex_marriott_business",
+      "name": "Marriott Bonvoy Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 125,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/amex_marriott_business.png",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amex-marriott-bonvoy-business-credit-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Marriott hotels",
+          "brand": "Marriott"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Restaurants, US gas, US wireless, US shipping",
+          "cats": [
+            "dining",
+            "gas",
+            "phone",
+            "business"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free night (up to 35,000 points) after each renewal month",
+        "Second free night after $60,000 spend in a calendar year",
+        "Gold status and 15 elite night credits a year",
+        "7% off Marriott rooms"
+      ],
+      "cert": "Free night certificate"
+    },
+    {
+      "id": "amex_business_platinum",
+      "name": "Business Platinum",
+      "segment": "business",
+      "offered": true,
+      "fee": 895,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/amex_business_platinum.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Flights and prepaid hotels on Amex Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Key business categories and single purchases of $5,000+",
+          "cats": [
+            "business"
+          ],
+          "cap": "up to $2 million a year"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hotel",
+          "name": "Hotel credit (Fine Hotels + Resorts / The Hotel Collection)",
+          "amt": 300,
+          "cad": "h",
+          "note": "Prepaid on Amex Travel"
+        },
+        {
+          "id": "indeed",
+          "name": "Indeed hiring credit",
+          "amt": 90,
+          "cad": "q",
+          "enroll": true
+        },
+        {
+          "id": "hilton",
+          "name": "Hilton credit",
+          "amt": 50,
+          "cad": "q",
+          "enroll": true,
+          "note": "Paid at Hilton properties"
+        },
+        {
+          "id": "wireless",
+          "name": "Wireless phone credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "US wireless bill"
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT Business credit",
+          "amt": 300,
+          "cad": "y",
+          "enroll": true
+        },
+        {
+          "id": "adobe",
+          "name": "Adobe credit",
+          "amt": 250,
+          "cad": "y",
+          "enroll": true,
+          "note": "After $600 of Adobe spend"
+        },
+        {
+          "id": "clear",
+          "name": "CLEAR+ credit",
+          "amt": 219,
+          "cad": "y"
+        },
+        {
+          "id": "airline",
+          "name": "Airline fee credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "Incidentals on the one airline you pick; not tickets"
+        },
+        {
+          "id": "dell",
+          "name": "Dell credit",
+          "amt": 150,
+          "cad": "y",
+          "enroll": true,
+          "note": "$1,000 more after $5,000 of Dell spend"
+        }
+      ],
+      "perks": [
+        "Centurion, Priority Pass and Delta Sky Club lounge access",
+        "35% points back on flights paid with points on your chosen airline"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "amex_business_gold",
+      "name": "Business Gold",
+      "segment": "business",
+      "offered": true,
+      "fee": 375,
+      "net": "amex",
+      "ftf": false,
+      "image": "images/cards/amex_business_gold.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Your top 2 eligible categories each month (flights, US restaurants, US gas, US transit, US shipping, US ads and more)",
+          "cats": [
+            "flights",
+            "dining",
+            "gas",
+            "transit",
+            "business"
+          ],
+          "cap": "top 2 categories only; first $150,000 a year combined"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Flights and prepaid hotels on Amex Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "flex",
+          "name": "Flexible business credit",
+          "amt": 20,
+          "cad": "m",
+          "enroll": true,
+          "note": "Grubhub, office supply stores and UPS"
+        },
+        {
+          "id": "walmart",
+          "name": "Walmart+ membership credit",
+          "amt": 12.95,
+          "cad": "m"
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT Business credit",
+          "amt": 300,
+          "cad": "y",
+          "enroll": true
+        },
+        {
+          "id": "squarespace",
+          "name": "Squarespace credit",
+          "amt": 150,
+          "cad": "y",
+          "enroll": true
+        }
+      ],
+      "perks": [
+        "No preset spending limit",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "amex_blue_business_plus",
+      "name": "Blue Business Plus",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "amex",
+      "ftf": true,
+      "image": "images/cards/amex_blue_business_plus.jpg",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everyday business purchases",
+          "cats": [
+            "everything"
+          ],
+          "cap": "first $50,000 a year, then 1x"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Earns transferable Membership Rewards points with no annual fee",
+        "2.7% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "amex_blue_business_cash",
+      "name": "Blue Business Cash",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "amex",
+      "ftf": true,
+      "image": "images/cards/amex_blue_business_cash.png",
+      "source": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Cash back on business purchases",
+          "cats": [
+            "everything"
+          ],
+          "cap": "first $50,000 a year, then 1%"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "2.7% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "amex_blue_cash_preferred",
+      "name": "Blue Cash Preferred",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "amex",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "%",
+          "what": "U.S. supermarkets",
+          "cats": [
+            "groceries"
+          ],
+          "cap": "first $6,000 a year, then 1%"
+        },
+        {
+          "r": 6,
+          "u": "%",
+          "what": "Select U.S. streaming subscriptions",
+          "cats": [
+            "streaming"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Transit: taxis, rideshare, parking, tolls, trains, buses",
+          "cats": [
+            "transit"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "U.S. gas stations",
+          "cats": [
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "disney",
+          "name": "Disney streaming credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "Disney+, Hulu or ESPN subscription paid with the card"
+        }
+      ],
+      "perks": [
+        "Purchase and return protection",
+        "2.7% foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "amex_blue_cash_everyday",
+      "name": "Blue Cash Everyday",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "amex",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "U.S. supermarkets",
+          "cats": [
+            "groceries"
+          ],
+          "cap": "first $6,000 a year, then 1%"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "U.S. online retail purchases",
+          "cats": [],
+          "cap": "first $6,000 a year, then 1%"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "U.S. gas stations",
+          "cats": [
+            "gas"
+          ],
+          "cap": "first $6,000 a year, then 1%"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "disney",
+          "name": "Disney streaming credit",
+          "amt": 7,
+          "cad": "m",
+          "enroll": true,
+          "note": "Disney+, Hulu or ESPN subscription paid with the card"
+        }
+      ],
+      "perks": [],
+      "notes": []
+    },
+    {
+      "id": "delta_blue",
+      "name": "Delta SkyMiles Blue",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Delta purchases",
+          "brand": "Delta"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants, including U.S. takeout and delivery",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "20% back on Delta in-flight food and drinks",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "delta_gold",
+      "name": "Delta SkyMiles Gold",
+      "segment": "personal",
+      "offered": true,
+      "fee": 150,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Delta purchases",
+          "brand": "Delta"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and U.S. supermarkets",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "ride",
+          "name": "Rideshare credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. rideshare; starts after your first card renewal"
+        },
+        {
+          "id": "stays",
+          "name": "Delta Stays credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "Prepaid hotels or vacation rentals on delta.com/stays"
+        }
+      ],
+      "perks": [
+        "First checked bag free on Delta",
+        "20% back on Delta in-flight food and drinks",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "delta_platinum",
+      "name": "Delta SkyMiles Platinum",
+      "segment": "personal",
+      "offered": true,
+      "fee": 350,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Delta purchases and Delta Vacations",
+          "brand": "Delta"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Hotels booked directly",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and U.S. supermarkets",
+          "cats": [
+            "dining",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. Resy restaurants"
+        },
+        {
+          "id": "stays",
+          "name": "Delta Stays credit",
+          "amt": 150,
+          "cad": "y",
+          "note": "Prepaid hotels or vacation rentals on delta.com/stays"
+        },
+        {
+          "id": "rideshare",
+          "name": "Rideshare credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. rideshare with select providers"
+        }
+      ],
+      "perks": [
+        "Companion Certificate each year after renewal (Main Cabin round trip)",
+        "First checked bag free on Delta (second bag too on domestic flights)",
+        "$2,500 MQD Headstart toward Medallion status each year",
+        "$1 MQD for each $20 spent",
+        "Hertz Five Star status (enroll)",
+        "20% back on Delta in-flight food and drinks",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120,
+      "cert": "Companion Certificate"
+    },
+    {
+      "id": "hilton_surpass",
+      "name": "Hilton Honors Surpass",
+      "segment": "personal",
+      "offered": true,
+      "fee": 150,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 12,
+          "u": "x",
+          "what": "Hilton hotels and resorts",
+          "brand": "Hilton"
+        },
+        {
+          "r": 6,
+          "u": "x",
+          "what": "U.S. restaurants, U.S. supermarkets and U.S. gas stations",
+          "cats": [
+            "dining",
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "U.S. online retail purchases",
+          "cats": []
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hilton",
+          "name": "Hilton credit",
+          "amt": 50,
+          "cad": "q",
+          "note": "Purchases made directly with a Hilton property"
+        }
+      ],
+      "perks": [
+        "Hilton Honors Gold status",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "marriott_bevy",
+      "name": "Marriott Bonvoy Bevy",
+      "segment": "personal",
+      "offered": true,
+      "fee": 250,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Marriott Bonvoy hotels",
+          "brand": "Marriott"
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Restaurants worldwide and U.S. supermarkets",
+          "cats": [
+            "dining",
+            "groceries"
+          ],
+          "cap": "first $15,000 combined a calendar year, then 2x"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "1,000 bonus points per paid stay booked directly with Marriott",
+        "Marriott Bonvoy Gold Elite status",
+        "15 Elite Night Credits each calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "marriott_brilliant",
+      "name": "Marriott Bonvoy Brilliant",
+      "segment": "personal",
+      "offered": true,
+      "fee": 650,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Marriott Bonvoy hotels",
+          "brand": "Marriott"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Restaurants worldwide and flights booked directly with airlines",
+          "cats": [
+            "dining",
+            "flights"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "dining",
+          "name": "Brilliant dining credit",
+          "amt": 25,
+          "cad": "m",
+          "note": "Restaurants worldwide"
+        }
+      ],
+      "perks": [
+        "Free Night Award each year after renewal (up to 85,000 points)",
+        "Marriott Bonvoy Platinum Elite status",
+        "Earned Choice Award after $60,000 spend in a calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "cert": "Free Night Award"
+    },
+    {
+      "id": "hilton_business",
+      "name": "Hilton Honors Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 195,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/hilton-honors/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 12,
+          "u": "x",
+          "what": "Hilton hotels and resorts",
+          "brand": "Hilton"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ],
+          "cap": "first $100,000 a calendar year, then 3x"
+        }
+      ],
+      "credits": [
+        {
+          "id": "hilton",
+          "name": "Hilton credit",
+          "amt": 60,
+          "cad": "q",
+          "note": "Purchases made directly with a Hilton property"
+        }
+      ],
+      "perks": [
+        "Hilton Honors Gold status",
+        "Diamond status after $40,000 spend in a calendar year",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "delta_platinum_business",
+      "name": "Delta SkyMiles Platinum Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 350,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Delta purchases",
+          "brand": "Delta"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Hotels booked directly",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Transit, U.S. shipping and large purchases",
+          "cats": [
+            "transit",
+            "business"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. Resy restaurants"
+        },
+        {
+          "id": "ride",
+          "name": "Rideshare credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. rideshare"
+        },
+        {
+          "id": "stays",
+          "name": "Delta Stays credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "Prepaid hotels or vacation rentals on delta.com/stays"
+        }
+      ],
+      "perks": [
+        "Companion Certificate each year after renewal (Main Cabin round trip)",
+        "First checked bag free on Delta",
+        "$2,500 MQD Headstart toward Medallion status each year",
+        "$1 MQD for each $20 spent",
+        "Hertz Five Star status",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120,
+      "cert": "Companion Certificate"
+    },
+    {
+      "id": "delta_reserve_business",
+      "name": "Delta SkyMiles Reserve Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 650,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Delta purchases",
+          "brand": "Delta"
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Transit, U.S. shipping and U.S. office supply stores",
+          "cats": [
+            "transit",
+            "business"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "resy",
+          "name": "Resy dining credit",
+          "amt": 20,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. Resy restaurants"
+        },
+        {
+          "id": "ride",
+          "name": "Rideshare credit",
+          "amt": 10,
+          "cad": "m",
+          "enroll": true,
+          "note": "U.S. rideshare"
+        },
+        {
+          "id": "stays",
+          "name": "Delta Stays credit",
+          "amt": 250,
+          "cad": "y",
+          "note": "Prepaid hotels or vacation rentals on delta.com/stays"
+        }
+      ],
+      "perks": [
+        "Delta Sky Club: 15 visits a year when flying Delta",
+        "Companion Certificate each year after renewal (First, Comfort or Main)",
+        "$2,500 MQD Headstart and $1 MQD for each $10 spent",
+        "Hertz President's Circle status",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120,
+      "cert": "Companion Certificate"
+    },
+    {
+      "id": "amex_graphite_business_cash",
+      "name": "Graphite Business Cash Unlimited",
+      "segment": "business",
+      "offered": true,
+      "fee": 295,
+      "net": "amex",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/graphite-business-cash-unlimited-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Flights and prepaid hotels on Amex Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Return protection up to $300 per item",
+        "Car rental loss and damage insurance",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "amex_business_green",
+      "name": "Business Green Rewards",
+      "segment": "business",
+      "offered": true,
+      "fee": 95,
+      "net": "amex",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Flights, prepaid hotels and other prepaid travel on Amex Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Connects to QuickBooks for expense tracking"
+      ],
+      "notes": []
+    }
+  ]
+}

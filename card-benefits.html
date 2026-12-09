@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title.benefits">Arthur Chang | Card Benefits</title>
+    <meta name="description" content="Track the benefits of the credit cards you have: statement credits about to reset, annual fees against credits used, and which card to use for each purchase.">
+    <link rel="canonical" href="https://ayochillout.com/card-benefits">
+    <!-- Language: Chinese text, then the switcher (see js/i18n.js) -->
+    <script src="js/i18n-zh-tw.js"></script>
+    <script src="js/i18n.js"></script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!--
+      Card Benefits page.
+      Fixed layout only: js/card-benefits.js draws everything from data/benefits/
+      (index.json plus one file per issuer) and the cards the visitor picked, which stay in their browser
+      (localStorage). To add a card or change a credit, edit data/benefits.json.
+    -->
+
+    <!-- Shared page shell: navigation and theme control -->
+    <header>
+      <div class="header-top">
+        <div class="site-brand">
+          <h1><a href="/">Arthur Chang</a></h1>
+        </div>
+        <div class="nav-group">
+          <nav>
+            <ul>
+              <li><a href="/" data-i18n="nav.home">Home</a></li>
+              <li><a href="/about" data-i18n="nav.about">About</a></li>
+              <li><a href="/blog" data-i18n="nav.blog">Blog</a></li>
+              <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
+              <li><a href="/card-benefits" class="active" data-i18n="nav.benefits">Card Benefits</a></li>
+              <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
+              <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
+              <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+          </nav>
+          <button type="button" class="lang-toggle">中文</button>
+          <button class="theme-toggle" aria-label="Toggle theme" data-i18n-attr="aria-label:ui.theme">
+            <svg class="icon-sun" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+            <svg class="icon-moon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Intro -->
+      <section class="section-block page-intro animate-on-scroll">
+        <div class="section-header">
+          <h3 data-i18n="nav.benefits">Card Benefits</h3>
+          <a href="/credit-card-bonus" data-i18n="cb.findCard">Looking for a new card?</a>
+        </div>
+        <div class="ccb-intro">
+          <p class="ccb-lede" data-i18n="cb.lede">Pick the cards you have. See which one to use for every purchase, plus each card's earn rates, credits and perks.</p>
+          <p class="ccb-meta" data-i18n="cb.privacy">Your picks stay in this browser. Nothing is sent anywhere.</p>
+        </div>
+      </section>
+
+      <!-- Your cards: the picker, or a summary of the cards chosen.
+           js/card-benefits.js shows one or the other. -->
+      <section class="section-block ccb-toolbar cbt-cards-block">
+        <div class="ccb-panel cbt-summary" id="cbt-summary" hidden></div>
+
+        <div class="ccb-panel cbt-picker" id="cbt-picker">
+          <div class="cbt-picker-head">
+            <div>
+              <h4 class="ccb-panel-title" data-i18n="cb.picker.title">Which cards do you have?</h4>
+              <p class="ccb-meta" data-i18n-html="cb.picker.meta">Tap each one. <span id="cbt-catalog-count">0</span> cards to choose from.</p>
+            </div>
+            <input type="search" id="cbt-search" class="cbt-search" placeholder="Search cards" aria-label="Search cards" data-i18n-attr="placeholder:cb.search;aria-label:cb.search">
+          </div>
+          <div id="cbt-groups"><p class="ccb-meta" data-i18n="cb.loading">Loading cards&hellip;</p></div>
+          <div class="cbt-picker-foot">
+            <span class="ccb-meta" id="cbt-picked-count" aria-live="polite"></span>
+            <button type="button" data-act="done" id="cbt-done" hidden data-i18n="cb.done">Done</button>
+          </div>
+        </div>
+        <p class="ccb-meta cbt-status" id="cbt-status" role="status"></p>
+      </section>
+
+      <!-- The tracker, shown once at least one card is picked -->
+      <div id="cbt-tracker" hidden>
+        <!-- Best card for each kind of purchase, from the cards picked -->
+        <section class="section-block" id="cbt-swipe">
+          <div class="section-header">
+            <h3 data-i18n="cb.swipe">Which card to use</h3>
+          </div>
+          <p class="ccb-meta" data-i18n="cb.swipe.meta">Your best card for each kind of purchase, by earn rate. Points (x) are often worth more than 1 cent each, so a 2x points card can beat 2% cash back. Rotating 5% categories need activation.</p>
+          <div class="ccb-table-wrap">
+            <table class="ccb-table cbt-swipe-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="cb.th.purchase">Purchase</th>
+                  <th scope="col" data-i18n="cb.th.best">Best</th>
+                  <th scope="col" data-i18n="cb.th.nextBest">Next best</th>
+                  <th scope="col" data-i18n="cb.th.note">Note</th>
+                </tr>
+              </thead>
+              <tbody id="cbt-swipe-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- One expandable tile per card -->
+        <section class="section-block" id="cbt-cards">
+          <div class="section-header">
+            <h3 data-i18n="cb.yourCards">Your cards</h3>
+            <button type="button" class="ccb-text-button" data-act="expand" id="cbt-expand">Expand all</button>
+          </div>
+          <p class="ccb-meta" data-i18n="cb.yourCards.meta">Tap a card for its earn rates, credits and perks. Each card shows when and where its details were last checked.</p>
+          <div class="cbt-card-list" id="cbt-card-list"></div>
+        </section>
+
+        <p class="ccb-meta cbt-disclaimer" data-i18n="cb.disclaimer">Card terms change often. Check your card's benefits page before you count on a credit.</p>
+      </div>
+    </main>
+
+    <footer>
+      <!-- Footer links: social destinations with their logos -->
+      <div class="footer-links">
+        <a href="https://github.com/arthurchang881225-boop" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/arthurchangcpa" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg>LinkedIn</a>
+        <a href="https://www.instagram.com/ayo.chill.out" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg>Instagram</a>
+        <a href="https://open.spotify.com/user/s2gosrk3t6dteqrxak48hhbz8" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-spotify"></use></svg>Spotify</a>
+      </div>
+      <p class="copyright" data-i18n-html="footer.copyright">&copy; 2026 Arthur Chang. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="js/card-benefits.js"></script>
+  </body>
+</html>

@@ -1,0 +1,625 @@
+{
+  "issuer": "U.S. Bank",
+  "cards": [
+    {
+      "id": "us_bank_business_altitude_connect",
+      "name": "Business Altitude Connect",
+      "segment": "business",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/us_bank_business_altitude_connect.jpg",
+      "source": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect-credit-card.html",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Prepaid hotels and car rentals in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Travel, gas and EV charging",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "gas"
+          ],
+          "cap": "first $150,000 a year"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining, takeout, delivery and cell phone services",
+          "cats": [
+            "dining",
+            "phone"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Priority Pass with 4 lounge visits a year",
+        "$25 rideshare credit after 3 straight months of rideshare purchases",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "usbank_smartly",
+      "name": "Smartly",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ],
+          "cap": "up to 4% with Smartly Savings and qualifying U.S. Bank balances (first $10,000 a billing cycle)"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Earn up to 4% with a U.S. Bank savings relationship"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_cash_plus",
+      "name": "Cash+",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Two categories you choose each quarter (ground transportation, phone, internet, streaming, fast food, utilities, department stores and more)",
+          "cats": [
+            "transit",
+            "phone",
+            "internet",
+            "streaming"
+          ],
+          "cap": "the two categories you pick; first $2,000 a quarter combined"
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Prepaid travel booked in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "One everyday category you choose: gas and EV charging, grocery stores or restaurants",
+          "cats": [
+            "gas",
+            "groceries",
+            "dining"
+          ],
+          "cap": "the one category you pick"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Pick new categories every quarter"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_altitude_connect",
+      "name": "Altitude Connect",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Prepaid hotels and car rentals in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Travel: airlines, hotels, car rentals, taxis, rideshare, trains and cruises",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Gas stations and EV charging",
+          "cats": [
+            "gas"
+          ],
+          "cap": "first $1,000 a quarter"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining, streaming and grocery stores",
+          "cats": [
+            "dining",
+            "streaming",
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Priority Pass lounge access (enroll)",
+        "Global Entry or TSA PreCheck application fee credit",
+        "Trip cancellation and delay coverage",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_altitude_go",
+      "name": "Altitude Go",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Dining, takeout and restaurant delivery",
+          "cats": [
+            "dining"
+          ],
+          "cap": "first $2,000 a quarter, then 1x"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores, gas and EV charging, streaming",
+          "cats": [
+            "groceries",
+            "gas",
+            "streaming"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "streaming",
+          "name": "Streaming credit",
+          "amt": 15,
+          "cad": "a",
+          "note": "After 11 straight months of streaming purchases"
+        }
+      ],
+      "perks": [],
+      "notes": []
+    },
+    {
+      "id": "usbank_business_essentials",
+      "name": "Business Essentials",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.usbank.com/business-banking/business-credit-cards/business-essentials-credit-card.html",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 6,
+          "u": "%",
+          "what": "Prepaid hotels and car rentals in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ],
+          "cap": "up to 2.5% with a qualifying business checking balance"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "U.S. Bank Spend Management tools"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_business_essentials_plus",
+      "name": "Business Essentials Plus",
+      "segment": "business",
+      "offered": true,
+      "fee": 295,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.usbank.com/business-banking/business-credit-cards/business-essentials-plus-credit-card.html",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 10,
+          "u": "%",
+          "what": "Prepaid hotels and car rentals in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Your top category each month: airlines, cell phone, dining, office supply and shipping (and others)",
+          "cats": [
+            "flights",
+            "phone",
+            "dining",
+            "business"
+          ],
+          "cap": "top category each month; up to $200,000 a year"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ],
+          "cap": "up to 3.5% with qualifying business checking balances"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "U.S. Bank Spend Management tools"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_business_triple_cash",
+      "name": "Business Triple Cash Rewards",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.usbank.com/business-banking/business-credit-cards/business-triple-cash-back-credit-card.html",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Prepaid hotels and car rentals in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Gas and EV charging, office supply stores, cell phone service and restaurants",
+          "cats": [
+            "gas",
+            "business",
+            "phone",
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "software",
+          "name": "Software credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "After 11 straight months of software subscriptions"
+        }
+      ],
+      "perks": [
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_amazon_business_prime",
+      "name": "Amazon Business Prime",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.usbank.com/business-banking/business-credit-cards/amazon-business-credit-cards.html",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Amazon, Amazon Business, AWS and Whole Foods Market",
+          "brand": "Amazon",
+          "cap": "needs a Prime membership; first $150,000 a year"
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Prepaid travel in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Your top 3 categories each month outside Amazon",
+          "cats": [
+            "business",
+            "flights",
+            "hotels",
+            "car_rental",
+            "phone",
+            "drugstores",
+            "gas",
+            "dining",
+            "groceries"
+          ],
+          "cap": "top 3 categories each month; first $150,000 a year"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_amazon_business",
+      "name": "Amazon Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.usbank.com/business-banking/business-credit-cards/amazon-business-credit-cards.html",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Amazon, Amazon Business, AWS and Whole Foods Market",
+          "brand": "Amazon",
+          "cap": "first $150,000 a year"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Prepaid travel in the U.S. Bank Travel Center",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Your top 3 categories each month outside Amazon",
+          "cats": [
+            "business",
+            "flights",
+            "hotels",
+            "car_rental",
+            "phone",
+            "drugstores",
+            "gas",
+            "dining",
+            "groceries"
+          ],
+          "cap": "top 3 categories each month; first $150,000 a year"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_state_farm_premier",
+      "name": "State Farm Premier Cash Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://alliance.usbank.com/en-us/statefarm/credit-cards/premier-cash-rewards-visa-signature-credit-card.html",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Insurance premium payments",
+          "cats": [],
+          "cap": "first $4,000 a year"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Gas and EV charging, drugstores, grocery stores and dining",
+          "cats": [
+            "gas",
+            "drugstores",
+            "groceries",
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Cell phone protection up to $600",
+        "Auto deductible reimbursement up to $200"
+      ],
+      "notes": []
+    },
+    {
+      "id": "usbank_state_farm_business",
+      "name": "State Farm Business Cash Rewards",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://alliance.usbank.com/en-us/statefarm/credit-cards/business-cash-rewards-visa-signature-credit-card.html",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Insurance premium payments",
+          "cats": [],
+          "cap": "first $4,000 a year"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Gas and EV charging, office supply stores, dining and cell phone service",
+          "cats": [
+            "gas",
+            "business",
+            "dining",
+            "phone"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "software",
+          "name": "Software credit",
+          "amt": 100,
+          "cad": "a",
+          "note": "After 11 straight months of software subscriptions"
+        }
+      ],
+      "perks": [
+        "No foreign transaction fees",
+        "Cell phone protection up to $600"
+      ],
+      "notes": []
+    }
+  ]
+}

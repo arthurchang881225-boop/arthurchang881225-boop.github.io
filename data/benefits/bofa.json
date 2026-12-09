@@ -1,0 +1,708 @@
+{
+  "issuer": "Bank of America",
+  "cards": [
+    {
+      "id": "bofa_atmos_ascent",
+      "name": "Atmos Rewards Ascent",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Alaska and Hawaiian Airlines",
+          "brand": "Alaska / Hawaiian"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Gas, EV charging, cable, streaming, local transit and rideshare",
+          "cats": [
+            "gas",
+            "internet",
+            "streaming",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "$99 companion fare (plus taxes) each anniversary after $6,000 spend in the prior card year",
+        "Free first checked bag for you and up to 6 on Alaska and Hawaiian",
+        "20% back on in-flight purchases"
+      ],
+      "cert": "Companion fare"
+    },
+    {
+      "id": "alaska_atmos_business",
+      "name": "Atmos Rewards Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 195,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.alaskaair.com/atmosrewards/content/credit-cards/visa-small-business",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Alaska and Hawaiian Airlines",
+          "brand": "Alaska / Hawaiian"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "4 Alaska Lounge passes a year (one a quarter)",
+        "Free checked bag and preferred boarding on Alaska",
+        "Share points free with up to 10 Atmos members"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "bofa_premium_rewards_elite",
+      "name": "Premium Rewards Elite",
+      "segment": "personal",
+      "offered": true,
+      "fee": 550,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Travel and dining",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "dining"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline incidental credit",
+          "amt": 300,
+          "cad": "y"
+        },
+        {
+          "id": "lifestyle",
+          "name": "Lifestyle credit",
+          "amt": 150,
+          "cad": "y",
+          "note": "Streaming, food delivery, fitness, rideshare"
+        }
+      ],
+      "perks": [
+        "Up to 75% more points with top-tier Preferred Rewards banking",
+        "Priority Pass Select",
+        "20% off airfare paid with points through BofA Travel"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "bofa_premium_rewards",
+      "name": "Premium Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Travel and dining",
+          "cats": [
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "dining"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline incidental credit",
+          "amt": 100,
+          "cad": "y"
+        }
+      ],
+      "perks": [
+        "Up to 75% more points with top-tier Preferred Rewards banking",
+        "No foreign transaction fee"
+      ],
+      "ge": 100
+    },
+    {
+      "id": "bofa_customized_cash",
+      "name": "Customized Cash Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "One category you choose: gas and EV charging, dining, travel, drugstores, streaming, internet and cable, phone plans, online shopping or home improvement",
+          "cats": [
+            "gas",
+            "dining",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "drugstores",
+            "streaming",
+            "internet",
+            "phone"
+          ],
+          "cap": "the category you choose; change it once a month. Shares the first $2,500 a quarter with groceries"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Grocery stores and wholesale clubs",
+          "cats": [
+            "groceries",
+            "costco"
+          ],
+          "cap": "shares the first $2,500 a quarter with the 3% category"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Bonus on every purchase for BofA Preferred Rewards members",
+        "Cash rewards don't expire while the account is open"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_unlimited_cash",
+      "name": "Unlimited Cash Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Bonus on every purchase for BofA Preferred Rewards members",
+        "Cash rewards don't expire while the account is open"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_travel_rewards",
+      "name": "Travel Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Travel booked through BofA Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Points don't expire while the account is open",
+        "Redeem points as a statement credit for travel and dining"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_atmos_summit",
+      "name": "Atmos Rewards Summit",
+      "segment": "personal",
+      "offered": true,
+      "fee": 395,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Alaska and Hawaiian Airlines purchases",
+          "brand": "Alaska / Hawaiian"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Purchases in foreign currencies",
+          "cats": []
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ],
+          "cap": "10% more points with an eligible Bank of America account"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free checked bag and preferred boarding for you and up to 6 guests on Alaska and Hawaiian",
+        "8 Alaska Lounge passes each calendar year",
+        "$50 travel delay credit for delays of 2+ hours",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "bofa_royal_one",
+      "name": "Royal ONE",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Royal Caribbean, Celebrity Cruises and Silversea purchases",
+          "brand": "Royal Caribbean / Celebrity / Silversea"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores, gas and EV charging",
+          "cats": [
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "$100 cruise discount after $10,000 spent each year",
+        "Priority boarding",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_royal_one_plus",
+      "name": "Royal ONE Plus",
+      "segment": "personal",
+      "offered": true,
+      "fee": 99,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/royal-one-plus-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Royal Caribbean, Celebrity Cruises and Silversea purchases",
+          "brand": "Royal Caribbean / Celebrity / Silversea"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Airlines, hotels, dining, grocery stores, gas and EV charging",
+          "cats": [
+            "flights",
+            "hotels",
+            "dining",
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "$200 cruise discount after $20,000 spent each year",
+        "Priority suite boarding and luggage",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "bofa_allways_rewards",
+      "name": "Allways Rewards",
+      "segment": "personal",
+      "offered": true,
+      "fee": 59,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Allegiant purchases (air, hotel, car rental and attractions)",
+          "brand": "Allegiant"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Dining",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Priority check-in and boarding on Allegiant flights",
+        "Points don't expire while the account is open"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_norwegian_cruise",
+      "name": "Norwegian Cruise Line",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Norwegian Cruise Line purchases",
+          "brand": "Norwegian Cruise Line"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Air and hotel purchases",
+          "cats": [
+            "flights",
+            "hotels"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Redeem for cruises, upgrades and onboard credit"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_air_france_klm",
+      "name": "Air France KLM",
+      "segment": "personal",
+      "offered": true,
+      "fee": 89,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Air France, KLM and SkyTeam airline purchases",
+          "brand": "Air France KLM"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Dining",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "5,000 anniversary miles after $50 spent in the anniversary year",
+        "20 XP each anniversary, up to 160 XP with more spending",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_business_unlimited_cash",
+      "name": "Business Advantage Unlimited Cash Rewards",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://business.bankofamerica.com/en/credit-cards/business-advantage-unlimited-cash-rewards",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ],
+          "cap": "up to 2.62% with Preferred Rewards for Business"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free employee cards",
+        "QuickBooks downloads"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_business_customized_cash",
+      "name": "Business Advantage Customized Cash Rewards",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://business.bankofamerica.com/content/consumer/us/en/business/credit-cards/business-advantage-customized-cash-rewards/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "One category you choose: gas and EV charging, office supply, travel, TV and telecom, wireless, computer services or business consulting",
+          "cats": [
+            "gas",
+            "business",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit",
+            "internet",
+            "phone"
+          ],
+          "cap": "the category you choose; shares the first $50,000 a year with dining"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Dining",
+          "cats": [
+            "dining"
+          ],
+          "cap": "shares the first $50,000 a year with the 3% category"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Higher rates with Preferred Rewards for Business",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "bofa_business_travel_rewards",
+      "name": "Business Advantage Travel Rewards",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://business.bankofamerica.com/en/credit-cards/business-advantage-travel-rewards",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Travel booked at BofA Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ],
+          "cap": "up to 2.62x with Preferred Rewards for Business"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Free employee cards"
+      ],
+      "notes": []
+    }
+  ]
+}

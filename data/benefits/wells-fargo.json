@@ -1,0 +1,303 @@
+{
+  "issuer": "Wells Fargo",
+  "cards": [
+    {
+      "id": "wells_fargo_autograph",
+      "name": "Autograph",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Restaurants, travel, gas and EV charging, transit, streaming, phone plans",
+          "cats": [
+            "dining",
+            "flights",
+            "hotels",
+            "car_rental",
+            "gas",
+            "transit",
+            "streaming",
+            "phone"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Phone protection up to $600 per claim when you pay your phone bill with it",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "wells_fargo_active_cash",
+      "name": "Active Cash",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Cell phone protection up to $600",
+        "3% foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "wells_fargo_autograph_journey",
+      "name": "Autograph Journey",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels",
+          "cats": [
+            "hotels"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "Airlines",
+          "cats": [
+            "flights"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Restaurants and other travel (car rentals, cruises, travel agencies)",
+          "cats": [
+            "dining",
+            "car_rental"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "airline",
+          "name": "Airline credit",
+          "amt": 50,
+          "cad": "a",
+          "note": "Airline purchase of $50+"
+        }
+      ],
+      "perks": [
+        "Cell phone protection up to $1,000",
+        "Trip cancellation and lost baggage coverage",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "one_key",
+      "name": "One Key",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/one-key-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Expedia, Hotels.com and Vrbo",
+          "brand": "Expedia / Hotels.com / Vrbo"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Gas stations, grocery stores and dining",
+          "cats": [
+            "gas",
+            "groceries",
+            "dining"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "One Key Silver tier",
+        "Cell phone protection up to $1,000",
+        "Rewards are OneKeyCash for Expedia, Hotels.com and Vrbo",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "choice_privileges",
+      "name": "Choice Privileges",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/choice-hotel-privileges-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Choice Hotels stays",
+          "brand": "Choice Hotels"
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Gas stations, grocery stores, home improvement stores and phone plans",
+          "cats": [
+            "gas",
+            "groceries",
+            "phone"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Gold Elite status",
+        "Cell phone protection up to $800",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "choice_privileges_select",
+      "name": "Choice Privileges Select",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/choice-hotels-privileges-select-mastercard/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "Choice Hotels stays",
+          "brand": "Choice Hotels"
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Gas stations, grocery stores, home improvement stores and phone plans",
+          "cats": [
+            "gas",
+            "groceries",
+            "phone"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "30,000 bonus points each account anniversary",
+        "Platinum Elite status",
+        "Cell phone protection up to $800",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "wells_fargo_signify_business_cash",
+      "name": "Signify Business Cash",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free employee cards",
+        "3% foreign transaction fee"
+      ],
+      "notes": []
+    }
+  ]
+}

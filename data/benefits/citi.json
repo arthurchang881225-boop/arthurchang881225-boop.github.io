@@ -1,0 +1,755 @@
+{
+  "issuer": "Citi",
+  "cards": [
+    {
+      "id": "citi_strata_premier",
+      "name": "Strata Premier",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "Hotels, car rentals and attractions on Citi Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Air travel, other hotels, restaurants, supermarkets, gas and EV charging",
+          "cats": [
+            "flights",
+            "hotels",
+            "dining",
+            "groceries",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hotel",
+          "name": "Citi Travel hotel benefit",
+          "amt": 100,
+          "cad": "y",
+          "note": "$100 off one stay of $500+ before taxes",
+          "tip": "The discount applies at booking on Citi Travel."
+        }
+      ],
+      "perks": [
+        "Unlocks full-ratio ThankYou transfers for all your Citi cards",
+        "Trip delay and cancellation coverage",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "citi_strata",
+      "name": "Strata",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels, car rentals and attractions on Citi Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Supermarkets, gas and EV charging, select transit",
+          "cats": [
+            "groceries",
+            "gas",
+            "transit"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "One category you pick (change once a quarter; default is streaming)",
+          "cats": [
+            "streaming"
+          ],
+          "cap": "if streaming is your pick"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants",
+          "cats": [
+            "dining"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Pick your 3x category at citi.com/selfselect",
+        "3% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "citi_custom_cash",
+      "name": "Custom Cash",
+      "segment": "personal",
+      "offered": false,
+      "fee": 0,
+      "net": null,
+      "ftf": true,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-custom-cash-credit-card",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Your top eligible category each billing cycle",
+          "cats": [
+            "dining",
+            "groceries",
+            "gas",
+            "transit",
+            "streaming",
+            "drugstores"
+          ],
+          "cap": "top category only; first $500 a cycle"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Move points to Strata Premier to transfer them"
+      ]
+    },
+    {
+      "id": "citi_double_cash",
+      "name": "Double Cash",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everywhere (1% when you buy, 1% when you pay)",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Move points to Strata Premier to transfer them",
+        "3% foreign transaction fee"
+      ]
+    },
+    {
+      "id": "citi_aa_business",
+      "name": "AAdvantage Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 99,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "images/cards/citi_aa_business.jpg",
+      "source": "https://www.citi.com/credit-cards/citi-aadvantage-business-credit-card",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "American Airlines purchases",
+          "brand": "American Airlines"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Telecom, car rentals and gas stations",
+          "cats": [
+            "phone",
+            "car_rental",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free on domestic American itineraries",
+        "Preferred boarding",
+        "25% back on in-flight food and drink"
+      ]
+    },
+    {
+      "id": "citi_aa_platinum_select",
+      "name": "AAdvantage Platinum Select",
+      "segment": "personal",
+      "offered": true,
+      "fee": 99,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "images/cards/citi_aa_platinum_select.jpg",
+      "source": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "American Airlines purchases",
+          "brand": "American Airlines"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants and gas stations",
+          "cats": [
+            "dining",
+            "gas"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "First checked bag free on domestic American flights for you and up to 4 companions",
+        "Preferred boarding",
+        "25% off inflight food and drink on American",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "citi_aa_mileup",
+      "name": "AAdvantage MileUp",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": true,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 2,
+          "u": "x",
+          "what": "American Airlines purchases",
+          "brand": "American Airlines"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores, including grocery delivery",
+          "cats": [
+            "groceries"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "25% off inflight food and drink on American",
+        "Charges a foreign transaction fee"
+      ],
+      "notes": []
+    },
+    {
+      "id": "citi_att_pointsplus",
+      "name": "AT&T Points Plus",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 3,
+          "u": "x",
+          "what": "Gas and EV charging",
+          "cats": [
+            "gas"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Grocery stores",
+          "cats": [
+            "groceries"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "AT&T products and services",
+          "brand": "AT&T"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "monthly",
+          "name": "Monthly statement credit",
+          "amt": 20,
+          "cad": "m",
+          "note": "After $1,000+ in purchases in the billing cycle"
+        }
+      ],
+      "perks": [
+        "$10 per line off an eligible AT&T wireless bill with AutoPay",
+        "$10 off an eligible AT&T internet bill with AutoPay",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "costco_anywhere",
+      "name": "Costco Anywhere Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Gas at Costco",
+          "cap": "Costco gas and other gas share $7,000 a year, then 1%",
+          "cats": [
+            "costco_gas"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "%",
+          "what": "Other gas and EV charging",
+          "cats": [
+            "gas"
+          ],
+          "cap": "shares $7,000 a year with Costco gas, then 1%"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Restaurants and eligible travel, including Costco Travel",
+          "cats": [
+            "dining",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Other Costco and Costco.com purchases",
+          "cats": [
+            "costco",
+            "costco_online"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Needs a paid Costco membership; no annual fee with it",
+        "Cash back paid once a year as a certificate for Costco",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "costco_anywhere_business",
+      "name": "Costco Anywhere Visa Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/costco-anywhere-visa-business-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Gas at Costco",
+          "cap": "Costco gas and other gas share $7,000 a year, then 1%",
+          "cats": [
+            "costco_gas"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "%",
+          "what": "Other gas and EV charging",
+          "cats": [
+            "gas"
+          ],
+          "cap": "shares $7,000 a year with Costco gas, then 1%"
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Restaurants and eligible travel, including Costco Travel",
+          "cats": [
+            "dining",
+            "flights",
+            "hotels",
+            "car_rental",
+            "transit"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Other Costco and Costco.com purchases",
+          "cats": [
+            "costco",
+            "costco_online"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Needs a paid Costco membership; no annual fee with it",
+        "Cash back paid once a year as a certificate for Costco",
+        "No foreign transaction fees"
+      ],
+      "notes": []
+    },
+    {
+      "id": "citi_strata_elite",
+      "name": "Strata Elite",
+      "segment": "personal",
+      "offered": true,
+      "fee": 595,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 12,
+          "u": "x",
+          "what": "Hotels, car rentals and attractions on Citi Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Air travel on Citi Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 6,
+          "u": "x",
+          "what": "Restaurants on Citi Nights (Fri and Sat, 6 PM to 6 AM ET)",
+          "cats": [
+            "dining"
+          ],
+          "cap": "Citi Nights only; 3x at other times"
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "hotel",
+          "name": "Hotel benefit",
+          "amt": 300,
+          "cad": "y",
+          "note": "$300 off a stay of 2+ nights on Citi Travel"
+        },
+        {
+          "id": "splurge",
+          "name": "Splurge credit",
+          "amt": 200,
+          "cad": "y",
+          "note": "Up to 2 of 1stDibs, American Airlines, Best Buy, Future, Live Nation"
+        },
+        {
+          "id": "blacklane",
+          "name": "Blacklane credit",
+          "amt": 100,
+          "cad": "h",
+          "note": "Blacklane rides"
+        }
+      ],
+      "perks": [
+        "Priority Pass Select",
+        "4 Admirals Club passes a year",
+        "Trip cancellation, delay and lost luggage protection",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "citi_aa_executive",
+      "name": "AAdvantage Executive",
+      "segment": "personal",
+      "offered": true,
+      "fee": 695,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 12,
+          "u": "x",
+          "what": "AAdvantage Hotels and AAdvantage Cars bookings",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 4,
+          "u": "x",
+          "what": "American Airlines purchases",
+          "brand": "American Airlines",
+          "cap": "5x for the rest of the year after $150,000 spend"
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "aa_vacations",
+          "name": "American Airlines Vacations credit",
+          "amt": 250,
+          "cad": "h",
+          "note": "Packages booked on aavacations.com"
+        },
+        {
+          "id": "inkind",
+          "name": "Dining credit with inKind",
+          "amt": 100,
+          "cad": "h",
+          "enroll": true,
+          "note": "Add the card in the inKind app"
+        },
+        {
+          "id": "lyft",
+          "name": "Lyft credit",
+          "amt": 15,
+          "cad": "m",
+          "note": "After 3 eligible rides in a calendar month"
+        },
+        {
+          "id": "avis",
+          "name": "Avis and Budget credit",
+          "amt": 120,
+          "cad": "y",
+          "note": "Prepaid rentals on avis.com or budget.com"
+        },
+        {
+          "id": "inflight",
+          "name": "Inflight and Admirals Club purchase credit",
+          "amt": 100,
+          "cad": "y"
+        }
+      ],
+      "perks": [
+        "Admirals Club membership",
+        "First checked bag free on domestic American flights for you and up to 8 companions",
+        "Omni Champion status and a yearly Omni Free Night (enroll)",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "citi_aa_globe",
+      "name": "AAdvantage Globe",
+      "segment": "personal",
+      "offered": true,
+      "fee": 350,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 6,
+          "u": "x",
+          "what": "AAdvantage Hotels bookings",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "x",
+          "what": "American Airlines purchases",
+          "brand": "American Airlines"
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Restaurants, taxis, rideshare and public transit",
+          "cats": [
+            "dining",
+            "transit"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "turo",
+          "name": "Turo credit",
+          "amt": 240,
+          "cad": "y",
+          "enroll": true,
+          "note": "Up to $30 per Turo trip; link the card at Turo.com/Globe"
+        },
+        {
+          "id": "splurge",
+          "name": "Splurge credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "Up to 2 of 1stDibs, AAdvantage Hotels, Future, Live Nation"
+        },
+        {
+          "id": "inflight",
+          "name": "Inflight purchase credit",
+          "amt": 100,
+          "cad": "y",
+          "note": "Inflight purchases on American"
+        }
+      ],
+      "perks": [
+        "4 Admirals Club passes a year",
+        "First checked bag free on domestic American flights for you and up to 8 companions",
+        "Companion Certificate from the second card year ($99 plus taxes)",
+        "No foreign transaction fees"
+      ],
+      "notes": [],
+      "ge": 120,
+      "cert": "Companion Certificate"
+    }
+  ]
+}

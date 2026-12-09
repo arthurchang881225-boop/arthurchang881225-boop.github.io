@@ -1,0 +1,885 @@
+{
+  "issuer": "Capital One",
+  "cards": [
+    {
+      "id": "capital_one_venture_x",
+      "name": "Venture X",
+      "segment": "personal",
+      "offered": true,
+      "fee": 395,
+      "net": "visa",
+      "ftf": false,
+      "image": "images/cards/capital_one_venture_x.png",
+      "source": "https://www.capitalone.com/credit-cards/venture-x/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "Hotels and rental cars on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Flights and vacation rentals on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Capital One Entertainment purchases",
+          "cats": []
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "travel",
+          "name": "Capital One Travel credit",
+          "amt": 300,
+          "cad": "a",
+          "note": "Bookings on Capital One Travel"
+        }
+      ],
+      "perks": [
+        "10,000 bonus miles each anniversary",
+        "Capital One Lounges and Priority Pass (enroll)",
+        "Cell phone protection up to $800",
+        "Hertz status (enroll)",
+        "No foreign transaction fee"
+      ]
+    },
+    {
+      "id": "capital_one_venture",
+      "name": "Venture",
+      "segment": "personal",
+      "offered": true,
+      "fee": 95,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/venture/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels, vacation rentals, rental cars on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "$50 experience credit per Lifestyle Collection stay",
+        "Hertz Five Star status",
+        "No foreign transaction fee"
+      ],
+      "ge": 120
+    },
+    {
+      "id": "discover_it_cash_back",
+      "name": "Discover it Cash Back",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "discover",
+      "ftf": false,
+      "image": "images/cards/discover_it_cash_back.png",
+      "source": "https://www.discover.com/credit-cards/cash-back/it-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Rotating categories (activate each quarter)",
+          "rot": {
+            "2026-Q4": {
+              "dining": 5
+            },
+            "2027-Q1": {
+              "groceries": 5
+            }
+          },
+          "cap": "activate; first $1,500 a quarter"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Activation isn't retroactive, so activate before you spend",
+        "No foreign transaction fee"
+      ],
+      "act": {
+        "rule": "disc",
+        "cats": {
+          "2026-Q4": "Restaurants, entertainment, utilities",
+          "2027-Q1": "Groceries, home improvement, department stores"
+        }
+      }
+    },
+    {
+      "id": "capital_one_ventureone",
+      "name": "VentureOne",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/ventureone/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1.25,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Miles don't expire for the life of the account"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_quicksilver",
+      "name": "Quicksilver",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/quicksilver/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Capital One Entertainment purchases",
+          "cats": []
+        },
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Hertz Five Star status",
+        "Rewards don't expire for the life of the account"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_quicksilverone",
+      "name": "QuicksilverOne",
+      "segment": "personal",
+      "offered": true,
+      "fee": 39,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/quicksilverone/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Rewards don't expire for the life of the account"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_savor",
+      "name": "Savor",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/savor/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 8,
+          "u": "%",
+          "what": "Capital One Entertainment purchases",
+          "cats": []
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Grocery stores (not Walmart or Target), dining, entertainment and popular streaming services",
+          "cats": [
+            "groceries",
+            "dining",
+            "streaming"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Capital One Entertainment pre-sales",
+        "Hertz Five Star status"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_savor_student",
+      "name": "Savor Student",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/savor-student/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 8,
+          "u": "%",
+          "what": "Capital One Entertainment purchases",
+          "cats": []
+        },
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Grocery stores (not Walmart or Target), dining, entertainment and popular streaming services",
+          "cats": [
+            "groceries",
+            "dining",
+            "streaming"
+          ]
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Rewards don't expire for the life of the account"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_quicksilver_student",
+      "name": "Quicksilver Student",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Rewards don't expire for the life of the account"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_t_mobile",
+      "name": "T-Mobile Visa",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "visa",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/t-mobile/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "T-Mobile purchases",
+          "brand": "T-Mobile"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [],
+      "notes": []
+    },
+    {
+      "id": "capital_one_club_business",
+      "name": "Bass Pro Shops and Cabela's CLUB Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/credit-cards/club-business/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Bass Pro Shops and Cabela's purchases",
+          "brand": "Bass Pro Shops / Cabela's"
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "CLUB Points never expire for open accounts",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_spark_cash_plus",
+      "name": "Spark Cash Plus",
+      "segment": "business",
+      "offered": true,
+      "fee": 150,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Annual fee refunded each year you spend $150,000+",
+        "No foreign transaction fees",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_spark_cash",
+      "name": "Spark Cash",
+      "segment": "business",
+      "offered": true,
+      "fee": 95,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_spark_cash_select",
+      "name": "Spark Cash Select",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_spark_classic",
+      "name": "Spark Classic",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/spark-classic/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "capital_one_venture_x_business",
+      "name": "Venture X Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 395,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 10,
+          "u": "x",
+          "what": "Hotels and rental cars on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Flights and vacation rentals on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "travel",
+          "name": "Capital One Business Travel credit",
+          "amt": 300,
+          "cad": "a",
+          "note": "Bookings on Capital One Business Travel"
+        }
+      ],
+      "perks": [
+        "Capital One Lounges and Priority Pass",
+        "10,000 bonus miles each anniversary",
+        "Free employee cards"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "capital_one_venture_business",
+      "name": "Venture Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 95,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/venture-business/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 2,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [
+        {
+          "id": "travel",
+          "name": "Capital One Business Travel credit",
+          "amt": 50,
+          "cad": "a",
+          "note": "Bookings on Capital One Business Travel"
+        },
+        {
+          "id": "ads",
+          "name": "Advertising and software credit",
+          "amt": 50,
+          "cad": "a",
+          "note": "Qualifying advertising or software merchants"
+        }
+      ],
+      "perks": [
+        "No foreign transaction fees",
+        "Hertz Five Star status",
+        "Free employee cards"
+      ],
+      "notes": [],
+      "ge": 120
+    },
+    {
+      "id": "capital_one_ventureone_business",
+      "name": "VentureOne Business",
+      "segment": "business",
+      "offered": true,
+      "fee": 0,
+      "net": null,
+      "ftf": false,
+      "image": "",
+      "source": "https://www.capitalone.com/small-business/credit-cards/ventureone-business/",
+      "checked": "2026-12-08",
+      "earn": [
+        {
+          "r": 5,
+          "u": "x",
+          "what": "Hotels, vacation rentals and rental cars on Capital One Business Travel",
+          "cats": [
+            "portal"
+          ]
+        },
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No foreign transaction fees",
+        "Hertz Five Star status",
+        "Free employee cards"
+      ],
+      "notes": []
+    },
+    {
+      "id": "discover_it_miles",
+      "name": "Discover it Miles",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "discover",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.discover.com/credit-cards/travel/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 1.5,
+          "u": "x",
+          "what": "Everything",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "All miles earned matched at the end of your first year",
+        "Miles don't expire for the life of the account"
+      ],
+      "notes": []
+    },
+    {
+      "id": "discover_it_chrome",
+      "name": "Discover it Chrome",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "discover",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.discover.com/credit-cards/cash-back/chrome/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Gas stations and restaurants",
+          "cats": [
+            "gas",
+            "dining"
+          ],
+          "cap": "first $1,000 combined each quarter, then 1%"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "All cash back earned matched at the end of your first year"
+      ],
+      "notes": []
+    },
+    {
+      "id": "discover_it_student_cash_back",
+      "name": "Discover it Student Cash Back",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "discover",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.discover.com/credit-cards/student-credit-card/it-card/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 5,
+          "u": "%",
+          "what": "Rotating categories (activate each quarter), the same as Discover it Cash Back",
+          "rot": {
+            "2026-Q4": {
+              "dining": 5
+            },
+            "2027-Q1": {
+              "groceries": 5
+            }
+          },
+          "cap": "activate; first $1,500 a quarter"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "All cash back earned matched at the end of your first year"
+      ],
+      "notes": [],
+      "act": {
+        "rule": "disc",
+        "cats": {
+          "2026-Q4": "Restaurants, entertainment, utilities",
+          "2027-Q1": "Groceries, home improvement, department stores"
+        }
+      }
+    },
+    {
+      "id": "discover_it_student_chrome",
+      "name": "Discover it Student Chrome",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "discover",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.discover.com/credit-cards/student-credit-card/chrome-card/",
+      "checked": "2026-12-09",
+      "earn": [
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Gas stations and restaurants",
+          "cats": [
+            "gas",
+            "dining"
+          ],
+          "cap": "first $1,000 combined each quarter, then 1%"
+        },
+        {
+          "r": 1,
+          "u": "%",
+          "what": "Everything else",
+          "cats": [
+            "everything"
+          ]
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "All cash back earned matched at the end of your first year"
+      ],
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "categories": [
+    {
+      "id": "dining",
+      "label": "Dining"
+    },
+    {
+      "id": "groceries",
+      "label": "Groceries"
+    },
+    {
+      "id": "gas",
+      "label": "Gas and EV charging"
+    },
+    {
+      "id": "costco",
+      "label": "Costco warehouse",
+      "nets": [
+        "visa"
+      ],
+      "note": "Costco warehouses take only Visa cards and don't count as grocery stores."
+    },
+    {
+      "id": "costco_gas",
+      "label": "Costco gas",
+      "also": "gas",
+      "nets": [
+        "visa"
+      ],
+      "note": "Costco pumps take only Visa cards; most cards count it as gas."
+    },
+    {
+      "id": "costco_online",
+      "label": "Costco.com",
+      "nets": [
+        "visa",
+        "mastercard"
+      ],
+      "note": "Costco.com takes Visa and Mastercard."
+    },
+    {
+      "id": "flights",
+      "label": "Flights booked with the airline"
+    },
+    {
+      "id": "hotels",
+      "label": "Hotels booked with the hotel"
+    },
+    {
+      "id": "portal",
+      "label": "Travel booked on your card's travel site"
+    },
+    {
+      "id": "car_rental",
+      "label": "Car rentals"
+    },
+    {
+      "id": "transit",
+      "label": "Rideshare and transit"
+    },
+    {
+      "id": "streaming",
+      "label": "Streaming"
+    },
+    {
+      "id": "drugstores",
+      "label": "Drugstores"
+    },
+    {
+      "id": "phone",
+      "label": "Phone bill"
+    },
+    {
+      "id": "internet",
+      "label": "Internet and cable"
+    },
+    {
+      "id": "business",
+      "label": "Business shipping and advertising"
+    },
+    {
+      "id": "everything",
+      "label": "Everything else"
+    }
+  ],
+  "issuers": [
+    {
+      "id": "amex",
+      "name": "American Express"
+    },
+    {
+      "id": "chase",
+      "name": "Chase"
+    },
+    {
+      "id": "citi",
+      "name": "Citi"
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One"
+    },
+    {
+      "id": "bofa",
+      "name": "Bank of America"
+    },
+    {
+      "id": "barclays",
+      "name": "Barclays"
+    },
+    {
+      "id": "us-bank",
+      "name": "U.S. Bank"
+    },
+    {
+      "id": "wells-fargo",
+      "name": "Wells Fargo"
+    },
+    {
+      "id": "apple",
+      "name": "Apple"
+    }
+  ]
+}

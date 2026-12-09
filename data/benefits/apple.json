@@ -1,0 +1,38 @@
+{
+  "issuer": "Apple",
+  "cards": [
+    {
+      "id": "apple_card",
+      "name": "Apple Card",
+      "segment": "personal",
+      "offered": true,
+      "fee": 0,
+      "net": "mastercard",
+      "ftf": false,
+      "image": "",
+      "source": "https://www.apple.com/apple-card/",
+      "checked": "2026-12-07",
+      "earn": [
+        {
+          "r": 3,
+          "u": "%",
+          "what": "Apple, plus Uber, Uber Eats, Nike, Walgreens, Exxon Mobil and others with Apple Pay",
+          "brand": "Apple"
+        },
+        {
+          "r": 2,
+          "u": "%",
+          "what": "Everywhere with Apple Pay",
+          "cats": [
+            "everything"
+          ],
+          "cap": "Apple Pay only; 1% with the physical card"
+        }
+      ],
+      "credits": [],
+      "perks": [
+        "No annual, late or foreign transaction fees"
+      ]
+    }
+  ]
+}

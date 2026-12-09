@@ -9,10 +9,19 @@
           "name": "The Platinum Card from American Express",
           "issuer": "American Express",
           "image": "images/cards/amex_platinum.jpg",
-          "note": "The link also opens Amex's list of personal cards with referral offers, including the Gold Card.",
+          "note": "Opens the Platinum Card. Use \"Personal Cards\" or \"Business Cards\" at the top of Amex's page to apply for any other Amex card through the same link, including the Gold Card, Blue Cash, Delta SkyMiles and Marriott Bonvoy cards.",
           "url": "https://www.americanexpress.com/en-us/referral/personal/platinum-card?CORID=A~R~T~H~U~C~e~u~A~L-1794789490653-140308&GENCODE=349992803625302&XL=MIZNS&extlink=US-MGM-MOBI_OVERVIEW_PZN-native-137-205937-K5SH%3A9841&ref=ARTHUCeuAL",
           "card_ids": [
-            "amex_platinum"
+            "amex_platinum",
+            "amex_gold",
+            "amex_blue_cash_everyday",
+            "amex_blue_cash_preferred",
+            "delta_blue",
+            "delta_gold",
+            "delta_platinum",
+            "delta_reserve",
+            "marriott_bevy",
+            "marriott_brilliant"
           ]
         },
         {
@@ -20,12 +29,13 @@
           "name": "Hilton Honors cards from American Express",
           "issuer": "American Express",
           "image": "images/cards/hilton_aspire.jpg",
-          "note": "Choose the Hilton Honors, Surpass or Aspire card.",
+          "note": "Choose the Hilton Honors, Surpass or Aspire card, or the Hilton Honors Business card under \"Business Cards\".",
           "url": "https://www.americanexpress.com/en-us/credit-cards/referral/prospect/hilton-honors/personal?CORID=A~R~T~H~U~C~P~L~J~k-1794789500211-141264&GENCODE=349993550408112&XL=MIZNS&extlink=US-MGM-MOBI_OVERVIEW_PZN-native-117-205937-K7GE%3A9999&ref=ARTHUCPLJk",
           "card_ids": [
             "hilton_honors",
             "hilton_surpass",
-            "hilton_aspire"
+            "hilton_aspire",
+            "hilton_business"
           ]
         },
         {
@@ -33,10 +43,13 @@
           "name": "The Blue Business Plus Card from American Express",
           "issuer": "American Express",
           "image": "images/cards/amex_blue_business_plus.jpg",
-          "note": "Business card. Earns transferable Membership Rewards points with no annual fee.",
+          "note": "Business card. Earns transferable Membership Rewards points with no annual fee. The same link also covers the Business Platinum, Business Gold and Business Green cards, and every Amex personal card.",
           "url": "https://www.americanexpress.com/en-us/referral/business/bluebusinessplus-credit-card?CORID=A~R~T~H~U~C~0~s~U~z-1794789503779-139035&GENCODE=349993368934200&XL=MIZNS&extlink=US-MGM-MOBI_OVERVIEW_PZN-native-1110-205937-K44D%3A9933&ref=ARTHUC0sUz",
           "card_ids": [
-            "amex_blue_business_plus"
+            "amex_blue_business_plus",
+            "amex_business_platinum",
+            "amex_business_gold",
+            "amex_business_green"
           ]
         },
         {
@@ -44,7 +57,7 @@
           "name": "Marriott Bonvoy Business American Express Card",
           "issuer": "American Express",
           "image": "images/cards/amex_marriott_business.png",
-          "note": "Business card. Earns Marriott Bonvoy points.",
+          "note": "Business card. Earns Marriott Bonvoy points. The link also lists every other Amex personal and business card.",
           "url": "https://www.americanexpress.com/en-us/referral/business/marriott-bonvoy-business-american-express-card?CORID=A~R~T~H~U~C~7~e~W~R-1794789506967-138727&GENCODE=349993465088421&XL=MIZNS&extlink=US-MGM-MOBI_OVERVIEW_PZN-native-474-205937-KB9Q%3A9969&ref=ARTHUC7eWR",
           "card_ids": [
             "amex_marriott_business"
@@ -55,10 +68,12 @@
           "name": "Delta SkyMiles Gold Business American Express Card",
           "issuer": "American Express",
           "image": "images/cards/delta_gold_business.png",
-          "note": "Business card. Earns Delta SkyMiles.",
+          "note": "Business card. Earns Delta SkyMiles. The same link also covers the Delta SkyMiles Platinum and Reserve Business cards, and every other Amex card.",
           "url": "https://www.americanexpress.com/en-us/referral/business/delta-skymiles-gold?CORID=A~R~T~H~U~C~Q~W~c~3-1794789509223-141097&GENCODE=349993484180555&XL=MIZNS&extlink=US-MGM-MOBI_OVERVIEW_PZN-native-112-205937-K4DL%3A9906&ref=ARTHUCQWc3",
           "card_ids": [
-            "delta_gold_business"
+            "delta_gold_business",
+            "delta_platinum_business",
+            "delta_reserve_business"
           ]
         },
         {
@@ -78,12 +93,14 @@
           "name": "Chase business cards",
           "issuer": "Chase",
           "image": "images/cards/chase_sapphire_reserve_business.jpg",
-          "note": "Sapphire Reserve for Business, Ink Business Cash or Ink Business Unlimited.",
+          "note": "Sapphire Reserve for Business or any Ink card: Ink Business Cash, Unlimited, Preferred or Premier.",
           "url": "https://www.referyourchasecard.com/21h/BWFFJ918UH",
           "card_ids": [
             "chase_sapphire_reserve_business",
             "ink_business_cash",
-            "ink_business_unlimited"
+            "ink_business_unlimited",
+            "ink_business_preferred",
+            "ink_business_premier"
           ]
         },
         {
@@ -101,15 +118,19 @@
         },
         {
           "id": "capital-one",
-          "name": "Capital One travel cards",
+          "name": "Capital One Venture, Quicksilver and Savor cards",
           "issuer": "Capital One",
           "image": "images/cards/capital_one_venture_x.png",
-          "note": "Choose Venture X, Venture or VentureOne. Checking your offer does not affect your credit score.",
+          "note": "One eligibility check covers Venture X, Venture, VentureOne, Quicksilver and Savor, including versions for good or fair credit. Checking your offer does not affect your credit score.",
           "url": "https://i.capitalone.com/GCZg5VkvT",
           "card_ids": [
             "capital_one_venture_x",
             "capital_one_venture",
-            "capital_one_ventureone"
+            "capital_one_ventureone",
+            "capital_one_quicksilver",
+            "capital_one_quicksilverone",
+            "capital_one_savor",
+            "capital_one_savorone"
           ]
         }
       ]
@@ -120,14 +141,15 @@
       "items": [
         {
           "id": "chase-freedom",
-          "name": "Chase Freedom Unlimited or Freedom Flex",
+          "name": "Chase Freedom Unlimited, Freedom Flex or Slate",
           "issuer": "Chase",
           "image": "images/cards/chase_freedom_unlimited.png",
-          "note": "Choose either Freedom card on Chase's page.",
+          "note": "Choose Freedom Unlimited, Freedom Flex or Slate on Chase's page.",
           "url": "https://www.referyourchasecard.com/18s/NAHSMASQKN",
           "card_ids": [
             "chase_freedom_unlimited",
-            "chase_freedom_flex"
+            "chase_freedom_flex",
+            "chase_slate"
           ]
         },
         {
@@ -135,7 +157,7 @@
           "name": "The Blue Business Cash Card from American Express",
           "issuer": "American Express",
           "image": "images/cards/amex_blue_business_cash.png",
-          "note": "Business card with no annual fee.",
+          "note": "Business card with no annual fee. The link also lists every other Amex personal and business card.",
           "url": "https://www.americanexpress.com/en-us/referral/business/bluebusinesscash-credit-card?CORID=A~R~T~H~U~C~m~A~o~T-1794789511824-138759&GENCODE=349993435701590&XL=MIZNS&extlink=US-MGM-MOBI_OVERVIEW_PZN-native-1169-205937-K466%3A9956&ref=ARTHUCmAoT",
           "card_ids": [
             "amex_blue_business_cash"
@@ -143,13 +165,19 @@
         },
         {
           "id": "discover-it",
-          "name": "Discover it Cash Back",
+          "name": "Discover it cards",
           "issuer": "Discover",
           "image": "images/cards/discover_it_cash_back.png",
-          "note": "No annual fee.",
+          "note": "No annual fee. One eligibility check covers Discover it Cash Back, Miles, Chrome, Student and Secured. You also get a $100 statement credit if you make a payment within the first 3 months.",
           "url": "https://i.capitalone.com/GrbSDMbhZ",
           "card_ids": [
-            "discover_it_cash_back"
+            "discover_it_cash_back",
+            "discover_it_miles",
+            "discover_it_chrome",
+            "discover_it_student_cash_back",
+            "discover_it_student_chrome",
+            "discover_it_secured",
+            "discover_it_balance_transfer"
           ]
         }
       ]

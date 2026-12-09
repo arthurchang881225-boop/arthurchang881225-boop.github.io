@@ -138,5 +138,5 @@ Each item:
 | `image` | Card art path in `images/cards/`, or `""` for a placeholder |
 | `logo` | Bank accounts only (optional): a logo in `images/banks/`, shown when there is no `image` |
 | `url` | Your referral link, exactly as the bank gave it |
-| `card_ids` | Ids from `cards.json` this link covers. When one of them appears on the Credit Card Bonus page, its Apply button uses this link. Use `[]` for bank accounts |
+| `card_ids` | Ids from `cards.json` this link covers. When one of them appears on the Credit Card Bonus page, its Apply button uses this link. Use `[]` for bank accounts. One link often covers several cards (every Amex link except Hilton lists all Amex personal and business cards), so list each card under the link whose landing page fits it best, and only once: if an id is under two links, the later one wins |
 | `account_ids` | Bank accounts only: ids from `banks.json` this link covers, used by the Bank Account Bonus page's Open button |

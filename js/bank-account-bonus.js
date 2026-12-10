@@ -169,6 +169,22 @@
     return tiers[tiers.length - 1];
   }
 
+  /*
+    Until the checker is finished, accounts are ranked by what a typical visitor
+    could earn, not by the top tier: a $4,000 bonus that needs $1,000,000 shouldn't
+    lead the list. Typical means this much direct deposit a month, or this much
+    cash to leave in the account.
+  */
+  var TYPICAL_DD_MONTH = 3000;
+  var TYPICAL_DEPOSIT = 25000;
+
+  function typicalTier(a) {
+    var amount = isDirectDeposit(a) ? (TYPICAL_DD_MONTH * a.days) / 30 : TYPICAL_DEPOSIT;
+    var tier = null;
+    tiersOf(a).forEach(function (t) { if (t.need <= amount) tier = t; });
+    return tier;
+  }
+
   // "35,000 points" for points bonuses, "$900" for cash.
   function bonusText(a, tier) {
     if (a.points > 0 && a.cpp > 0) return tx('{n} points', { n: fmtInt(Math.round((tier.bonus * 100) / a.cpp)) });
@@ -242,19 +258,21 @@
   }
 
   /*
-    Accounts shown in the list and chart: current tab and type, ranked by the top
-    bonus. After the checker, the bonus the visitor can actually reach comes first.
+    Accounts shown in the list and chart: current tab and type, ranked by what a
+    typical visitor could earn (typicalTier), then by the top bonus. After the
+    checker, the bonus the visitor can actually reach comes first.
   */
   function visibleRows() {
     var rows = segmentAccounts().filter(function (a) {
       return state.type === 'all' || a.type === state.type;
     }).map(function (a) {
       var fit = checkFit(a);
-      return { a: a, fit: fit, top: topTier(a), earned: fit.fits && fit.tier ? fit.tier.bonus : 0 };
+      var typical = typicalTier(a);
+      return { a: a, fit: fit, top: topTier(a), earned: fit.fits && fit.tier ? fit.tier.bonus : 0, typical: typical ? typical.bonus : 0 };
     });
     rows.sort(function (x, y) {
       if (quizDone()) return y.earned - x.earned || y.top.bonus - x.top.bonus;
-      return y.top.bonus - x.top.bonus;
+      return y.typical - x.typical || y.top.bonus - x.top.bonus;
     });
     rows.forEach(function (r, i) { r.rank = i + 1; });
     return rows;
@@ -286,10 +304,12 @@
       personal: bold(String(personal.length)), business: bold(String(business.length))
     });
     var dd = best(personal.filter(isDirectDeposit));
-    var cash = best(personal.filter(function (a) { return !isDirectDeposit(a); }));
+    // Deposit offers: the most a typical deposit earns, not a top tier few can reach.
+    var cash = personal.filter(function (a) { return !isDirectDeposit(a) && typicalTier(a); })
+      .sort(function (x, y) { return typicalTier(y).bonus - typicalTier(x).bonus; })[0];
     var biz = best(business);
     if (dd) parts = parts.concat(sentence(tx(' With direct deposit, the biggest is {bonus} from {account}.'), { bonus: bold(bonusText(dd, topTier(dd))), account: dd.account }));
-    if (cash) parts = parts.concat(sentence(tx(" For savings you leave in place, it's {bonus} from {account}."), { bonus: bold(bonusText(cash, topTier(cash))), account: cash.account }));
+    if (cash) parts = parts.concat(sentence(tx(' With up to {usd} to deposit and leave in place, the most is {bonus} from {account}.'), { usd: fmtUsd(TYPICAL_DEPOSIT), bonus: bold(bonusText(cash, typicalTier(cash))), account: cash.account }));
     if (biz) parts = parts.concat(sentence(tx(' Businesses can earn up to {bonus} from {account}.'), { bonus: bold(bonusText(biz, topTier(biz))), account: biz.account }));
     fill(document.getElementById('bab-lede'), parts);
   }
@@ -385,7 +405,7 @@
     note.textContent = rows.length
       ? count + (quizDone()
         ? tx(', ranked by the bonus you could earn.')
-        : tx(', ranked by top bonus. Answer the questions above to see what you could earn.'))
+        : tx(', ranked by what {dd} a month in direct deposits, or a {cash} deposit, would earn. Answer the questions above to rank them by your own numbers.', { dd: fmtUsd(TYPICAL_DD_MONTH), cash: fmtUsd(TYPICAL_DEPOSIT) }))
       : tx('No accounts pay a bonus right now.');
   }
 
@@ -429,7 +449,12 @@
     var left = narrow ? 0 : Math.ceil(labelW) + 12;
     var right = Math.ceil(valueW) + 10;
     var maxVal = Math.max.apply(null, rows.map(function (r) { return r.top.bonus; })) || 1;
-    var step = maxVal > 1000 ? 500 : maxVal > 400 ? 200 : 100;
+    // Tick step: the smallest round step that leaves about 56px per tick label,
+    // so labels never run into each other on a phone.
+    var maxTicks = Math.max(2, Math.floor((width - left - right) / 56));
+    var step = [100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000].filter(function (s) {
+      return Math.ceil(maxVal / s) <= maxTicks;
+    })[0] || 10000;
     var axisMax = Math.ceil(maxVal / step) * step;
     function x(v) { return left + (v / axisMax) * (width - left - right); }
     var plotBottom = height - axisH;
@@ -437,7 +462,7 @@
     for (var v = 0; v <= axisMax; v += step) {
       svg.appendChild(svgEl('line', { 'class': 'ccb-chart-grid', x1: x(v), x2: x(v), y1: 0, y2: plotBottom }));
       var tick = svgEl('text', { 'class': 'ccb-chart-tick', x: x(v), y: plotBottom + 16, 'text-anchor': v === 0 && narrow ? 'start' : 'middle' });
-      tick.textContent = '$' + fmtInt(v);
+      tick.textContent = narrow && v >= 1000 ? '$' + (v / 1000) + 'k' : '$' + fmtInt(v);
       svg.appendChild(tick);
     }
 
@@ -577,6 +602,8 @@
     });
 
     (a.steps || []).forEach(function (s) { slot('steps').appendChild(el('li', null, s)); });
+    slot('more-sub').textContent = tx(tiers.length === 1 ? '1 tier' : '{n} tiers', { n: tiers.length }) + ' · ' +
+      tx((a.steps || []).length === 1 ? '1 step' : '{n} steps', { n: (a.steps || []).length });
 
     var facts = slot('facts');
     facts.appendChild(fact(tx('Who can get it'), a.eligibility));

@@ -1,12 +1,78 @@
 /*
   Home page script
   ----------------
-  Fills the "Record-high card bonuses this week" gallery from data/cards.json, the
-  same file the Credit Card Bonus page reads, so the home page updates with the
-  weekly offer check. The layout is the #home-bonus-template in index.html; this
-  file only copies it and fills in each card. If the data can't load, the section
-  is hidden.
+  1. "What changed this week": the newest week in data/changes.json (written by the
+     weekly site refresh, scripts/weekly-log.js). Each change links to its page.
+     The section stays hidden when there is nothing to show.
+  2. "Record-high card bonuses this week": the gallery, from data/cards.json, the
+     same file the Credit Card Bonus page reads. The layout is the
+     #home-bonus-template in index.html; this file only copies it and fills in each
+     card. If the data can't load, the section is hidden.
+  Change texts come from the data file and stay in English, like other offer details.
 */
+
+/* ─── 1. What changed this week ─── */
+(function () {
+  'use strict';
+
+  var SHOW = 6; // changes shown before "Show all"
+
+  var section = document.getElementById('home-changes');
+  var list = document.getElementById('home-changes-list');
+  var more = document.getElementById('home-changes-more');
+  if (!section || !list) return;
+
+  var PAGES = {
+    'credit-card-bonus': { href: '/credit-card-bonus', label: 'Card bonus' },
+    'card-benefits': { href: '/card-benefits', label: 'Card benefits' },
+    'bank-account-bonus': { href: '/bank-account-bonus', label: 'Bank bonus' }
+  };
+  var LOCALE = (window.I18N && window.I18N.locale) || 'en-US';
+
+  function item(change) {
+    var page = PAGES[change.page] || PAGES['credit-card-bonus'];
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = page.href;
+    var tag = document.createElement('span');
+    tag.className = 'changes-tag';
+    tag.textContent = tx(page.label);
+    var text = document.createElement('span');
+    text.className = 'changes-text';
+    text.textContent = change.text;
+    a.appendChild(tag);
+    a.appendChild(text);
+    li.appendChild(a);
+    return li;
+  }
+
+  fetch('data/changes.json', { cache: 'no-cache' })
+    .then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })
+    .then(function (data) {
+      var week = (data.weeks || [])[0];
+      if (!week || !(week.items || []).length) return;
+      var p = week.date.split('-').map(Number);
+      var when = new Date(p[0], p[1] - 1, p[2]).toLocaleDateString(LOCALE, { month: 'short', day: 'numeric' });
+      document.getElementById('home-changes-date').textContent = tx('Checked {date}', { date: when });
+      section.hidden = false;
+      week.items.slice(0, SHOW).forEach(function (c) { list.appendChild(item(c)); });
+      var rest = week.items.slice(SHOW);
+      if (rest.length && more) {
+        more.textContent = tx('Show all {n} changes', { n: week.items.length });
+        more.hidden = false;
+        more.addEventListener('click', function () {
+          rest.forEach(function (c) { list.appendChild(item(c)); });
+          more.hidden = true;
+        });
+      }
+    })
+    .catch(function () { /* the section stays hidden */ });
+})();
+
+/* ─── 2. Record-high card bonuses ─── */
 
 (function () {
   'use strict';

@@ -6,8 +6,9 @@
     <title data-i18n="title.referrals">Arthur Chang | Referrals</title>
     <meta name="description" content="Arthur Chang's referral links for credit cards and bank accounts.">
     <link rel="canonical" href="https://ayochillout.com/referrals">
-    <!-- Language: Chinese text, then the switcher (see js/i18n.js) -->
-    <script src="js/i18n-zh-tw.js"></script>
+    <!-- Theme before the styles so the page never flashes the wrong colors; then the language
+         switcher, which loads the Chinese text only when the page is shown in Chinese -->
+    <script src="js/theme.js"></script>
     <script src="js/i18n.js"></script>
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -26,15 +27,20 @@
           <h1><a href="/">Arthur Chang</a></h1>
         </div>
         <div class="nav-group">
-          <nav>
+          <!-- Site navigation. The four money tools sit under the Rewards menu (script.js opens it). -->
+          <nav aria-label="Site">
             <ul>
               <li><a href="/" data-i18n="nav.home">Home</a></li>
               <li><a href="/about" data-i18n="nav.about">About</a></li>
-              <li><a href="/blog" data-i18n="nav.blog">Blog</a></li>
-              <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
-              <li><a href="/card-benefits" data-i18n="nav.benefits">Card Benefits</a></li>
-              <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
-              <li><a href="/referrals" class="active" data-i18n="nav.referrals">Referrals</a></li>
+              <li class="nav-menu">
+                <button type="button" class="nav-menu-button active" aria-expanded="false" aria-controls="rewards-menu" data-i18n="nav.rewards">Rewards</button>
+                <ul class="nav-menu-list" id="rewards-menu" hidden>
+                  <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
+                  <li><a href="/card-benefits" data-i18n="nav.benefits">Card Benefits</a></li>
+                  <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
+                  <li><a href="/referrals" class="active" aria-current="page" data-i18n="nav.referrals">Referrals</a></li>
+                </ul>
+              </li>
               <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
           </nav>

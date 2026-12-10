@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="title.benefits">Arthur Chang | Card Benefits</title>
-    <meta name="description" content="Track the benefits of the credit cards you have: statement credits about to reset, annual fees against credits used, and which card to use for each purchase.">
+    <meta name="description" content="Pick the credit cards you have and see which one to use for every purchase, plus each card's earn rates, statement credits and perks.">
     <link rel="canonical" href="https://ayochillout.com/card-benefits">
-    <!-- Language: Chinese text, then the switcher (see js/i18n.js) -->
-    <script src="js/i18n-zh-tw.js"></script>
+    <!-- Theme before the styles so the page never flashes the wrong colors; then the language
+         switcher, which loads the Chinese text only when the page is shown in Chinese -->
+    <script src="js/theme.js"></script>
     <script src="js/i18n.js"></script>
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -16,7 +17,7 @@
       Card Benefits page.
       Fixed layout only: js/card-benefits.js draws everything from data/benefits/
       (index.json plus one file per issuer) and the cards the visitor picked, which stay in their browser
-      (localStorage). To add a card or change a credit, edit data/benefits.json.
+      (localStorage). To add a card or change a credit, edit data/benefits/<issuer>.json.
     -->
 
     <!-- Shared page shell: navigation and theme control -->
@@ -26,15 +27,20 @@
           <h1><a href="/">Arthur Chang</a></h1>
         </div>
         <div class="nav-group">
-          <nav>
+          <!-- Site navigation. The four money tools sit under the Rewards menu (script.js opens it). -->
+          <nav aria-label="Site">
             <ul>
               <li><a href="/" data-i18n="nav.home">Home</a></li>
               <li><a href="/about" data-i18n="nav.about">About</a></li>
-              <li><a href="/blog" data-i18n="nav.blog">Blog</a></li>
-              <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
-              <li><a href="/card-benefits" class="active" data-i18n="nav.benefits">Card Benefits</a></li>
-              <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
-              <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
+              <li class="nav-menu">
+                <button type="button" class="nav-menu-button active" aria-expanded="false" aria-controls="rewards-menu" data-i18n="nav.rewards">Rewards</button>
+                <ul class="nav-menu-list" id="rewards-menu" hidden>
+                  <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
+                  <li><a href="/card-benefits" class="active" aria-current="page" data-i18n="nav.benefits">Card Benefits</a></li>
+                  <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
+                  <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
+                </ul>
+              </li>
               <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
           </nav>
@@ -78,6 +84,11 @@
               <p class="ccb-meta" data-i18n-html="cb.picker.meta">Tap each one. <span id="cbt-catalog-count">0</span> cards to choose from.</p>
             </div>
             <input type="search" id="cbt-search" class="cbt-search" placeholder="Search cards" aria-label="Search cards" data-i18n-attr="placeholder:cb.search;aria-label:cb.search">
+          </div>
+          <!-- Bank chips (one bank at a time, or all) and the closed-cards switch; js/card-benefits.js fills them -->
+          <div class="cbt-filters">
+            <div class="cbt-issuers" id="cbt-issuers" role="group" aria-label="Bank" data-i18n-attr="aria-label:cb.bank"></div>
+            <label class="ccb-switch cbt-closed-switch" id="cbt-closed-switch" hidden><input type="checkbox" id="cbt-show-closed"> <span id="cbt-closed-label"></span></label>
           </div>
           <div id="cbt-groups"><p class="ccb-meta" data-i18n="cb.loading">Loading cards&hellip;</p></div>
           <div class="cbt-picker-foot">
@@ -136,6 +147,7 @@
       <p class="copyright" data-i18n-html="footer.copyright">&copy; 2026 Arthur Chang. All rights reserved.</p>
     </footer>
     <script src="script.js"></script>
+    <script src="js/card-catalog.js"></script>
     <script src="js/card-benefits.js"></script>
   </body>
 </html>

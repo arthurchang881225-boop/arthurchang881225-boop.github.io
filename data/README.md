@@ -8,21 +8,45 @@ HTML, CSS and JS alone.
 
 | File | Who changes it | Used by |
 |---|---|---|
-| `cards.json` | Weekly offer check (replaced each run) | Credit Card Bonus, Referrals, Home (bonus gallery) |
-| `transfers.json` | Weekly offer check (replaced each run) | Credit Card Bonus |
-| `banks.json` | Weekly bank bonus check (replaced each run). Nationwide offers only | Bank Account Bonus |
-| `benefits/*.json` | Weekly card benefits audit (rechecks only the most overdue cards) | Card Benefits |
-| `referrals.json` | Arthur, by hand. The weekly check never edits it | Credit Card Bonus, Bank Account Bonus, Referrals |
+| `cards.json` | Weekly site refresh, part A (welcome offers only) | Credit Card Bonus, Referrals, Home (bonus gallery) |
+| `transfers.json` | Weekly site refresh, part A | Credit Card Bonus |
+| `banks.json` | Weekly site refresh, part B. Nationwide offers only | Bank Account Bonus |
+| `benefits/*.json` | Weekly site refresh: part C rechecks the most overdue cards; part A updates a card when its offer page shows a different fee, earn rate or credit | Card Benefits, Credit Card Bonus (fee, earn rates, credits, perks) |
+| `history.json` | `scripts/weekly-log.js` only (run by the weekly site refresh) | Credit Card Bonus (offer-history sparkline) |
+| `changes.json` | `scripts/weekly-log.js` only (run by the weekly site refresh) | Home ("What changed this week") |
+| `referrals.json` | Arthur, by hand. The weekly refresh never edits it | Credit Card Bonus, Bank Account Bonus, Referrals |
 
-Preview locally with a small web server. Pages opened straight from the file system
-can't load JSON. The site links to clean addresses such as `/about`, which GitHub
-Pages maps to `about.html`; `serve` does the same locally:
+The weekly site refresh is one scheduled Claude task (Mondays 1:30 AM). After writing
+the week's data it runs `node scripts/weekly-log.js`, then both checks below, and
+commits only data paths as "Weekly site refresh: <date>".
+
+Checks (plain Node, no packages; exit code 1 on errors):
 
 ```bash
-npx serve
+node scripts/check-offers.js
+```
+
+```bash
+node scripts/check-benefits.js
+```
+
+The GitHub Action in `.github/workflows/deploy.yml` runs both on every push to `main`
+and deploys to GitHub Pages only when they pass, so a broken file never goes live.
+
+Preview locally with the small server in `scripts/` (pages opened straight from the
+file system can't load JSON). It maps clean addresses such as `/about` to `about.html`,
+as GitHub Pages does:
+
+```bash
+node scripts/serve.js
 ```
 
 ## cards.json
+
+Only the welcome offers. Each card's annual fee, earn rates, statement credits and perks
+come from the card catalog (`benefits/`, same `id`), which the Credit Card Bonus page
+joins in when it loads. Every card here must be in the catalog with the same issuer name
+and segment (`check-offers.js` fails otherwise). Offer history is in `history.json`.
 
 ```jsonc
 {
@@ -47,23 +71,69 @@ Each card:
 | `spend`, `months` | number | Minimum spend and the months to reach it |
 | `ends` | string | Offer end date `YYYY-MM-DD`, or `""` |
 | `best_ever`, `best_note` | number, string | Best public bonus before today, with a short note |
-| `annual_fee` | number | The regular yearly fee in dollars (also for cards whose first year is free) |
-| `first_year_fee` | number | What the first year costs. Equal to `annual_fee` unless the first year is waived or reduced; the page then crosses out the regular fee |
+| `first_year_fee` | number or null | `null` when the first year costs the regular fee (the catalog's `fee`). A number only when the first year is waived or reduced (for example 0); the page then crosses out the regular fee |
 | `fee_note` | string | Only extra fee facts, such as "$249 per authorized user", or `""`. Never "Not waived", "No annual fee" or the first-year waiver, which the page shows itself |
 | `cpp` | number | Cents per point used for the estimated value |
 | `rule_family` | string | Groups cards that share a bonus rule (for example `ihg_personal`) |
 | `amex_credit`, `chase_524`, `barclays` | boolean | Card counts toward the Amex 5-card limit (kept for reference; the checker doesn't ask about it), is subject to Chase 5/24, or is a Barclays card |
-| `verified` | string | Where and when the offer was checked (for the weekly check; not shown on the page) |
-| `history` | array of `{ "month": "YYYY-MM", "points": number }` | Past offers, oldest first. Two or more entries draw the sparkline |
-| `history_source` | string | Where the history came from (not shown on the page) |
-| `earn` | array of `{ "rate": "5x", "what": "…" }` | Earning rates, one entry per category. The page puts categories with the same `rate` on one row, highest rate first |
-| `credits` | array of `{ "label", "value", "annual": number }` | Statement credits, largest first. `value` is the wording ("$25 a month"); `annual` is the yearly dollar value, or 0 when it can't be counted per year (per stay, after a spend threshold). The page adds up `annual` as the yearly total |
-| `highlights` | array of `{ "label", "value" }` | Other perks: lounges, status, free nights, certificates. `value` is a short note or `""` |
+| `verified` | string | Where and when the offer was checked (for the weekly refresh; not shown on the page) |
+
+From the catalog, the page shows: `fee` as the annual fee; each `earn` entry as a rate row
+(entries with the same rate share a row, highest first); each `credits` entry with its
+wording and yearly value (plus a Global Entry / TSA PreCheck credit when the card has
+`ge`), totalled per year; `perks` and `notes` as Highlights.
 
 A card is a record-high offer when `bonus_points >= best_ever`.
 
 The home page gallery reads `segment`, `short`, `issuer`, `image`, `bonus_points`,
 `as_high_as`, `best_ever` and `cpp`, so keep those on every card.
+
+## history.json
+
+Past offers by month, written only by `scripts/weekly-log.js`. Entries are never removed,
+so a card or account that leaves the page keeps its history if it comes back.
+
+```jsonc
+{
+  "updated": "2026-12-07",
+  "cards": {
+    "amex_platinum": {
+      "source": "Upgraded Points",        // where the older months came from (not shown)
+      "offers": [ { "month": "2026-11", "points": 175000 } ]   // oldest first, one per month
+    }
+  },
+  "banks": {
+    "chase_total_checking": { "offers": [ { "month": "2026-11", "bonus": 900 } ] }  // top tier, dollars
+  }
+}
+```
+
+Each weekly run adds this month's offer for every card in `cards.json` and every account
+in `banks.json`; a later run in the same month updates that month's entry. Two or more
+card entries draw the sparkline on the Credit Card Bonus page. Bank history isn't shown yet.
+
+## changes.json
+
+The home page's "What changed this week", written only by `scripts/weekly-log.js`, which
+compares the folder's data with the last commit. Keeps the last 8 weeks, newest first;
+a week with no changes adds nothing.
+
+```jsonc
+{
+  "updated": "2026-12-07",
+  "weeks": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        { "page": "credit-card-bonus", "text": "Amex Gold Card: bonus up from 60,000 to 100,000 points" }
+      ]
+    }
+  ]
+}
+```
+
+`page` is `credit-card-bonus`, `card-benefits` or `bank-account-bonus` (the item links
+there). The text stays in English, like other offer details.
 
 ## transfers.json
 
@@ -172,9 +242,9 @@ Benefits change a few times a year, so cards are rechecked on a schedule, not we
 | B | Other cards with a fee | 6 months |
 | C | No annual fee | 12 months |
 
-The weekly card benefits audit (Mondays) rechecks the most overdue cards, plus any card
-that week's card news says changed, plus any card whose fee no longer matches
-`cards.json`. A card with an empty `checked` is due now.
+The weekly site refresh (Mondays, part C) rechecks the most overdue cards plus any card
+that week's card news says changed. Part A also updates a card whenever its offer page
+shows a different fee, earn rate or credit. A card with an empty `checked` is due now.
 
 ### Each card
 
@@ -192,7 +262,7 @@ that week's card news says changed, plus any card whose fee no longer matches
 | `earn` | array | Earn rates, below |
 | `credits` | array | Statement credits, below |
 | `perks`, `notes` | array of string | Shown on the tile. `notes` are short heads-ups about coming changes |
-| `ge`, `cert`, `act` | | Optional: Global Entry/PreCheck credit amount, certificate name, rotating-category calendar (`{ "rule": "chase" \| "disc", "cats": { "2026-Q4": "…" } }`). Kept for a later credit tracker |
+| `ge`, `cert`, `act` | | Optional: Global Entry/PreCheck credit amount (shown on Credit Card Bonus as a credit every 4 years), certificate name, rotating-category calendar (`{ "rule": "chase" \| "disc", "cats": { "2026-Q4": "…" } }`). `cert` and `act` are kept for a later credit tracker |
 
 Each `earn` entry: `r` (rate), `u` (`"x"` points or `"%"` cash), `what` (wording), optional
 `cap`, and exactly one of: `cats` (category ids from `index.json`; `[]` for a category

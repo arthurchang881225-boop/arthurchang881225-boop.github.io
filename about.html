@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="title.about">Arthur Chang | About</title>
     <link rel="canonical" href="https://ayochillout.com/about">
-    <!-- Language: Chinese text, then the switcher (see js/i18n.js) -->
-    <script src="js/i18n-zh-tw.js"></script>
+    <!-- Theme before the styles so the page never flashes the wrong colors; then the language
+         switcher, which loads the Chinese text only when the page is shown in Chinese -->
+    <script src="js/theme.js"></script>
     <script src="js/i18n.js"></script>
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -18,16 +19,21 @@
           <h1><a href="/">Arthur Chang</a></h1>
         </div>
         <div class="nav-group">
-          <nav>
+          <!-- Site navigation. The four money tools sit under the Rewards menu (script.js opens it). -->
+          <nav aria-label="Site">
             <ul>
-            <li><a href="/" data-i18n="nav.home">Home</a></li>
-            <li><a href="/about" class="active" data-i18n="nav.about">About</a></li>
-            <li><a href="/blog" data-i18n="nav.blog">Blog</a></li>
-            <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
-            <li><a href="/card-benefits" data-i18n="nav.benefits">Card Benefits</a></li>
-            <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
-            <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
-            <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
+              <li><a href="/" data-i18n="nav.home">Home</a></li>
+              <li><a href="/about" class="active" aria-current="page" data-i18n="nav.about">About</a></li>
+              <li class="nav-menu">
+                <button type="button" class="nav-menu-button" aria-expanded="false" aria-controls="rewards-menu" data-i18n="nav.rewards">Rewards</button>
+                <ul class="nav-menu-list" id="rewards-menu" hidden>
+                  <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
+                  <li><a href="/card-benefits" data-i18n="nav.benefits">Card Benefits</a></li>
+                  <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
+                  <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
+                </ul>
+              </li>
+              <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
           </nav>
           <button type="button" class="lang-toggle">中文</button>
@@ -179,22 +185,29 @@
               <span data-i18n="tag.points">Points &amp; Miles</span>
             </div>
           </a>
-          <a href="#" class="project-card animate-on-scroll">
-            <h4 data-i18n="project.tracker.title">Personal Finance Tracker</h4>
-            <p data-i18n="project.tracker.text">A budgeting tool that visualizes spending habits and tracks savings goals over time.</p>
+          <a href="/card-benefits" class="project-card animate-on-scroll">
+            <h4 data-i18n="nav.benefits">Card Benefits</h4>
+            <p data-i18n="project.benefits.text">Pick the cards you hold and see which one to use for every purchase, from a catalog of 157 rewards cards with earn rates, credits and perks.</p>
             <div class="tech-tags">
-              <span>Python</span>
-              <span>React</span>
-              <span>PostgreSQL</span>
+              <span data-i18n="tag.points">Points &amp; Miles</span>
+              <span data-i18n="tag.tool">Interactive tool</span>
             </div>
           </a>
-          <a href="#" class="project-card animate-on-scroll">
-            <h4 data-i18n="project.site.title">Portfolio Site</h4>
-            <p data-i18n="project.site.text">This website, built from scratch with plain HTML, CSS, and JavaScript. Clean, fast, minimal.</p>
+          <a href="/bank-account-bonus" class="project-card animate-on-scroll">
+            <h4 data-i18n="nav.banks">Bank Bonus</h4>
+            <p data-i18n="project.banks.text">Nationwide checking and savings accounts paying a sign-up bonus, with what each one takes and a checker for what you could earn. Updated weekly.</p>
             <div class="tech-tags">
-              <span>HTML</span>
-              <span>CSS</span>
+              <span data-i18n="tag.finance">Finance</span>
+              <span data-i18n="tag.banking">Banking</span>
+            </div>
+          </a>
+          <a href="https://github.com/arthurchang881225-boop/arthurchang881225-boop.github.io" target="_blank" rel="noopener" class="project-card animate-on-scroll">
+            <h4 data-i18n="project.site.title">Portfolio Site</h4>
+            <p data-i18n="project.site.text">This website, built from scratch with plain HTML, CSS and JavaScript. Its offer data is rechecked every week by an automated job that reads the banks' own pages.</p>
+            <div class="tech-tags">
               <span>JavaScript</span>
+              <span data-i18n="tag.automation">Automation</span>
+              <span>GitHub Pages</span>
             </div>
           </a>
         </div>

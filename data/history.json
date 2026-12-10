@@ -1,0 +1,623 @@
+{
+  "updated": "2026-12-07",
+  "cards": {
+    "amex_platinum": {
+      "source": "Upgraded Points",
+      "offers": [
+        {
+          "month": "2021-07",
+          "points": 100000
+        },
+        {
+          "month": "2022-11",
+          "points": 80000
+        },
+        {
+          "month": "2025-06",
+          "points": 175000
+        },
+        {
+          "month": "2026-11",
+          "points": 175000
+        },
+        {
+          "month": "2026-12",
+          "points": 175000
+        }
+      ]
+    },
+    "amex_gold": {
+      "source": "Upgraded Points",
+      "offers": [
+        {
+          "month": "2020-10",
+          "points": 60000
+        },
+        {
+          "month": "2022-06",
+          "points": 100000
+        },
+        {
+          "month": "2023-10",
+          "points": 60000
+        },
+        {
+          "month": "2024-11",
+          "points": 100000
+        },
+        {
+          "month": "2026-11",
+          "points": 100000
+        },
+        {
+          "month": "2026-12",
+          "points": 100000
+        }
+      ]
+    },
+    "delta_reserve": {
+      "source": "CardCurator and Upgraded Points",
+      "offers": [
+        {
+          "month": "2025-01",
+          "points": 100000
+        },
+        {
+          "month": "2025-10",
+          "points": 125000
+        },
+        {
+          "month": "2026-11",
+          "points": 125000
+        },
+        {
+          "month": "2026-12",
+          "points": 125000
+        }
+      ]
+    },
+    "united_explorer": {
+      "source": "Upgraded Points",
+      "offers": [
+        {
+          "month": "2022-01",
+          "points": 50000
+        },
+        {
+          "month": "2022-05",
+          "points": 60000
+        },
+        {
+          "month": "2022-09",
+          "points": 50000
+        },
+        {
+          "month": "2023-01",
+          "points": 60000
+        },
+        {
+          "month": "2023-05",
+          "points": 50000
+        },
+        {
+          "month": "2023-09",
+          "points": 60000
+        },
+        {
+          "month": "2024-01",
+          "points": 50000
+        },
+        {
+          "month": "2024-05",
+          "points": 60000
+        },
+        {
+          "month": "2024-09",
+          "points": 70000
+        },
+        {
+          "month": "2025-01",
+          "points": 60000
+        },
+        {
+          "month": "2025-05",
+          "points": 70000
+        },
+        {
+          "month": "2025-09",
+          "points": 60000
+        },
+        {
+          "month": "2026-01",
+          "points": 70000
+        },
+        {
+          "month": "2026-04",
+          "points": 80000
+        },
+        {
+          "month": "2026-05",
+          "points": 60000
+        },
+        {
+          "month": "2026-11",
+          "points": 80000
+        },
+        {
+          "month": "2026-12",
+          "points": 80000
+        }
+      ]
+    },
+    "hilton_aspire": {
+      "source": "Upgraded Points",
+      "offers": [
+        {
+          "month": "2023-07",
+          "points": 150000
+        },
+        {
+          "month": "2023-10",
+          "points": 180000
+        },
+        {
+          "month": "2024-01",
+          "points": 150000
+        },
+        {
+          "month": "2024-03",
+          "points": 175000
+        },
+        {
+          "month": "2024-04",
+          "points": 150000
+        },
+        {
+          "month": "2024-05",
+          "points": 175000
+        },
+        {
+          "month": "2024-08",
+          "points": 150000
+        },
+        {
+          "month": "2025-02",
+          "points": 175000
+        },
+        {
+          "month": "2025-05",
+          "points": 150000
+        },
+        {
+          "month": "2025-06",
+          "points": 175000
+        },
+        {
+          "month": "2025-08",
+          "points": 150000
+        },
+        {
+          "month": "2025-10",
+          "points": 175000
+        },
+        {
+          "month": "2026-01",
+          "points": 150000
+        },
+        {
+          "month": "2026-02",
+          "points": 175000
+        },
+        {
+          "month": "2026-04",
+          "points": 150000
+        },
+        {
+          "month": "2026-05",
+          "points": 175000
+        },
+        {
+          "month": "2026-07",
+          "points": 150000
+        },
+        {
+          "month": "2026-09",
+          "points": 200000
+        },
+        {
+          "month": "2026-11",
+          "points": 200000
+        },
+        {
+          "month": "2026-12",
+          "points": 200000
+        }
+      ]
+    },
+    "bofa_premium_rewards_elite": {
+      "source": "",
+      "offers": [
+        {
+          "month": "2026-12",
+          "points": 75000
+        }
+      ]
+    },
+    "united_gateway": {
+      "source": "",
+      "offers": [
+        {
+          "month": "2026-12",
+          "points": 50000
+        }
+      ]
+    },
+    "wyndham_earner_premier": {
+      "source": "Doctor of Credit and Wyndham launch coverage (card launched Jun 2026 with this offer)",
+      "offers": [
+        {
+          "month": "2026-06",
+          "points": 120000
+        },
+        {
+          "month": "2026-12",
+          "points": 120000
+        }
+      ]
+    },
+    "bofa_premium_rewards": {
+      "source": "",
+      "offers": [
+        {
+          "month": "2026-12",
+          "points": 60000
+        }
+      ]
+    },
+    "amex_business_platinum": {
+      "source": "",
+      "offers": [
+        {
+          "month": "2026-12",
+          "points": 300000
+        }
+      ]
+    },
+    "amex_business_gold": {
+      "source": "Upgraded Points",
+      "offers": [
+        {
+          "month": "2019-11",
+          "points": 35000
+        },
+        {
+          "month": "2021-02",
+          "points": 70000
+        },
+        {
+          "month": "2024-07",
+          "points": 100000
+        },
+        {
+          "month": "2026-04",
+          "points": 200000
+        },
+        {
+          "month": "2026-11",
+          "points": 200000
+        },
+        {
+          "month": "2026-12",
+          "points": 200000
+        }
+      ]
+    },
+    "chase_sapphire_reserve_business": {
+      "source": "Upgraded Points",
+      "offers": [
+        {
+          "month": "2025-06",
+          "points": 200000
+        },
+        {
+          "month": "2026-01",
+          "points": 150000
+        },
+        {
+          "month": "2026-06",
+          "points": 200000
+        },
+        {
+          "month": "2026-11",
+          "points": 200000
+        },
+        {
+          "month": "2026-12",
+          "points": 200000
+        }
+      ]
+    },
+    "citi_aa_business": {
+      "source": "",
+      "offers": [
+        {
+          "month": "2026-12",
+          "points": 75000
+        }
+      ]
+    },
+    "amex_blue_business_plus": {
+      "source": "",
+      "offers": [
+        {
+          "month": "2026-12",
+          "points": 50000
+        }
+      ]
+    },
+    "us_bank_business_altitude_connect": {
+      "source": "Doctor of Credit (bonus raised to 75,000 on Mar 28, 2026); CreditCompound all-time-high list, Nov 9, 2026",
+      "offers": [
+        {
+          "month": "2026-03",
+          "points": 75000
+        },
+        {
+          "month": "2026-11",
+          "points": 75000
+        },
+        {
+          "month": "2026-12",
+          "points": 75000
+        }
+      ]
+    },
+    "alaska_atmos_business": {
+      "source": "Doctor of Credit (refresh on Nov 18, 2026; previous best 85,000)",
+      "offers": [
+        {
+          "month": "2026-11",
+          "points": 90000
+        },
+        {
+          "month": "2026-12",
+          "points": 90000
+        }
+      ]
+    }
+  },
+  "banks": {
+    "chase_total_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 900
+        },
+        {
+          "month": "2026-12",
+          "bonus": 900
+        }
+      ]
+    },
+    "bofa_advantage_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 500
+        },
+        {
+          "month": "2026-12",
+          "bonus": 500
+        }
+      ]
+    },
+    "us_bank_smartly_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 450
+        },
+        {
+          "month": "2026-12",
+          "bonus": 450
+        }
+      ]
+    },
+    "citi_regular_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 325
+        },
+        {
+          "month": "2026-12",
+          "bonus": 325
+        }
+      ]
+    },
+    "sofi_checking_savings": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 400
+        },
+        {
+          "month": "2026-12",
+          "bonus": 400
+        }
+      ]
+    },
+    "capital_one_360_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 300
+        },
+        {
+          "month": "2026-12",
+          "bonus": 300
+        }
+      ]
+    },
+    "capital_one_360_performance_savings": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 1500
+        },
+        {
+          "month": "2026-12",
+          "bonus": 1500
+        }
+      ]
+    },
+    "barclays_tiered_savings": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 200
+        }
+      ]
+    },
+    "chase_business_complete": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 500
+        },
+        {
+          "month": "2026-12",
+          "bonus": 500
+        }
+      ]
+    },
+    "bofa_business_advantage": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 750
+        },
+        {
+          "month": "2026-12",
+          "bonus": 750
+        }
+      ]
+    },
+    "capital_one_business_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 500
+        },
+        {
+          "month": "2026-12",
+          "bonus": 500
+        }
+      ]
+    },
+    "us_bank_business_essentials": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 400
+        },
+        {
+          "month": "2026-12",
+          "bonus": 400
+        }
+      ]
+    },
+    "us_bank_platinum_business": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 1200
+        },
+        {
+          "month": "2026-12",
+          "bonus": 1200
+        }
+      ]
+    },
+    "amex_business_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 700
+        },
+        {
+          "month": "2026-12",
+          "bonus": 700
+        }
+      ]
+    },
+    "bluevine_business_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 500
+        },
+        {
+          "month": "2026-12",
+          "bonus": 500
+        }
+      ]
+    },
+    "citi_welcome_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 4000
+        },
+        {
+          "month": "2026-12",
+          "bonus": 4000
+        }
+      ]
+    },
+    "wells_fargo_everyday_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 500
+        },
+        {
+          "month": "2026-12",
+          "bonus": 500
+        }
+      ]
+    },
+    "connexus_xtraordinary_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 300
+        }
+      ]
+    },
+    "wells_fargo_business_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 825
+        },
+        {
+          "month": "2026-12",
+          "bonus": 825
+        }
+      ]
+    },
+    "fourleaf_free_checking": {
+      "offers": [
+        {
+          "month": "2026-11",
+          "bonus": 350
+        },
+        {
+          "month": "2026-12",
+          "bonus": 350
+        }
+      ]
+    }
+  }
+}

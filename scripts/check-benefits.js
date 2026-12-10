@@ -14,9 +14,9 @@
     C  no annual fee                              12 months
   A card with an empty "checked" has never been verified and is due now.
 
-  Also compares each card's fee with data/cards.json (the weekly offer data) when
-  both files have the card, so a fee change caught by the weekly offer check flags
-  the card here without opening its page again.
+  The catalog is the only place a card's fee, earn rates, credits and perks are kept:
+  the Credit Card Bonus page reads them from here too (data/cards.json holds only the
+  welcome offers; scripts/check-offers.js checks that every card there is in the catalog).
 */
 
 'use strict';
@@ -91,10 +91,6 @@ if (categoryIds.indexOf('everything') < 0) errors.push('index.json: categories m
   if (c.also && categoryIds.indexOf(c.also) < 0) errors.push('index.json ' + c.id + ': "also" names unknown category "' + c.also + '"');
 });
 var noNet = [];
-
-var offers = {};
-var cardsJson = readJson(path.join(ROOT, 'data', 'cards.json'));
-if (cardsJson) cardsJson.cards.forEach(function (c) { offers[c.id] = c; });
 
 var all = [];
 var seen = {};
@@ -192,10 +188,6 @@ function checkCard(c, where) {
 
   if (c.act && !c.act.cats[qNow]) warnings.push(where + ': activation categories for ' + qNow + ' are missing');
 
-  var offer = offers[c.id];
-  if (offer && offer.annual_fee !== c.fee) {
-    warnings.push(where + ': fee $' + c.fee + ' but the weekly offer data says $' + offer.annual_fee + ' (recheck this card)');
-  }
 }
 
 /* ─── Report ─── */
@@ -216,15 +208,6 @@ var due = all.map(function (x) {
   };
 }).filter(function (x) { return x.overdueDays >= 0; })
   .sort(function (a, b) { return b.overdueDays - a.overdueDays; });
-
-// A fee mismatch with the weekly offer data makes a card due now.
-warnings.forEach(function (w) {
-  var m = /^data\/benefits\/\S+ (\S+): fee /.exec(w);
-  if (!m || due.some(function (x) { return x.id === m[1]; })) return;
-  var hit = all.filter(function (x) { return x.card.id === m[1]; })[0];
-  due.unshift({ id: hit.card.id, file: hit.file, name: hit.issuer + ' ' + hit.card.name, source: hit.card.source,
-    checked: hit.card.checked, tier: tierOf(hit.card), due: 'now (fee mismatch)', overdueDays: 99999 });
-});
 
 console.log(all.length + ' cards in ' + (index.issuers || []).length + ' issuer files; ' + due.length + ' due for a recheck.');
 if (noNet.length) console.log(noNet.length + ' cards have net null (network varies or not confirmed; Costco rows ask visitors to check their card): ' + noNet.join(', '));

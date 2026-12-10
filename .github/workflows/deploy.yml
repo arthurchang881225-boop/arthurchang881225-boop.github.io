@@ -1,0 +1,53 @@
+# Check the site's data, then publish it to GitHub Pages.
+# Runs on every push to main (the weekly site refresh included) and can be started by hand.
+# If a data check fails, nothing is deployed and the live site keeps its last good version.
+# Needs Settings > Pages > Source set to "GitHub Actions".
+name: Check data and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Offer data (cards, transfers, banks, referrals, history, changes)
+        run: node scripts/check-offers.js
+      - name: Card Benefits catalog
+        run: node scripts/check-benefits.js
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Collect the public files
+        run: |
+          mkdir _site
+          cp -R *.html styles.css script.js CNAME js data images _site/
+          rm -f _site/data/README.md
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

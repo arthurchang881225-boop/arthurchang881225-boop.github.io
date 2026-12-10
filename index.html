@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="title.home">Arthur Chang</title>
     <link rel="canonical" href="https://ayochillout.com/">
-    <!-- Language: Chinese text, then the switcher (see js/i18n.js) -->
-    <script src="js/i18n-zh-tw.js"></script>
+    <!-- Theme before the styles so the page never flashes the wrong colors; then the language
+         switcher, which loads the Chinese text only when the page is shown in Chinese -->
+    <script src="js/theme.js"></script>
     <script src="js/i18n.js"></script>
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -18,16 +19,21 @@
           <h1><a href="/">Arthur Chang</a></h1>
         </div>
         <div class="nav-group">
-          <nav>
+          <!-- Site navigation. The four money tools sit under the Rewards menu (script.js opens it). -->
+          <nav aria-label="Site">
             <ul>
-            <li><a href="/" class="active" data-i18n="nav.home">Home</a></li>
-            <li><a href="/about" data-i18n="nav.about">About</a></li>
-            <li><a href="/blog" data-i18n="nav.blog">Blog</a></li>
-            <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
-            <li><a href="/card-benefits" data-i18n="nav.benefits">Card Benefits</a></li>
-            <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
-            <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
-            <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
+              <li><a href="/" class="active" aria-current="page" data-i18n="nav.home">Home</a></li>
+              <li><a href="/about" data-i18n="nav.about">About</a></li>
+              <li class="nav-menu">
+                <button type="button" class="nav-menu-button" aria-expanded="false" aria-controls="rewards-menu" data-i18n="nav.rewards">Rewards</button>
+                <ul class="nav-menu-list" id="rewards-menu" hidden>
+                  <li><a href="/credit-card-bonus" data-i18n="nav.cards">Credit Card Bonus</a></li>
+                  <li><a href="/card-benefits" data-i18n="nav.benefits">Card Benefits</a></li>
+                  <li><a href="/bank-account-bonus" data-i18n="nav.banks">Bank Bonus</a></li>
+                  <li><a href="/referrals" data-i18n="nav.referrals">Referrals</a></li>
+                </ul>
+              </li>
+              <li><a href="/contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
           </nav>
           <button type="button" class="lang-toggle">中文</button>
@@ -62,34 +68,20 @@
         </div>
 
         <div class="hero-visual">
-          <img src="images/PA.png" alt="Arthur Chang" data-i18n-attr="alt:home.photoAlt" />
+          <img src="images/hero.webp" alt="Arthur Chang" width="1400" height="934" fetchpriority="high" data-i18n-attr="alt:home.photoAlt" />
         </div>
       </section>
 
-      <!-- Content feed: highlights the newest writing and curated links -->
-      <section class="section-block animate-on-scroll">
-        <div class="section-header">
-          <h3 data-i18n="home.latest">Latest posts</h3>
-          <a href="/blog" data-i18n="ui.seeAll">See all</a>
-        </div>
 
-        <div class="card-grid stagger">
-          <a href="/blog" class="card animate-on-scroll" style="text-decoration:none;">
-            <div class="meta" data-i18n="date.2026-08-08">August 8, 2026</div>
-            <h4 data-i18n="post.tax.title">How the Super Rich Avoid Paying Taxes</h4>
-            <p data-i18n="post.tax.teaser">Scott Galloway breaks down legal tax strategies the wealthiest use, and why owning beats earning.</p>
-          </a>
-          <a href="/blog" class="card animate-on-scroll" style="text-decoration:none;">
-            <div class="meta" data-i18n="date.2026-08-08">August 8, 2026</div>
-            <h4 data-i18n="post.bed.short">Start by Making Your Bed</h4>
-            <p data-i18n="post.bed.teaser">Admiral McRaven's 10 life lessons from Navy SEAL training on resilience, hope, and never quitting.</p>
-          </a>
-          <a href="/credit-card-bonus" class="card animate-on-scroll" style="text-decoration:none;">
-            <div class="meta" data-i18n="home.rewardsGuide">Rewards Guide</div>
-            <h4 data-i18n="nav.cards">Credit Card Bonus</h4>
-            <p data-i18n="home.cardsBlurb">Travel cards with record-high welcome bonuses right now, plus current transfer bonuses. Checked weekly.</p>
-          </a>
+      <!-- What changed this week: js/home.js fills this list from data/changes.json, which the
+           weekly site refresh writes (scripts/weekly-log.js). Hidden until it has something to show. -->
+      <section class="section-block" id="home-changes" hidden>
+        <div class="section-header">
+          <h3 data-i18n="home.changes">What changed this week</h3>
+          <span class="changes-date" id="home-changes-date"></span>
         </div>
+        <ul class="changes-list" id="home-changes-list"></ul>
+        <button type="button" class="ccb-text-button changes-more" id="home-changes-more" hidden></button>
       </section>
 
       <!-- Record-high card bonuses: js/home.js fills this gallery from data/cards.json

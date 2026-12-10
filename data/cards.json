@@ -19,119 +19,14 @@
       "ends": "",
       "best_ever": 175000,
       "best_note": "Highest offer on record",
-      "annual_fee": 895,
-      "first_year_fee": 895,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 2,
       "rule_family": "amex_platinum_personal",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2021-07",
-          "points": 100000
-        },
-        {
-          "month": "2022-11",
-          "points": 80000
-        },
-        {
-          "month": "2025-06",
-          "points": 175000
-        },
-        {
-          "month": "2026-11",
-          "points": 175000
-        },
-        {
-          "month": "2026-12",
-          "points": 175000
-        }
-      ],
-      "history_source": "Upgraded Points",
-      "earn": [
-        {
-          "rate": "5x",
-          "what": "Flights booked directly with airlines or on AmexTravel.com (up to $500,000 a year)"
-        },
-        {
-          "rate": "5x",
-          "what": "Prepaid hotels on AmexTravel.com"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Hotel credit on prepaid Fine Hotels + Resorts or The Hotel Collection",
-          "value": "$300 twice a year",
-          "annual": 600
-        },
-        {
-          "label": "Resy restaurant credit",
-          "value": "$100 a quarter",
-          "annual": 400
-        },
-        {
-          "label": "Digital entertainment credit",
-          "value": "$25 a month",
-          "annual": 300
-        },
-        {
-          "label": "lululemon credit",
-          "value": "$75 a quarter",
-          "annual": 300
-        },
-        {
-          "label": "CLEAR+ membership credit",
-          "value": "$219 a year",
-          "annual": 219
-        },
-        {
-          "label": "Airline incidental fee credit (one airline you pick)",
-          "value": "$200 a year",
-          "annual": 200
-        },
-        {
-          "label": "Uber Cash",
-          "value": "$15 a month, $35 in December",
-          "annual": 200
-        },
-        {
-          "label": "Oura Ring credit",
-          "value": "$200 a year",
-          "annual": 200
-        },
-        {
-          "label": "Walmart+ membership credit",
-          "value": "$12.95 a month",
-          "annual": 155
-        },
-        {
-          "label": "Uber One membership credit",
-          "value": "$120 a year",
-          "annual": 120
-        },
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Centurion, Priority Pass and Delta Sky Club lounge access",
-          "value": "Amex values it at $850+"
-        },
-        {
-          "label": "Hilton Gold and Marriott Gold Elite status",
-          "value": "Status"
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "amex_gold",
@@ -151,101 +46,14 @@
       "ends": "",
       "best_ever": 100000,
       "best_note": "Ties its highest public offer",
-      "annual_fee": 325,
-      "first_year_fee": 325,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 2,
       "rule_family": "amex_gold_personal",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2020-10",
-          "points": 60000
-        },
-        {
-          "month": "2022-06",
-          "points": 100000
-        },
-        {
-          "month": "2023-10",
-          "points": 60000
-        },
-        {
-          "month": "2024-11",
-          "points": 100000
-        },
-        {
-          "month": "2026-11",
-          "points": 100000
-        },
-        {
-          "month": "2026-12",
-          "points": 100000
-        }
-      ],
-      "history_source": "Upgraded Points",
-      "earn": [
-        {
-          "rate": "4x",
-          "what": "Restaurants worldwide (first $50,000 a year)"
-        },
-        {
-          "rate": "4x",
-          "what": "U.S. supermarkets (first $25,000 a year)"
-        },
-        {
-          "rate": "5x",
-          "what": "Prepaid hotels on AmexTravel.com"
-        },
-        {
-          "rate": "3x",
-          "what": "Flights booked directly or on AmexTravel.com"
-        },
-        {
-          "rate": "2x",
-          "what": "Prepaid car rentals and cruises on AmexTravel.com"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Dining credit at Grubhub, Five Guys, Cheesecake Factory and others",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "Uber Cash",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "Resy restaurant credit",
-          "value": "$50 twice a year",
-          "annual": 100
-        },
-        {
-          "label": "Dunkin' credit",
-          "value": "$7 a month",
-          "annual": 84
-        },
-        {
-          "label": "The Hotel Collection credit",
-          "value": "$100 per stay of 2+ nights",
-          "annual": 0
-        }
-      ],
-      "highlights": [
-        {
-          "label": "No foreign transaction fees",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "delta_reserve",
@@ -265,84 +73,14 @@
       "ends": "",
       "best_ever": 125000,
       "best_note": "Ties its best (Oct 2025); some earlier 125k offers also added Comfort certificates",
-      "annual_fee": 650,
-      "first_year_fee": 650,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 1.2,
       "rule_family": "delta_reserve",
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2025-01",
-          "points": 100000
-        },
-        {
-          "month": "2025-10",
-          "points": 125000
-        },
-        {
-          "month": "2026-11",
-          "points": 125000
-        },
-        {
-          "month": "2026-12",
-          "points": 125000
-        }
-      ],
-      "history_source": "CardCurator and Upgraded Points",
-      "earn": [
-        {
-          "rate": "3x",
-          "what": "Delta purchases"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Resy restaurant credit",
-          "value": "$20 a month",
-          "annual": 240
-        },
-        {
-          "label": "Delta Stays hotel credit",
-          "value": "$200 a year",
-          "annual": 200
-        },
-        {
-          "label": "Rideshare credit",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Delta Sky Club: 15 visits a year, unlimited after $75,000 spend",
-          "value": "Lounge access"
-        },
-        {
-          "label": "Centurion Lounge access when flying Delta",
-          "value": "Lounge access"
-        },
-        {
-          "label": "Companion Certificate each renewal (First, Comfort or Main)",
-          "value": "Certificate"
-        },
-        {
-          "label": "$2,500 MQD Headstart toward Medallion status",
-          "value": "Status boost"
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "united_explorer",
@@ -362,7 +100,6 @@
       "ends": "",
       "best_ever": 80000,
       "best_note": "Matches its best (Apr 2026); Chase labels it Our best offer returns",
-      "annual_fee": 150,
       "first_year_fee": 0,
       "fee_note": "",
       "cpp": 1.3,
@@ -370,155 +107,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2022-01",
-          "points": 50000
-        },
-        {
-          "month": "2022-05",
-          "points": 60000
-        },
-        {
-          "month": "2022-09",
-          "points": 50000
-        },
-        {
-          "month": "2023-01",
-          "points": 60000
-        },
-        {
-          "month": "2023-05",
-          "points": 50000
-        },
-        {
-          "month": "2023-09",
-          "points": 60000
-        },
-        {
-          "month": "2024-01",
-          "points": 50000
-        },
-        {
-          "month": "2024-05",
-          "points": 60000
-        },
-        {
-          "month": "2024-09",
-          "points": 70000
-        },
-        {
-          "month": "2025-01",
-          "points": 60000
-        },
-        {
-          "month": "2025-05",
-          "points": 70000
-        },
-        {
-          "month": "2025-09",
-          "points": 60000
-        },
-        {
-          "month": "2026-01",
-          "points": 70000
-        },
-        {
-          "month": "2026-04",
-          "points": 80000
-        },
-        {
-          "month": "2026-05",
-          "points": 60000
-        },
-        {
-          "month": "2026-11",
-          "points": 80000
-        },
-        {
-          "month": "2026-12",
-          "points": 80000
-        }
-      ],
-      "history_source": "Upgraded Points",
-      "earn": [
-        {
-          "rate": "9x",
-          "what": "Total on United flights (6x as a MileagePlus member plus 3x from the card)"
-        },
-        {
-          "rate": "3x",
-          "what": "Other United purchases"
-        },
-        {
-          "rate": "2x",
-          "what": "Dining, including delivery"
-        },
-        {
-          "rate": "2x",
-          "what": "Hotel stays booked with the hotel"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Instacart credit",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "United Hotels credit on prepaid stays",
-          "value": "Up to $100 a year",
-          "annual": 100
-        },
-        {
-          "label": "JSX flight credit",
-          "value": "Up to $100 a year",
-          "annual": 100
-        },
-        {
-          "label": "Rideshare credit",
-          "value": "$5 a month",
-          "annual": 60
-        },
-        {
-          "label": "Avis or Budget rental credit",
-          "value": "Up to $50 a year",
-          "annual": 50
-        },
-        {
-          "label": "Global Entry, TSA PreCheck or NEXUS fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        },
-        {
-          "label": "United travel credit after $10,000 spend in a year",
-          "value": "$100, spend-based",
-          "annual": 0
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Free first checked bag for you and a companion",
-          "value": "Saves up to $200 per round trip"
-        },
-        {
-          "label": "2 United Club one-time passes a year",
-          "value": "Chase values them at $100+"
-        },
-        {
-          "label": "Group 2 priority boarding",
-          "value": ""
-        },
-        {
-          "label": "25% back on inflight purchases",
-          "value": "Statement credit"
-        }
-      ]
+      "verified": "Checked on chase.com, Dec 7, 2026"
     },
     {
       "id": "hilton_aspire",
@@ -538,143 +127,14 @@
       "ends": "2027-01-13",
       "best_ever": 180000,
       "best_note": "Beats its previous high of 180,000 (Oct 2023)",
-      "annual_fee": 550,
-      "first_year_fee": 550,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 0.5,
       "rule_family": "hilton_aspire",
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2023-07",
-          "points": 150000
-        },
-        {
-          "month": "2023-10",
-          "points": 180000
-        },
-        {
-          "month": "2024-01",
-          "points": 150000
-        },
-        {
-          "month": "2024-03",
-          "points": 175000
-        },
-        {
-          "month": "2024-04",
-          "points": 150000
-        },
-        {
-          "month": "2024-05",
-          "points": 175000
-        },
-        {
-          "month": "2024-08",
-          "points": 150000
-        },
-        {
-          "month": "2025-02",
-          "points": 175000
-        },
-        {
-          "month": "2025-05",
-          "points": 150000
-        },
-        {
-          "month": "2025-06",
-          "points": 175000
-        },
-        {
-          "month": "2025-08",
-          "points": 150000
-        },
-        {
-          "month": "2025-10",
-          "points": 175000
-        },
-        {
-          "month": "2026-01",
-          "points": 150000
-        },
-        {
-          "month": "2026-02",
-          "points": 175000
-        },
-        {
-          "month": "2026-04",
-          "points": 150000
-        },
-        {
-          "month": "2026-05",
-          "points": 175000
-        },
-        {
-          "month": "2026-07",
-          "points": 150000
-        },
-        {
-          "month": "2026-09",
-          "points": 200000
-        },
-        {
-          "month": "2026-11",
-          "points": 200000
-        },
-        {
-          "month": "2026-12",
-          "points": 200000
-        }
-      ],
-      "history_source": "Upgraded Points",
-      "earn": [
-        {
-          "rate": "14x",
-          "what": "Hilton hotels and resorts"
-        },
-        {
-          "rate": "7x",
-          "what": "Flights booked directly or on AmexTravel.com, and select car rentals"
-        },
-        {
-          "rate": "7x",
-          "what": "U.S. restaurants, including takeout and delivery"
-        },
-        {
-          "rate": "3x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Hilton resort credit",
-          "value": "$200 twice a year",
-          "annual": 400
-        },
-        {
-          "label": "CLEAR+ membership credit",
-          "value": "$219 a year",
-          "annual": 219
-        },
-        {
-          "label": "Flight credit",
-          "value": "$50 a quarter",
-          "annual": 200
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Annual Free Night Reward, plus more after $30,000 and $60,000 spend",
-          "value": "Free night"
-        },
-        {
-          "label": "Hilton Diamond status",
-          "value": "Status"
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "bofa_premium_rewards_elite",
@@ -694,58 +154,14 @@
       "ends": "",
       "best_ever": 75000,
       "best_note": "Ties its highest recorded offer",
-      "annual_fee": 550,
-      "first_year_fee": 550,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 1,
       "rule_family": "bofa_pre",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Dec 7, 2026",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "2x",
-          "what": "Travel and dining"
-        },
-        {
-          "rate": "1.5x",
-          "what": "Everything else"
-        },
-        {
-          "rate": "+75%",
-          "what": "More points with top-tier Preferred Rewards banking"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Airline incidental credit",
-          "value": "$300 a year",
-          "annual": 300
-        },
-        {
-          "label": "Lifestyle credit (streaming, delivery, fitness, rideshare)",
-          "value": "$150 a year",
-          "annual": 150
-        },
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Priority Pass Select lounge membership",
-          "value": "Lounge access"
-        },
-        {
-          "label": "20% off airfare paid with points through BofA Travel",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on bankofamerica.com, Dec 7, 2026"
     },
     {
       "id": "united_gateway",
@@ -765,58 +181,14 @@
       "ends": "",
       "best_ever": 50000,
       "best_note": "Chase labels it Our best offer ever",
-      "annual_fee": 0,
-      "first_year_fee": 0,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 1.3,
       "rule_family": "united_gateway",
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Dec 7, 2026",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "5x",
-          "what": "Total on United flights (3x as a MileagePlus member plus 2x from the card)"
-        },
-        {
-          "rate": "2x",
-          "what": "Other United purchases"
-        },
-        {
-          "rate": "2x",
-          "what": "Gas stations"
-        },
-        {
-          "rate": "2x",
-          "what": "Local transit and commuting, including rideshare"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [],
-      "highlights": [
-        {
-          "label": "0% intro APR on purchases for 12 months",
-          "value": "Interest saved varies"
-        },
-        {
-          "label": "25% back on inflight purchases",
-          "value": "Statement credit"
-        },
-        {
-          "label": "2 free checked bags after $10,000 spend in a year",
-          "value": "Spend-based"
-        },
-        {
-          "label": "10% or more off award flights after $10,000 spend",
-          "value": "Spend-based"
-        }
-      ]
+      "verified": "Checked on chase.com, Dec 7, 2026"
     },
     {
       "id": "wyndham_earner_premier",
@@ -836,101 +208,14 @@
       "ends": "",
       "best_ever": 120000,
       "best_note": "Matches its launch offer (Jun 2026)",
-      "annual_fee": 395,
-      "first_year_fee": 395,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 0.9,
       "rule_family": "wyndham_premier",
       "amex_credit": false,
       "chase_524": false,
       "barclays": true,
-      "verified": "Checked on wyndhamrewardscreditcard.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2026-06",
-          "points": 120000
-        },
-        {
-          "month": "2026-12",
-          "points": 120000
-        }
-      ],
-      "history_source": "Doctor of Credit and Wyndham launch coverage (card launched Jun 2026 with this offer)",
-      "earn": [
-        {
-          "rate": "8x",
-          "what": "Hotels by Wyndham"
-        },
-        {
-          "rate": "4x",
-          "what": "Travel"
-        },
-        {
-          "rate": "4x",
-          "what": "Dining"
-        },
-        {
-          "rate": "4x",
-          "what": "Grocery stores (not Target or Walmart)"
-        },
-        {
-          "rate": "4x",
-          "what": "Wyndham Vacation Club"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Meal delivery credit",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "Wyndham hotel credit after $100 at select Wyndham brands",
-          "value": "$100 a year",
-          "annual": 100
-        },
-        {
-          "label": "Streaming credit",
-          "value": "Up to $100 a year",
-          "annual": 100
-        },
-        {
-          "label": "Wholesale club membership credit",
-          "value": "$65 a year",
-          "annual": 65
-        },
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Wyndham Rewards Diamond status",
-          "value": "Status"
-        },
-        {
-          "label": "30,000 bonus points each card anniversary",
-          "value": "Anniversary bonus"
-        },
-        {
-          "label": "30,000 more points after 5 nights in a year",
-          "value": ""
-        },
-        {
-          "label": "Wyndham Rewards Insider membership",
-          "value": "A $95 value"
-        },
-        {
-          "label": "National Emerald Club Executive status",
-          "value": "Status"
-        }
-      ]
+      "verified": "Checked on wyndhamrewardscreditcard.com, Dec 7, 2026"
     },
     {
       "id": "bofa_premium_rewards",
@@ -950,49 +235,14 @@
       "ends": "",
       "best_ever": 60000,
       "best_note": "Ties its highest recorded offer",
-      "annual_fee": 95,
-      "first_year_fee": 95,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 1,
       "rule_family": "bofa_pr",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Dec 7, 2026",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "2x",
-          "what": "Travel and dining"
-        },
-        {
-          "rate": "1.5x",
-          "what": "Everything else"
-        },
-        {
-          "rate": "+75%",
-          "what": "More points with top-tier Preferred Rewards banking"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Airline incidental credit",
-          "value": "$100 a year",
-          "annual": 100
-        },
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$100 every 4 years",
-          "annual": 25
-        }
-      ],
-      "highlights": [
-        {
-          "label": "No foreign transaction fees",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on bankofamerica.com, Dec 7, 2026"
     },
     {
       "id": "amex_business_platinum",
@@ -1012,93 +262,14 @@
       "ends": "",
       "best_ever": 300000,
       "best_note": "Highest offer on record",
-      "annual_fee": 895,
-      "first_year_fee": 895,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 2,
       "rule_family": "amex_business_platinum",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "5x",
-          "what": "Flights and prepaid hotels on AmexTravel.com"
-        },
-        {
-          "rate": "2x",
-          "what": "Key business categories and single purchases of $5,000+ (up to $2 million a year)"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        },
-        {
-          "rate": "35%",
-          "what": "Points back on flights paid with points on your chosen airline (up to 1 million a year)"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Hotel credit on prepaid Fine Hotels + Resorts or The Hotel Collection",
-          "value": "$300 twice a year",
-          "annual": 600
-        },
-        {
-          "label": "Indeed hiring credit",
-          "value": "$90 a quarter",
-          "annual": 360
-        },
-        {
-          "label": "ChatGPT Business credit",
-          "value": "$300 a year",
-          "annual": 300
-        },
-        {
-          "label": "Adobe credit after $600 of Adobe spend",
-          "value": "$250 a year",
-          "annual": 250
-        },
-        {
-          "label": "CLEAR+ membership credit",
-          "value": "$219 a year",
-          "annual": 219
-        },
-        {
-          "label": "Hilton credit",
-          "value": "$50 a quarter",
-          "annual": 200
-        },
-        {
-          "label": "Airline incidental fee credit (one airline you pick)",
-          "value": "$200 a year",
-          "annual": 200
-        },
-        {
-          "label": "Dell credit ($1,000 more after $5,000 of Dell spend)",
-          "value": "$150 a year",
-          "annual": 150
-        },
-        {
-          "label": "Wireless phone credit",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Centurion, Priority Pass and Delta Sky Club lounge access",
-          "value": "Amex values it at $850+"
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "amex_business_gold",
@@ -1118,84 +289,14 @@
       "ends": "",
       "best_ever": 200000,
       "best_note": "Highest offer on record",
-      "annual_fee": 375,
-      "first_year_fee": 375,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 2,
       "rule_family": "amex_business_gold",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2019-11",
-          "points": 35000
-        },
-        {
-          "month": "2021-02",
-          "points": 70000
-        },
-        {
-          "month": "2024-07",
-          "points": 100000
-        },
-        {
-          "month": "2026-04",
-          "points": 200000
-        },
-        {
-          "month": "2026-11",
-          "points": 200000
-        },
-        {
-          "month": "2026-12",
-          "points": 200000
-        }
-      ],
-      "history_source": "Upgraded Points",
-      "earn": [
-        {
-          "rate": "4x",
-          "what": "Your top 2 eligible categories each month (first $150,000 a year combined)"
-        },
-        {
-          "rate": "3x",
-          "what": "Flights and prepaid hotels on AmexTravel.com"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "ChatGPT Business credit",
-          "value": "$300 a year",
-          "annual": 300
-        },
-        {
-          "label": "Flexible business credit at Grubhub, office supply stores and UPS",
-          "value": "$20 a month",
-          "annual": 240
-        },
-        {
-          "label": "Walmart+ membership credit",
-          "value": "$12.95 a month",
-          "annual": 155
-        },
-        {
-          "label": "Squarespace credit",
-          "value": "$150 a year",
-          "annual": 150
-        }
-      ],
-      "highlights": [
-        {
-          "label": "No preset spending limit",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "chase_sapphire_reserve_business",
@@ -1215,112 +316,14 @@
       "ends": "",
       "best_ever": 200000,
       "best_note": "Ties its best public offer (a targeted 300,000 ran in early 2026)",
-      "annual_fee": 795,
-      "first_year_fee": 795,
+      "first_year_fee": null,
       "fee_note": "Free employee cards",
       "cpp": 2,
       "rule_family": "chase_csr_business",
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2025-06",
-          "points": 200000
-        },
-        {
-          "month": "2026-01",
-          "points": 150000
-        },
-        {
-          "month": "2026-06",
-          "points": 200000
-        },
-        {
-          "month": "2026-11",
-          "points": 200000
-        },
-        {
-          "month": "2026-12",
-          "points": 200000
-        }
-      ],
-      "history_source": "Upgraded Points",
-      "earn": [
-        {
-          "rate": "8x",
-          "what": "Chase Travel, including The Edit"
-        },
-        {
-          "rate": "5x",
-          "what": "Lyft rides (through Sep 30, 2027)"
-        },
-        {
-          "rate": "4x",
-          "what": "Flights and hotels booked direct"
-        },
-        {
-          "rate": "3x",
-          "what": "Social media and search engine advertising (up to $1 million a year)"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "The Edit hotel credit (max $250 per booking, $1,000 from 2027)",
-          "value": "$500 a year",
-          "annual": 500
-        },
-        {
-          "label": "ZipRecruiter credit",
-          "value": "$200 twice a year",
-          "annual": 400
-        },
-        {
-          "label": "Annual travel credit",
-          "value": "$300 each account year",
-          "annual": 300
-        },
-        {
-          "label": "DoorDash promos with DashPass",
-          "value": "$25 a month",
-          "annual": 300
-        },
-        {
-          "label": "Google Workspace credit",
-          "value": "$200 a year",
-          "annual": 200
-        },
-        {
-          "label": "Lyft credit",
-          "value": "$10 a month",
-          "annual": 120
-        },
-        {
-          "label": "Curated gift card credit",
-          "value": "$50 twice a year",
-          "annual": 100
-        },
-        {
-          "label": "Global Entry, TSA PreCheck or NEXUS fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Chase Sapphire Lounge and Priority Pass access",
-          "value": "Chase values it at $850+"
-        },
-        {
-          "label": "IHG Platinum Elite status through 2027",
-          "value": "Status"
-        }
-      ]
+      "verified": "Checked on chase.com, Dec 7, 2026"
     },
     {
       "id": "citi_aa_business",
@@ -1340,7 +343,6 @@
       "ends": "",
       "best_ever": 75000,
       "best_note": "Ties its best (standard offer is 65,000)",
-      "annual_fee": 99,
       "first_year_fee": 0,
       "fee_note": "",
       "cpp": 1.6,
@@ -1348,42 +350,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on citi.com, Dec 7, 2026",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "2x",
-          "what": "Eligible American Airlines purchases"
-        },
-        {
-          "rate": "2x",
-          "what": "Telecom, car rentals and gas stations"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [],
-      "highlights": [
-        {
-          "label": "First checked bag free on domestic American itineraries",
-          "value": "Saves up to $40 per bag each way"
-        },
-        {
-          "label": "Preferred boarding on American flights",
-          "value": ""
-        },
-        {
-          "label": "25% back on inflight food and drink",
-          "value": "Statement credit"
-        },
-        {
-          "label": "Free employee cards",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on citi.com, Dec 7, 2026"
     },
     {
       "id": "amex_blue_business_plus",
@@ -1403,42 +370,14 @@
       "ends": "",
       "best_ever": 50000,
       "best_note": "Ties its highest public offer",
-      "annual_fee": 0,
-      "first_year_fee": 0,
+      "first_year_fee": null,
       "fee_note": "",
       "cpp": 2,
       "rule_family": "amex_bbp",
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026",
-      "history": [],
-      "history_source": "",
-      "earn": [
-        {
-          "rate": "2x",
-          "what": "Everyday business purchases (first $50,000 a year)"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything after that"
-        }
-      ],
-      "credits": [],
-      "highlights": [
-        {
-          "label": "Expanded Buying Power above your credit limit",
-          "value": ""
-        },
-        {
-          "label": "0% intro APR on purchases for 12 months",
-          "value": "Interest saved varies"
-        },
-        {
-          "label": "Earns transferable Membership Rewards points with no annual fee",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on americanexpress.com, Dec 7, 2026"
     },
     {
       "id": "us_bank_business_altitude_connect",
@@ -1458,7 +397,6 @@
       "ends": "",
       "best_ever": 75000,
       "best_note": "Ties its highest offer (Mar 2026)",
-      "annual_fee": 95,
       "first_year_fee": 0,
       "fee_note": "",
       "cpp": 1,
@@ -1466,57 +404,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on usbank.com, Dec 7, 2026",
-      "history": [
-        {
-          "month": "2026-03",
-          "points": 75000
-        },
-        {
-          "month": "2026-11",
-          "points": 75000
-        },
-        {
-          "month": "2026-12",
-          "points": 75000
-        }
-      ],
-      "history_source": "Doctor of Credit (bonus raised to 75,000 on Mar 28, 2026); CreditCompound all-time-high list, Nov 9, 2026",
-      "earn": [
-        {
-          "rate": "5x",
-          "what": "Prepaid hotels and car rentals in the U.S. Bank Travel Center"
-        },
-        {
-          "rate": "4x",
-          "what": "Travel, gas and EV charging (first $150,000 a year)"
-        },
-        {
-          "rate": "2x",
-          "what": "Dining, takeout, delivery and cell phone services"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Rideshare credit after 3 straight months of taxi or rideshare purchases",
-          "value": "$25",
-          "annual": 0
-        }
-      ],
-      "highlights": [
-        {
-          "label": "Priority Pass membership with 4 lounge visits a year",
-          "value": "Lounge access"
-        },
-        {
-          "label": "No foreign transaction fees and free employee cards",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on usbank.com, Dec 7, 2026"
     },
     {
       "id": "alaska_atmos_business",
@@ -1536,65 +424,14 @@
       "ends": "",
       "best_ever": 85000,
       "best_note": "Beats its previous best of 85,000",
-      "annual_fee": 195,
-      "first_year_fee": 195,
+      "first_year_fee": null,
       "fee_note": "Free employee cards",
       "cpp": 1.4,
       "rule_family": "alaska_business",
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on alaskaair.com, Dec 7, 2026 (bonus read from the rendered banner; spend $6,000 in 90 days)",
-      "history": [
-        {
-          "month": "2026-11",
-          "points": 90000
-        },
-        {
-          "month": "2026-12",
-          "points": 90000
-        }
-      ],
-      "history_source": "Doctor of Credit (refresh on Nov 18, 2026; previous best 85,000)",
-      "earn": [
-        {
-          "rate": "3x",
-          "what": "Alaska and Hawaiian Airlines purchases"
-        },
-        {
-          "rate": "2x",
-          "what": "Dining"
-        },
-        {
-          "rate": "1x",
-          "what": "Everything else"
-        }
-      ],
-      "credits": [
-        {
-          "label": "Global Entry or TSA PreCheck fee credit",
-          "value": "$120 every 4 years",
-          "annual": 30
-        }
-      ],
-      "highlights": [
-        {
-          "label": "4 Alaska Lounge passes a year (one a quarter)",
-          "value": "Lounge access"
-        },
-        {
-          "label": "Free checked bag and preferred boarding on Alaska flights",
-          "value": ""
-        },
-        {
-          "label": "50% off a flight and 10,000 status points after $100,000 spend in a year",
-          "value": ""
-        },
-        {
-          "label": "Share points free with up to 10 Atmos members",
-          "value": ""
-        }
-      ]
+      "verified": "Checked on alaskaair.com, Dec 7, 2026 (bonus read from the rendered banner; spend $6,000 in 90 days)"
     }
   ]
 }

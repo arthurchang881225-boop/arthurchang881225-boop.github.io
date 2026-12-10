@@ -195,6 +195,84 @@ nav a.active {
   background: rgba(128, 128, 128, 0.16);
 }
 
+/* Rewards menu: a button in the nav that opens the four money tools (script.js) */
+.nav-menu {
+  position: relative;
+}
+
+.nav-menu-button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--faint);
+  font: inherit;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-menu-button::after {
+  content: "";
+  width: 0.38em;
+  height: 0.38em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-0.12em) rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.nav-menu.open .nav-menu-button::after {
+  transform: translateY(0.1em) rotate(-135deg);
+}
+
+.nav-menu-button:hover,
+.nav-menu.open .nav-menu-button {
+  color: var(--ink);
+}
+
+.nav-menu-button.active {
+  color: var(--ink);
+  background: rgba(128, 128, 128, 0.16);
+}
+
+nav .nav-menu-list {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  left: 50%;
+  z-index: 60;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  min-width: 13rem;
+  padding: 0.4rem;
+  transform: translateX(-50%);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-hover);
+}
+
+nav .nav-menu-list[hidden] {
+  display: none;
+}
+
+nav .nav-menu-list a {
+  padding: 0.6rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+nav .nav-menu-list a:hover {
+  color: var(--ink);
+  background: rgba(128, 128, 128, 0.12);
+}
+
 /* ─── Theme Toggle Button ─── */
 .theme-toggle {
   display: flex;
@@ -515,6 +593,61 @@ a.card:hover,
   color: var(--muted);
   font-size: 0.95rem;
   line-height: 1.5;
+}
+
+/* ─── What changed this week (home) ─── */
+.changes-date {
+  font-size: 0.95rem;
+  color: var(--faint);
+}
+
+.changes-list {
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0;
+  background: var(--card);
+  border-radius: var(--radius);
+}
+
+.changes-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.changes-list a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  padding: 0.85rem 1.4rem;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.changes-list a:hover .changes-text {
+  color: var(--accent);
+}
+
+.changes-tag {
+  flex: 0 0 7.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--faint);
+}
+
+.changes-more {
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .changes-list a {
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.8rem 1.1rem;
+  }
+
+  .changes-tag {
+    flex-basis: auto;
+  }
 }
 
 /* ─── Horizontal gallery ───
@@ -1405,6 +1538,64 @@ textarea {
 }
 
 /* Three sections under the offer history: earning rates, credits, highlights */
+/* Folded "Details" row on Credit Card Bonus and Bank Bonus cards */
+.ccb-more {
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.ccb-more > summary {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  padding: 0.9rem 1.75rem 0.1rem 0;
+  position: relative;
+  list-style: none;
+  cursor: pointer;
+}
+
+.ccb-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.ccb-more > summary::after {
+  content: "";
+  position: absolute;
+  right: 0.35rem;
+  top: 1.2rem;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 1.5px solid var(--faint);
+  border-bottom: 1.5px solid var(--faint);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.ccb-more[open] > summary::after {
+  transform: translateY(0.2rem) rotate(-135deg);
+}
+
+.ccb-more-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.ccb-more > summary:hover .ccb-more-title {
+  text-decoration: underline;
+}
+
+.ccb-more-sub {
+  font-size: 0.85rem;
+  color: var(--faint);
+}
+
+.ccb-more .ccb-sections,
+.ccb-more .bab-more-body {
+  margin-top: 1rem;
+}
+
 .ccb-sections {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -2229,6 +2420,70 @@ footer .copyright {
   padding: 0.4rem 0.75rem;
 }
 
+/* Bank chips and the closed-cards switch above the card list */
+.cbt-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.cbt-issuers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.cbt-issuers .cbt-issuer {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.cbt-issuers .cbt-issuer:hover {
+  color: var(--ink);
+  border-color: var(--faint);
+}
+
+.cbt-issuers .cbt-issuer[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.cbt-closed-switch {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* On phones the chips are one row you can swipe */
+@media (max-width: 700px) {
+  .cbt-issuers {
+    flex: 1 1 100%;
+    min-width: 0;          /* lets the row scroll instead of widening the page */
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+  }
+
+  .cbt-issuers::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cbt-issuers .cbt-issuer {
+    flex-shrink: 0;
+  }
+}
+
 .cbt-group + .cbt-group {
   margin-top: 1.1rem;
 }
@@ -2245,6 +2500,14 @@ footer .copyright {
 .cbt-picker .ccb-options button {
   padding: 0.45rem 0.95rem;
   font-size: 0.85rem;
+  white-space: normal;   /* long card names wrap on phones instead of widening the panel */
+  text-align: left;
+}
+
+/* The picker and summary sit in a flex row (.ccb-toolbar): let them shrink to the screen
+   so the swipeable bank chips never widen the page */
+.cbt-cards-block > .ccb-panel {
+  min-width: 0;
 }
 
 .cbt-picker-foot {
@@ -2440,7 +2703,7 @@ footer .copyright {
 
 /* ─── Responsive ─── */
 
-/* Narrow screens: name and theme button on top, the nav as one swipeable row below */
+/* Narrow screens: name and theme button on top, the nav as one row below */
 @media (max-width: 820px) {
   html {
     scroll-padding-top: 104px;
@@ -2471,17 +2734,12 @@ footer .copyright {
     flex-basis: 100%;
     margin: 0 -0.75rem;
     padding: 0.25rem 0 0.5rem;
-    overflow-x: auto;
-    scrollbar-width: none;
   }
 
-  nav::-webkit-scrollbar {
-    display: none;
-  }
-
-  nav ul {
-    width: max-content;
-    padding-right: 1.5rem;
+  /* On phones the menu opens under the Rewards button, kept inside the screen */
+  nav .nav-menu-list {
+    left: 0;
+    transform: none;
   }
 }
 

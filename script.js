@@ -1,12 +1,12 @@
 /*
   Site behavior script:
   - puts in the Traditional Chinese text when that language is chosen (js/i18n.js)
-  - remembers the user's theme choice
+  - switches the theme (js/theme.js picks the starting one) and opens the Rewards menu
   - types the homepage greeting
   - reveals content block by block as it scrolls into view
   - home page: 40 summers / 40 winters dots and countdown clock, word-by-word reveal
   - pages the arrow buttons of any .gallery
-  - shows old .html addresses as clean ones, and keeps the current page visible in the nav
+  - shows old .html addresses as clean ones
   - adds the social logos used in footers and on the contact page
 */
 
@@ -18,20 +18,50 @@ var tx = (window.I18N && window.I18N.t) || function (text, vars) {
   return text.replace(/\{(\w+)\}/g, function (all, name) { return vars && name in vars ? vars[name] : all; });
 };
 
-/* ─── Theme Toggle ─── */
+/* ─── Theme Toggle ───
+   js/theme.js sets the starting theme in <head> (the visitor's saved choice, else the
+   device's light or dark setting). The sun/moon button switches it and saves the choice. */
 (function () {
-  var STORAGE_KEY = 'theme';
   var html = document.documentElement;
-
-  var saved = localStorage.getItem(STORAGE_KEY);
-  if (saved === 'light') html.classList.remove('dark');
-  else html.classList.add('dark');
-
   document.addEventListener('click', function (e) {
     var btn = e.target.closest('.theme-toggle');
     if (!btn) return;
     html.classList.toggle('dark');
-    localStorage.setItem(STORAGE_KEY, html.classList.contains('dark') ? 'dark' : 'light');
+    try { localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light'); } catch (err) { /* not saved */ }
+  });
+})();
+
+/* ─── Rewards Menu ───
+   The nav's Rewards button opens the list of money tools (Credit Card Bonus, Card
+   Benefits, Bank Bonus, Referrals). It closes on a second tap, a tap anywhere else,
+   Escape, or when keyboard focus leaves it. */
+(function () {
+  document.querySelectorAll('.nav-menu').forEach(function (menu) {
+    var button = menu.querySelector('.nav-menu-button');
+    var list = menu.querySelector('.nav-menu-list');
+    if (!button || !list) return;
+
+    function setOpen(open) {
+      button.setAttribute('aria-expanded', open ? 'true' : 'false');
+      list.hidden = !open;
+      menu.classList.toggle('open', open);
+    }
+
+    button.addEventListener('click', function () {
+      setOpen(list.hidden);
+    });
+    document.addEventListener('click', function (e) {
+      if (!list.hidden && !menu.contains(e.target)) setOpen(false);
+    });
+    menu.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !list.hidden) {
+        setOpen(false);
+        button.focus();
+      }
+    });
+    menu.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !menu.contains(e.relatedTarget)) setOpen(false);
+    });
   });
 })();
 
@@ -70,7 +100,10 @@ var tx = (window.I18N && window.I18N.t) || function (text, vars) {
    panel…). Lists and grids (ul, ol, .card-grid, .timeline…) are opened up so each
    item is its own block. Items that scripts add later (credit card and bank
    account lists, the home gallery, referral groups) are picked up as they appear.
-   Visitors who ask for reduced motion see everything at once. */
+   Blocks already on screen when they are added (the first screen of a page) show
+   straight away; only blocks further down fade in. A block reveals once its top
+   passes 85% of the screen height, so very tall blocks (the Card Benefits picker on
+   a phone) still appear. Visitors who ask for reduced motion see everything at once. */
 (function () {
   if (!('IntersectionObserver' in window)) return;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -85,7 +118,6 @@ var tx = (window.I18N && window.I18N.t) || function (text, vars) {
   var STEP_MS = 90;      // delay between blocks that come into view together
   var MAX_STEPS = 6;     // longest wait, so long lists don't lag
   var DONE_MS = 1400;    // a little longer than the CSS transition
-  var loadedAt = Date.now();
 
   var observer = new IntersectionObserver(function (entries) {
     var shown = entries.filter(function (entry) { return entry.isIntersecting; })
@@ -102,15 +134,17 @@ var tx = (window.I18N && window.I18N.t) || function (text, vars) {
         node.style.transitionDelay = '';
       }, delay + DONE_MS);
     });
-  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  // threshold 0 with a bottom margin: any block, however tall, reveals once its top
+  // is 15% above the bottom of the screen. (A share-of-the-block threshold never fires
+  // for blocks several screens tall.)
+  }, { threshold: 0, rootMargin: '0px 0px -15% 0px' });
 
-  // Hide one block until it scrolls into view. Blocks a script redraws in place
-  // (for example after a checker answer) appear straight away instead of fading in again.
+  // Hide one block until it scrolls into view. Blocks that are on screen when they are
+  // added (the first screen, or a block a script redraws in place) show straight away.
   function addBlock(node) {
     if (node.nodeType !== 1 || node.tagName === 'TEMPLATE' || node.tagName === 'SCRIPT') return;
     if (node.classList.contains('reveal') || node.classList.contains('in-view')) return;
-    var settled = Date.now() - loadedAt > 1500;
-    if (settled && node.getBoundingClientRect().top < window.innerHeight) {
+    if (node.getBoundingClientRect().top < window.innerHeight) {
       node.classList.add('in-view');
       return;
     }
@@ -349,16 +383,6 @@ var tx = (window.I18N && window.I18N.t) || function (text, vars) {
   if (!/\.html$/.test(path) || location.protocol === 'file:') return;
   var clean = path.replace(/index\.html$/, '').replace(/\.html$/, '');
   history.replaceState(null, '', clean + location.search + location.hash);
-})();
-
-/* ─── Current Page in the Nav ───
-   On narrow screens the nav is one row you can swipe; this brings the current
-   page's link into view. */
-(function () {
-  var nav = document.querySelector('nav');
-  var active = nav && nav.querySelector('a.active');
-  if (!active || nav.scrollWidth <= nav.clientWidth) return;
-  nav.scrollLeft = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
 })();
 
 /* ─── Social Icons ───

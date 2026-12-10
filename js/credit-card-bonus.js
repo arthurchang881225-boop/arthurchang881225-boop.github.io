@@ -5,8 +5,12 @@
   credit-card-bonus.html. Nothing here holds card content: to change what the page
   says, edit the data files (see data/README.md).
 
-    data/cards.json      cards and their current offers (replaced weekly)
-    data/transfers.json  bank transfer bonuses (replaced weekly)
+    data/cards.json      cards and their current welcome offers (updated weekly)
+    data/benefits/       the card catalog: each card's annual fee, earn rates,
+                         statement credits and perks (js/card-catalog.js loads it;
+                         joined to the offers by card id)
+    data/history.json    past offers by month, for the offer-history sparkline
+    data/transfers.json  bank transfer bonuses (updated weekly)
     data/referrals.json  Arthur's referral links, matched to cards by id
 
   Interface text goes through tx() (script.js / js/i18n.js) so it can show in
@@ -710,6 +714,13 @@
       credits.appendChild(total);
     }
 
+    // The folded Details row says what's inside: the top earn rate and the credits total.
+    var groups = groupEarn(c.earn);
+    var sub = [];
+    if (groups.length) sub.push(tx('Up to {rate}', { rate: groups[0].rate }));
+    if (r.credits > 0) sub.push(tx('{usd} a year in credits', { usd: fmtUsd(r.credits) }));
+    slot('more-sub').textContent = sub.join(' · ');
+
     // Highlights: perks without a fixed yearly dollar value.
     (c.highlights || []).forEach(function (h) {
       var li = el('li');
@@ -963,11 +974,52 @@
 
   /* ─── 6. Start-up ─── */
 
+  /*
+    Give each offer the facts kept in the card catalog (data/benefits/), in the
+    shapes the drawing code uses: annual_fee, earn { rate, what }, credits
+    { label, value, annual } and highlights { label, value }. first_year_fee is null
+    in cards.json when the first year costs the regular fee. history comes from
+    data/history.json.
+  */
+  function joinCatalog(cards, catalog, history) {
+    cards.forEach(function (c) {
+      var k = catalog.byId[c.id] || { fee: 0, earn: [], credits: [], perks: [], notes: [] };
+      c.annual_fee = k.fee;
+      if (c.first_year_fee == null) c.first_year_fee = k.fee;
+      c.earn = (k.earn || []).map(function (e) {
+        return { rate: CardCatalog.rateText(e), what: e.what + (e.cap ? ' (' + e.cap + ')' : '') };
+      });
+      c.credits = (k.credits || []).map(function (cr) {
+        return { label: cr.name, value: CardCatalog.creditText(cr), annual: Math.round(CardCatalog.creditYearly(cr)) };
+      });
+      if (k.ge) {
+        c.credits.push({
+          label: tx('Global Entry or TSA PreCheck fee credit'),
+          value: tx('{usd} every 4 years', { usd: fmtUsd(k.ge) }),
+          annual: Math.round(k.ge / 4)
+        });
+      }
+      c.credits.sort(function (a, b) { return b.annual - a.annual; });
+      c.highlights = (k.perks || []).map(function (p) { return { label: p, value: '' }; })
+        .concat((k.notes || []).map(function (n) { return { label: n, value: tx('Coming change') }; }));
+      c.history = ((history.cards || {})[c.id] || {}).offers || [];
+    });
+  }
+
   Promise.all([
     loadJson('data/cards.json'),
     loadJson('data/transfers.json'),
-    loadJson('data/referrals.json').catch(function () { return { groups: [] }; }) // the page still works without referrals
+    loadJson('data/referrals.json').catch(function () { return { groups: [] }; }), // the page still works without referrals
+    loadJson('data/history.json').catch(function () { return {}; })                 // and without offer history
   ]).then(function (files) {
+    var cards = files[0].cards || [];
+    var issuers = [];
+    cards.forEach(function (c) { if (issuers.indexOf(c.issuer) < 0) issuers.push(c.issuer); });
+    return CardCatalog.load(issuers).then(function (catalog) {
+      joinCatalog(cards, catalog, files[3]);
+      return files;
+    });
+  }).then(function (files) {
     var cardsFile = files[0], transfersFile = files[1], referralsFile = files[2];
     data.cards = cardsFile.cards || [];
     data.ranked = rankCards(data.cards);

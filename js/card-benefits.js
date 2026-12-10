@@ -10,6 +10,9 @@
                                   5% categories, perks, and where/when each card's
                                   facts were last checked
 
+  Loading the catalog and the credit wording are shared with the Credit Card Bonus
+  page (js/card-catalog.js).
+
   Nothing is sent anywhere. The visitor's card picks are kept in this browser's
   localStorage under "card-benefits".
 
@@ -38,6 +41,8 @@
   var editing = false;      // card picker open
   var openCards = {};       // card ids whose details are expanded
   var query = '';           // picker search text
+  var issuerFilter = '';    // picker: one bank's cards, or '' for all
+  var showClosed = false;   // picker: include cards no longer offered (picked ones always show)
 
   // What the visitor has saved: the ids of the cards they hold.
   var S = load();
@@ -95,48 +100,25 @@
     return new Date(p[0], (p[1] || 1) - 1, p[2] || 1);
   }
 
-  function money(n) {
-    var cents = Math.round(n * 100) % 100 !== 0;
-    return '$' + (Math.round(n * 100) / 100).toLocaleString('en-US', {
-      minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: 2
-    });
-  }
-
-  function rateText(e) { return e.r + (e.u === '%' ? '%' : 'x'); }
+  // Shared with the Credit Card Bonus page (js/card-catalog.js).
+  var money = CardCatalog.money;
+  var rateText = CardCatalog.rateText;
+  var creditAmount = CardCatalog.creditText;
+  var yearlyMax = CardCatalog.creditYearly;
 
   function cardLabel(card) {
     var issuer = card.issuer === 'American Express' ? 'Amex' : card.issuer;
     return card.name.indexOf(issuer) === 0 ? card.name : issuer + ' ' + card.name;
   }
 
+  // Shorter bank names for the chips.
+  function issuerShort(issuer) {
+    return { 'American Express': 'Amex', 'Bank of America': 'BofA' }[issuer] || issuer;
+  }
+
   function setStatus(text) {
     var node = $('cbt-status');
     if (node) node.textContent = text;
-  }
-
-  // "$25 a month", "$300 twice a year", "$100 each card year"…
-  function creditAmount(credit) {
-    var a = money(credit.amt);
-    switch (credit.cad) {
-      case 'm': return credit.dec ? tx('{a} a month, {dec} in December', { a: a, dec: money(credit.dec) }) : tx('{a} a month', { a: a });
-      case 'q': return tx('{a} a quarter', { a: a });
-      case 'h': return tx('{a} twice a year', { a: a });
-      case 'y': return tx('{a} a year', { a: a });
-      case 'a': return tx('{a} each card year', { a: a });
-      case 'o': return credit.end
-        ? tx('One time, by {date}', { date: parseDay(credit.end).toLocaleDateString(LOCALE, { month: 'short', day: 'numeric', year: 'numeric' }) })
-        : tx('One time');
-    }
-    return a;
-  }
-
-  // Most a credit can pay in a year (one-time credits count as 0).
-  function yearlyMax(credit) {
-    if (credit.cad === 'o') return 0;
-    if (credit.cad === 'm') return credit.amt * 12 + (credit.dec ? credit.dec - credit.amt : 0);
-    if (credit.cad === 'q') return credit.amt * 4;
-    if (credit.cad === 'h') return credit.amt * 2;
-    return credit.amt;
   }
 
   /* ─── 3. Calculations ─── */
@@ -200,15 +182,31 @@
       h('div', 'ccb-chips', {}, cards.map(function (c) { return el('span', 'cc-badge plain', cardLabel(c)); }))
     );
 
-    // Picker: issuer groups of toggle buttons, filtered by the search box.
-    var groups = $('cbt-groups');
-    var q = query.trim().toLowerCase();
+    // Bank chips: All, then one per issuer. A search looks across every bank.
     var issuers = [];
     catalog.cards.forEach(function (c) { if (issuers.indexOf(c.issuer) < 0) issuers.push(c.issuer); });
+    var chipBox = $('cbt-issuers');
+    chipBox.replaceChildren.apply(chipBox, [''].concat(issuers).map(function (issuer) {
+      return button(issuer ? issuerShort(issuer) : tx('All banks'),
+        { 'data-act': 'issuer', 'data-issuer': issuer, 'aria-pressed': issuerFilter === issuer ? 'true' : 'false' }, 'cbt-issuer');
+    }));
+
+    // Cards no longer offered: hidden unless the switch is on (or the visitor picked one).
+    var closed = catalog.cards.filter(function (c) { return !c.offered; });
+    $('cbt-closed-switch').hidden = !closed.length;
+    $('cbt-show-closed').checked = showClosed;
+    $('cbt-closed-label').textContent = tx('Show cards no longer offered ({n})', { n: closed.length });
+
+    // Picker: issuer groups of toggle buttons, filtered by the chips, the switch and the search box.
+    var groups = $('cbt-groups');
+    var q = query.trim().toLowerCase();
     var nodes = [];
     issuers.forEach(function (issuer) {
+      if (issuerFilter && !q && issuer !== issuerFilter) return;
       var list = catalog.cards.filter(function (c) {
-        return c.issuer === issuer && (!q || (c.issuer + ' ' + c.name).toLowerCase().indexOf(q) >= 0);
+        if (c.issuer !== issuer) return false;
+        if (!c.offered && !showClosed && S.cards.indexOf(c.id) < 0) return false;
+        return !q || (c.issuer + ' ' + c.name).toLowerCase().indexOf(q) >= 0;
       });
       if (!list.length) return;
       nodes.push(h('div', 'cbt-group', {}, [
@@ -390,6 +388,13 @@
         if (again) again.focus();
         break;
       }
+      case 'issuer': {
+        issuerFilter = d.issuer;
+        drawPicker();
+        var chip = document.querySelector('[data-act="issuer"][data-issuer="' + d.issuer + '"]');
+        if (chip) chip.focus();
+        break;
+      }
       case 'edit': editing = true; drawAll(); $('cbt-search').focus(); break;
       case 'done': editing = false; query = ''; $('cbt-search').value = ''; drawAll(); $('cbt-summary').scrollIntoView({ block: 'nearest' }); break;
       case 'expand': {
@@ -410,13 +415,6 @@
 
   /* ─── 6. Start-up ─── */
 
-  function getJson(url) {
-    return fetch(url, { cache: 'no-cache' }).then(function (res) {
-      if (!res.ok) throw new Error(url + ' ' + res.status);
-      return res.json();
-    });
-  }
-
   // Cards within an issuer: personal first, still-offered first, then by name.
   function cardOrder(a, b) {
     return (a.segment === b.segment ? 0 : a.segment === 'personal' ? -1 : 1) ||
@@ -424,15 +422,14 @@
       a.name.localeCompare(b.name);
   }
 
-  getJson('data/benefits/index.json')
-    .then(function (index) {
-      catalog.categories = index.categories;
-      return Promise.all(index.issuers.map(function (iss) { return getJson('data/benefits/' + iss.id + '.json'); }));
-    })
-    .then(function (files) {
-      files.forEach(function (file) {
-        file.cards.sort(cardOrder).forEach(function (c) {
-          c.issuer = file.issuer;
+  CardCatalog.load()
+    .then(function (loaded) {
+      catalog.categories = loaded.categories;
+      // Issuers in index.json order; within each, personal and still-offered cards first.
+      var issuers = [];
+      loaded.cards.forEach(function (c) { if (issuers.indexOf(c.issuer) < 0) issuers.push(c.issuer); });
+      issuers.forEach(function (issuer) {
+        loaded.cards.filter(function (c) { return c.issuer === issuer; }).sort(cardOrder).forEach(function (c) {
           catalog.cards.push(c);
           byId[c.id] = c;
         });
@@ -441,6 +438,7 @@
       S.cards = S.cards.filter(function (id) { return byId[id]; });
       $('cbt-catalog-count').textContent = String(catalog.cards.length);
       $('cbt-search').addEventListener('input', function (e) { query = e.target.value; drawPicker(); });
+      $('cbt-show-closed').addEventListener('change', function (e) { showClosed = e.target.checked; drawPicker(); });
       drawAll();
     })
     .catch(function () {

@@ -1,7 +1,9 @@
 /*
   Language support: English (default) and Traditional Chinese (Taiwan)
   --------------------------------------------------------------------
-  Loaded in <head> on every page, right after js/i18n-zh-tw.js (the Chinese text).
+  Loaded in <head> on every page. The Chinese text (js/i18n-zh-tw.js, about 33 KB) is
+  loaded only when the page is shown in Chinese: this script writes its <script> tag
+  into the page, so it still runs before the rest of the page and script.js.
 
   Choosing the language
     1. ?lang=zh-TW or ?lang=en in the address (saved for later visits)
@@ -29,7 +31,9 @@
   var STORAGE_KEY = 'lang';
   var ZH = 'zh-TW';
   var html = document.documentElement;
-  var dict = window.I18N_ZH_TW || { html: {}, js: {} };
+  var EMPTY = { html: {}, js: {} };
+  // The Chinese text, once js/i18n-zh-tw.js has run (it is loaded below, Chinese only).
+  function dictionary() { return window.I18N_ZH_TW || EMPTY; }
 
   function saved() {
     try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; }
@@ -63,6 +67,12 @@
   if (isZh) {
     html.classList.add('i18n-wait');
     setTimeout(function () { html.classList.remove('i18n-wait'); }, 1500); // never stay hidden
+    // Load the Chinese text next to this script's own address, before the page goes on.
+    if (!window.I18N_ZH_TW) {
+      var self = document.currentScript && document.currentScript.src;
+      var src = self ? self.replace(/i18n\.js(\?.*)?$/, 'i18n-zh-tw.js') : '/js/i18n-zh-tw.js';
+      document.write('<script src="' + src + '"><\/script>');
+    }
   }
 
   function fillIn(text, vars) {
@@ -74,6 +84,7 @@
 
   // Text for scripts: the English wording is the key.
   function t(english, vars) {
+    var dict = dictionary();
     var text = isZh && dict.js[english] != null ? dict.js[english] : english;
     return fillIn(text, vars);
   }
@@ -81,6 +92,7 @@
   // Text in the HTML: replace marked elements inside root (and inside its templates).
   function apply(root) {
     root = root || document;
+    var dict = dictionary();
     if (isZh) {
       root.querySelectorAll('[data-i18n]').forEach(function (node) {
         var text = dict.html[node.getAttribute('data-i18n')];

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "accounts": [
     {
       "id": "chase_total_checking",
@@ -42,7 +42,7 @@
       "eligibility": "Not for current Chase checking customers or accounts closed in the last 90 days. One checking bonus every 2 years.",
       "payout": "Within 15 days after you qualify",
       "notes": [],
-      "verified": "Checked on chase.com, Dec 7, 2026"
+      "verified": "Checked on chase.com, Dec 15, 2026"
     },
     {
       "id": "bofa_advantage_checking",
@@ -85,7 +85,7 @@
       "eligibility": "Not for anyone who had a Bank of America personal checking account in the last 12 months. One checking bonus per customer.",
       "payout": "Within 60 days after the 90 days end",
       "notes": [],
-      "verified": "Checked on bankofamerica.com, Dec 7, 2026"
+      "verified": "Checked on bankofamerica.com, Dec 15, 2026"
     },
     {
       "id": "us_bank_smartly_checking",
@@ -131,7 +131,7 @@
       "notes": [
         "Overdrafts of $50 or less have no fee"
       ],
-      "verified": "Checked on usbank.com, Dec 7, 2026"
+      "verified": "Checked on usbank.com, Dec 15, 2026"
     },
     {
       "id": "citi_regular_checking",
@@ -168,7 +168,7 @@
       "notes": [
         "No overdraft fees"
       ],
-      "verified": "Checked on citi.com, Dec 7, 2026"
+      "verified": "Checked on citi.com, Dec 15, 2026"
     },
     {
       "id": "sofi_checking_savings",
@@ -209,7 +209,7 @@
       "notes": [
         "Savings earns a boosted APY for up to six months with direct deposit"
       ],
-      "verified": "Checked on sofi.com, Dec 7, 2026"
+      "verified": "Checked on sofi.com, Dec 15, 2026"
     },
     {
       "id": "capital_one_360_checking",
@@ -247,7 +247,7 @@
         "No minimum balance",
         "Paychecks can arrive up to 2 days early"
       ],
-      "verified": "Checked on the referral page at capitalone.com, Dec 7, 2026"
+      "verified": "Checked on the referral page at capitalone.com, Dec 15, 2026"
     },
     {
       "id": "capital_one_360_performance_savings",
@@ -293,7 +293,7 @@
       "notes": [
         "You also earn the account's regular savings rate"
       ],
-      "verified": "Checked on capitalone.com, Dec 7, 2026"
+      "verified": "Checked on capitalone.com, Dec 15, 2026"
     },
     {
       "id": "citi_welcome_checking",
@@ -339,7 +339,7 @@
       "notes": [
         "Savings in a new Citi Savings account count toward the balance"
       ],
-      "verified": "Checked on citi.com, Dec 7, 2026"
+      "verified": "Checked on citi.com, Dec 15, 2026"
     },
     {
       "id": "wells_fargo_everyday_checking",
@@ -374,7 +374,7 @@
       "eligibility": "For new Wells Fargo checking customers. Not if you got a Wells Fargo checking bonus in the last 12 months.",
       "payout": "Within 30 days after you qualify",
       "notes": [],
-      "verified": "Checked on wellsfargo.com, Dec 7, 2026"
+      "verified": "Checked on wellsfargo.com, Dec 15, 2026"
     },
     {
       "id": "fourleaf_free_checking",
@@ -413,7 +413,7 @@
         "Up to $550 in all with 24 months of monthly direct deposits",
         "Free Checking is for ages 21 and over"
       ],
-      "verified": "Checked on fourleaffcu.com, Dec 7, 2026"
+      "verified": "Checked on fourleaffcu.com, Dec 15, 2026"
     },
     {
       "id": "chase_business_complete",
@@ -453,7 +453,7 @@
       "eligibility": "Not for current Chase business checking customers, or accounts closed in the last 90 days.",
       "payout": "Within 15 days after you qualify",
       "notes": [],
-      "verified": "Checked on chase.com, Dec 7, 2026"
+      "verified": "Checked on chase.com, Dec 15, 2026"
     },
     {
       "id": "bofa_business_advantage",
@@ -493,7 +493,7 @@
       "eligibility": "Not for anyone who was an owner or signer on a Business Advantage account in the last 12 months. One bonus per business owner, however many businesses you own.",
       "payout": "Within 60 days after the 90 days end, once all steps are met",
       "notes": [],
-      "verified": "Checked on bankofamerica.com, Dec 7, 2026"
+      "verified": "Checked on bankofamerica.com, Dec 15, 2026"
     },
     {
       "id": "capital_one_business_checking",
@@ -532,7 +532,7 @@
       "notes": [
         "Debit card purchases don't count toward the 10 transactions"
       ],
-      "verified": "Checked on capitalone.com, Dec 7, 2026"
+      "verified": "Checked on capitalone.com, Dec 15, 2026"
     },
     {
       "id": "us_bank_business_essentials",
@@ -570,7 +570,7 @@
       "notes": [
         "Unlimited digital transactions"
       ],
-      "verified": "Checked on usbank.com, Dec 7, 2026"
+      "verified": "Checked on usbank.com, Dec 15, 2026"
     },
     {
       "id": "us_bank_platinum_business",
@@ -608,7 +608,7 @@
       "notes": [
         "550 free transactions each statement"
       ],
-      "verified": "Checked on usbank.com, Dec 7, 2026"
+      "verified": "Checked on usbank.com, Dec 15, 2026"
     },
     {
       "id": "amex_business_checking",
@@ -629,7 +629,7 @@
       ],
       "points": 35000,
       "program": "Membership Rewards",
-      "cpp": 2.0,
+      "cpp": 2,
       "days": 90,
       "hold_days": 90,
       "steps": [
@@ -647,7 +647,7 @@
       "notes": [
         "Debit card purchases earn 1 point per $2"
       ],
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "bluevine_business_checking",
@@ -686,7 +686,7 @@
         "FDIC insurance up to $3 million through partner banks",
         "The bonus can be taken back if you close the account within 150 days of funding"
       ],
-      "verified": "Checked on bluevine.com, Dec 7, 2026"
+      "verified": "Checked on bluevine.com, Dec 15, 2026"
     },
     {
       "id": "wells_fargo_business_checking",
@@ -732,7 +732,7 @@
       "notes": [
         "Zelle payments don't count as transactions"
       ],
-      "verified": "Checked on wellsfargo.com, Dec 7, 2026"
+      "verified": "Checked on wellsfargo.com, Dec 15, 2026"
     }
   ]
 }

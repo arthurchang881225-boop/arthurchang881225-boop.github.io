@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "note": "Bilt has no partner bonus running. Its Rent Day promotions usually add one-day transfer bonuses on the 1st of the month, so check on January 1. Transfers cannot be undone, so find award space before you move points.",
   "transfers": [
     {
@@ -14,17 +14,6 @@
       "partner_points": 50000
     },
     {
-      "id": "amex_marriott",
-      "program": "Amex Membership Rewards",
-      "partner": "Marriott Bonvoy",
-      "bonus_pct": 35,
-      "base_ratio": 1,
-      "ends": "2026-12-10",
-      "note": "Still a weak rate for most stays; skip unless topping off an award.",
-      "sweet_spot": "A 40,000-point Marriott night (5th night free on 5-night award stays)",
-      "partner_points": 40000
-    },
-    {
       "id": "c1_copa",
       "program": "Capital One Miles",
       "partner": "Copa ConnectMiles",
@@ -36,17 +25,6 @@
       "partner_points": 0
     },
     {
-      "id": "c1_qatar",
-      "program": "Capital One Miles",
-      "partner": "Qatar Airways Privilege Club",
-      "bonus_pct": 15,
-      "base_ratio": 1,
-      "ends": "2026-12-14",
-      "note": "First bonus to Qatar since it joined Capital One. Avios for Qsuite business class.",
-      "sweet_spot": "",
-      "partner_points": 0
-    },
-    {
       "id": "amex_avianca",
       "program": "Amex Membership Rewards",
       "partner": "Avianca LifeMiles",
@@ -54,6 +32,17 @@
       "base_ratio": 1,
       "ends": "2026-12-16",
       "note": "Smaller than the usual 15%; only worth it for an award you are booking now.",
+      "sweet_spot": "",
+      "partner_points": 0
+    },
+    {
+      "id": "amex_hilton",
+      "program": "Amex Membership Rewards",
+      "partner": "Hilton Honors",
+      "bonus_pct": 30,
+      "base_ratio": 2,
+      "ends": "2026-12-31",
+      "note": "Transfers at 1:2, so 1,000 points become 2,600 Hilton points with the bonus. Still a poor use of Amex points.",
       "sweet_spot": "",
       "partner_points": 0
     }

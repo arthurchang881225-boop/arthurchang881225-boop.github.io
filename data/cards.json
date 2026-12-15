@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "cards": [
     {
       "id": "amex_platinum",
@@ -26,7 +26,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "amex_gold",
@@ -53,7 +53,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "delta_reserve",
@@ -80,7 +80,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "united_explorer",
@@ -107,7 +107,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Dec 7, 2026"
+      "verified": "Checked on chase.com, Dec 15, 2026"
     },
     {
       "id": "hilton_aspire",
@@ -134,7 +134,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "bofa_premium_rewards_elite",
@@ -161,7 +161,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Dec 7, 2026"
+      "verified": "Checked on bankofamerica.com, Dec 15, 2026"
     },
     {
       "id": "united_gateway",
@@ -188,7 +188,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Dec 7, 2026"
+      "verified": "Checked on chase.com, Dec 15, 2026"
     },
     {
       "id": "wyndham_earner_premier",
@@ -215,7 +215,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": true,
-      "verified": "Checked on wyndhamrewardscreditcard.com, Dec 7, 2026"
+      "verified": "Checked on wyndhamrewardscreditcard.com, Dec 15, 2026"
     },
     {
       "id": "bofa_premium_rewards",
@@ -242,7 +242,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on bankofamerica.com, Dec 7, 2026"
+      "verified": "Checked on bankofamerica.com, Dec 15, 2026"
     },
     {
       "id": "amex_business_platinum",
@@ -269,7 +269,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "amex_business_gold",
@@ -296,7 +296,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "chase_sapphire_reserve_business",
@@ -323,7 +323,7 @@
       "amex_credit": false,
       "chase_524": true,
       "barclays": false,
-      "verified": "Checked on chase.com, Dec 7, 2026"
+      "verified": "Checked on chase.com, Dec 15, 2026"
     },
     {
       "id": "citi_aa_business",
@@ -350,7 +350,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on citi.com, Dec 7, 2026"
+      "verified": "Checked on citi.com, Dec 15, 2026"
     },
     {
       "id": "amex_blue_business_plus",
@@ -377,7 +377,7 @@
       "amex_credit": true,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on americanexpress.com, Dec 7, 2026"
+      "verified": "Checked on americanexpress.com, Dec 15, 2026"
     },
     {
       "id": "us_bank_business_altitude_connect",
@@ -404,7 +404,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on usbank.com, Dec 7, 2026"
+      "verified": "Checked on usbank.com, Dec 15, 2026"
     },
     {
       "id": "alaska_atmos_business",
@@ -431,7 +431,7 @@
       "amex_credit": false,
       "chase_524": false,
       "barclays": false,
-      "verified": "Checked on alaskaair.com, Dec 7, 2026 (bonus read from the rendered banner; spend $6,000 in 90 days)"
+      "verified": "Checked on alaskaair.com, Dec 15, 2026 (bonus read from the rendered banner; spend $6,000 in 90 days)"
     }
   ]
 }

@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "weeks": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "page": "credit-card-bonus",
+          "text": "Transfer bonus: Amex Membership Rewards to Hilton Honors, 30% extra through Dec 31"
+        },
+        {
+          "page": "credit-card-bonus",
+          "text": "Ended: Amex Membership Rewards to Marriott Bonvoy transfer bonus"
+        },
+        {
+          "page": "credit-card-bonus",
+          "text": "Ended: Capital One Miles to Qatar Airways Privilege Club transfer bonus"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
